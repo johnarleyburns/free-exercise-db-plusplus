@@ -194,7 +194,7 @@ normalize_equipment <- function(db, value) { idx <- .equipment_index(db); hit <-
 equipment_label <- function(db, equipment_id, locale="en") { item <- ((db$metadata$equipment %||% list())$items %||% list())[[equipment_id]]; if (is.null(item)) return(NULL); labels <- item$labels %||% list(); labels[[locale]] %||% labels[[sub("-.*$", "", locale)]] %||% labels[["en"]] %||% equipment_id }
 .available_set <- function(db, values) { idx <- .equipment_index(db); ids <- unique(unlist(lapply(values, function(v) idx[[.equipment_norm(v)]] %||% character()))); out <- character(); pending <- ids; while(length(pending)){ id <- pending[[1L]]; pending <- pending[-1L]; if (id %in% out) next; out <- c(out, id); pending <- c(pending, .strings(((db$metadata$equipment %||% list())$items %||% list())[[id]]$implies)) }; out }
 .exercise_required <- function(ex) .strings(ex$requiredSetup)
-.searchable <- function(value) { x <- tolower(as.character(value %||% "")); x <- iconv(x, to="ASCII//TRANSLIT"); if (is.na(x)) x <- tolower(as.character(value %||% "")); gsub("[[:space:]]+", " ", gsub("[[:punct:]]+", " ", x)) }
+.searchable <- function(value) { x <- tolower(as.character(value %||% "")); y <- iconv(x, to="ASCII//TRANSLIT"); bad <- is.na(y); if (any(bad)) y[bad] <- x[bad]; gsub("[[:space:]]+", " ", gsub("[[:punct:]]+", " ", y)) }
 search_exercises <- function(db, query="", locale="en", available_equipment=NULL, include_partial=FALSE) {
   needle <- .searchable(query); exs <- db$exercises
   hits <- Filter(function(ex) { loc <- (ex$localizedNames %||% list())[[locale]] %||% list(); vals <- c(ex$exerciseId, loc$preferred %||% NULL, .strings(loc$aliases), .strings(loc$searchOnly), ex$source$name %||% NULL); any(grepl(needle, .searchable(vals), fixed=TRUE)) }, exs)
