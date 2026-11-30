@@ -12,6 +12,14 @@ guarantee that every commercial gym has every item.
 policy version. Intent `addEquipment`/`removeEquipment` apply after the
 preset. Explicit existing TrainingProfile equipment remains authoritative,
 then those explicit intent overrides apply. `custom` applies no preset and
-requires explicit normalized DB++ equipment; labels such as “bench” or
-“pullup bar” are not invented when they are absent from the DB++ equipment
-vocabulary.
+requires explicit normalized DB++ equipment.
+
+Environment profiles preserve the upstream equipment vocabulary used by the
+PLAN generator. Since v1.20, each exercise also has a multi-valued
+`requiredSetup` array from the canonical catalog in
+[`resources/equipment.json`](../resources/equipment.json). That catalog adds
+setup items such as `bench`, `adjustable_bench`, `squat_rack`, `power_rack`,
+`pull_up_bar`, `dip_station`, and support surfaces, with aliases and localized
+labels. Use `requiredSetup` for restricted-gym search and recommendations; use
+the profile vocabulary for the existing PLAN contract. See
+[Required setup and restricted-gym search](REQUIRED-SETUP.md).

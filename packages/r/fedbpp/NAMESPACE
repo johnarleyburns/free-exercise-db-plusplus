@@ -1,4 +1,6 @@
 export(load_database, load_relationships, family_for, family_members, related_exercises,
+       normalize_equipment, equipment_label, search_exercises, recommend_exercises,
+       exercise_instructions,
        read_workout, load_workout, write_workout, validate_workout, migrate_workout,
        export_health_workout, import_health_workout,
        read_workout_plan, write_workout_plan, validate_plan,

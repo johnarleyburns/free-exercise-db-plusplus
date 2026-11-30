@@ -38,6 +38,12 @@ print(workout.effective_sets(db))
 plan = Plan.load("examples/plans/periodized-0.2.json")
 print(analyze_plan(plan, db)["nativeCycle"])
 bench = db.get_exercise("Barbell_Bench_Press_-_Medium_Grip")
+
+# v1.20 equipment-aware search: only exercises performable with this inventory.
+hotel = {"dumbbell", "bench"}
+chest = db.recommend_exercises(hotel, muscle="chest")
+print([exercise.exercise_id for exercise in chest])
+print(db.get_exercise("Pullups").required_setup)  # ["pull_up_bar"]
 ```
 
 The helper never mutates source documents and does not infer energy, body mass, or muscle credits beyond DB++ direct/indirect/stabilizer semantics.

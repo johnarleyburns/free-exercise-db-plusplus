@@ -17,6 +17,7 @@ integration contract over all four engines.
 | Progression and CoachDecision | full | full native | full native | full native |
 | Adaptive coaching | full | full native | full native | full native |
 | Application request/result facade | full | full typed | full typed | full named-list |
+| Equipment-aware search/recommendations | full | full native | full native | full native |
 | Full health-data sidecar interop (FIT/HealthKit/Health Connect) | full projections; optional Garmin FIT binary SDK | full envelope + HealthKit bridge + FIT target | full envelope/projection; Android host bridge required | full sidecar envelope helpers |
 
 The repository also now includes a small portable C ABI under `packages/c` for
@@ -37,6 +38,20 @@ future observations.
 
 The fixture oracle is `fixtures/cross-language/`; Python remains the semantic
 oracle. Swift, Kotlin, and R consume the same canonical fixtures.
+
+## Required setup and localized instructions
+
+v1.20 adds a canonical `requiredSetup` array to every exercise and a
+multilingual equipment catalog under `metadata.equipment`. All four engines
+expose alias normalization, capability implications, exact-inventory filtering,
+partial-match filtering, and recommendation ranking. `requiredSetup` uses
+canonical IDs; upstream `source.equipment` remains preserved for compatibility.
+
+Each exercise also exposes localized instruction arrays under
+`localizedInstructions`. Resolution is `requested locale -> base language ->
+en`. Instruction translations are machine translated, provisional, and
+explicitly flagged; consumers must not present them as native-reviewed. See
+[Required setup and restricted-gym search](REQUIRED-SETUP.md).
 
 ## Localized exercise names
 

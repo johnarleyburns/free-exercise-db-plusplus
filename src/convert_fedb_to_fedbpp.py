@@ -24,13 +24,19 @@ import re
 from pathlib import Path
 from typing import Any
 
-SCHEMA_VERSION = "0.3.0"
-CONVERTER_VERSION = "0.8.1"
+try:  # script execution
+    from equipment_setup import EquipmentCatalog, infer_required_setup
+except ImportError:  # package execution: ``src.convert_fedb_to_fedbpp``
+    from .equipment_setup import EquipmentCatalog, infer_required_setup
+
+SCHEMA_VERSION = "0.4.0"
+CONVERTER_VERSION = "0.9.0"
 UPSTREAM_URL = "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
 CURATED_MANIFEST_PATH = Path(__file__).with_name("catalog_additions.json")
 LOCALIZATION_ROOT = Path(__file__).resolve().parents[1] / "translations"
 LOCALIZATION_MANIFEST_PATH = LOCALIZATION_ROOT / "locale-manifest.json"
 LOCALIZATION_EVIDENCE_PATH = LOCALIZATION_ROOT / "evidence.json"
+EQUIPMENT_CATALOG_PATH = Path(__file__).resolve().parents[1] / "resources" / "equipment.json"
 LOCALE_TAG = re.compile(r"^[a-z]{2,3}(?:-[A-Za-z]{4})?(?:-[A-Z]{2}|-[0-9]{3})?$")
 
 MUSCLES = [
@@ -1238,6 +1244,87 @@ def load_localization(exercise_ids: set[str]) -> tuple[dict[str, Any], dict[str,
         "catalogs": catalogs,
     }, localized
 
+def load_instruction_localization(
+    instructions_by_exercise: dict[str, list[str]],
+) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
+    """Load checked-in localized instruction catalogs.
+
+    The catalogs are generated ahead of time and committed; the build itself
+    never calls a translation service. Machine translations are explicitly
+    marked ``provisional`` and carry a machine-readable provenance reference.
+    """
+    if not LOCALIZATION_MANIFEST_PATH.exists():
+        return {}, {}
+    manifest = json.loads(LOCALIZATION_MANIFEST_PATH.read_text(encoding="utf-8"))
+    evidence = (
+        json.loads(LOCALIZATION_EVIDENCE_PATH.read_text(encoding="utf-8"))
+        if LOCALIZATION_EVIDENCE_PATH.exists()
+        else {"sources": {}}
+    )
+    paths = manifest.get("instructionCatalogs", {})
+    if not isinstance(paths, dict):
+        raise ValueError("instructionCatalogs must be an object")
+    supported = set(manifest.get("supportedLocales", []))
+    metadata: dict[str, Any] = {}
+    localized: dict[str, dict[str, Any]] = {}
+    for locale, relative in paths.items():
+        if locale not in supported or locale == "en":
+            raise ValueError(f"Instruction catalog locale is not supported: {locale}")
+        if not isinstance(relative, str):
+            raise ValueError(f"Instruction catalog path must be a string: {locale}")
+        path = LOCALIZATION_ROOT.parent / relative
+        if not path.exists():
+            raise ValueError(f"Instruction catalog does not exist: {path}")
+        catalog = json.loads(path.read_text(encoding="utf-8"))
+        if catalog.get("locale") != locale:
+            raise ValueError(f"Instruction catalog locale mismatch: {path}")
+        entries = catalog.get("instructions")
+        if not isinstance(entries, dict):
+            raise ValueError(f"Instruction catalog instructions must be an object: {path}")
+        source_refs = catalog.get("sourceRefs")
+        status = catalog.get("reviewStatus")
+        if not isinstance(source_refs, list) or not source_refs:
+            raise ValueError(f"Instruction catalog sourceRefs missing: {path}")
+        if not all(ref in evidence.get("sources", {}) for ref in source_refs):
+            raise ValueError(f"Unknown instruction catalog sourceRef: {path}")
+        if status not in {"reviewed", "provisional", "untranslated"}:
+            raise ValueError(f"Invalid instruction reviewStatus: {path}")
+        if set(entries) != set(instructions_by_exercise):
+            missing = sorted(set(instructions_by_exercise) - set(entries))
+            extra = sorted(set(entries) - set(instructions_by_exercise))
+            raise ValueError(
+                f"Instruction catalog exercise mismatch: {locale}; "
+                f"missing={missing[:5]} extra={extra[:5]}"
+            )
+        instruction_count = 0
+        for exercise_id, lines in entries.items():
+            source_lines = instructions_by_exercise[exercise_id]
+            if not isinstance(lines, list) or len(lines) != len(source_lines):
+                raise ValueError(f"Instruction count mismatch: {locale}/{exercise_id}")
+            if any(not isinstance(line, str) for line in lines):
+                raise ValueError(f"Non-string localized instruction: {locale}/{exercise_id}")
+            if any(source.strip() and not line.strip() for source, line in zip(source_lines, lines)):
+                raise ValueError(f"Empty localized instruction: {locale}/{exercise_id}")
+            instruction_count += len(lines)
+            localized.setdefault(exercise_id, {})[locale] = {
+                "instructions": lines,
+                "sourceRefs": source_refs,
+                "reviewStatus": status,
+                "machineTranslated": bool(catalog.get("machineTranslated", True)),
+            }
+        metadata[locale] = {
+            "source": relative,
+            "sha256": sha256_file(path),
+            "entryCount": len(entries),
+            "instructionCount": instruction_count,
+            "reviewedCount": len(entries) if status == "reviewed" else 0,
+            "provisionalCount": len(entries) if status == "provisional" else 0,
+            "untranslatedCount": len(entries) if status == "untranslated" else 0,
+            "sourceRefs": source_refs,
+        }
+    return metadata, localized
+
+
 def _curated_source(entry: dict[str, Any]) -> dict[str, Any]:
     """Build an original DB++ source-shaped record from the catalog manifest.
 
@@ -1378,6 +1465,25 @@ def convert(source_path: Path, completeness: str) -> dict[str, Any]:
     for exercise_id, names in localized_names.items():
         exercises[exercise_id]["localizedNames"] = names
 
+    equipment_catalog = EquipmentCatalog.load(EQUIPMENT_CATALOG_PATH)
+    instructions_by_exercise: dict[str, list[str]] = {}
+    for exercise_id, record in exercises.items():
+        required = infer_required_setup(record["source"], equipment_catalog)
+        unknown = set(required) - set(equipment_catalog.items)
+        if unknown:
+            raise ValueError(f"Unknown requiredSetup item for {exercise_id}: {sorted(unknown)}")
+        record["requiredSetup"] = required
+        instructions_by_exercise[exercise_id] = list(
+            record["source"].get("instructions") or []
+        )
+
+    instruction_metadata, localized_instructions = load_instruction_localization(
+        instructions_by_exercise
+    )
+    for exercise_id, entries in localized_instructions.items():
+        exercises[exercise_id]["localizedInstructions"] = entries
+    localization_metadata["instructionCatalogs"] = instruction_metadata
+
     # Canonical English aliases resolve to existing IDs. Preserve the original
     # upstream source record and localized names; add search terms to every locale.
     aliases_by_id = {
@@ -1431,6 +1537,7 @@ def convert(source_path: Path, completeness: str) -> dict[str, Any]:
                 "patterns": PATTERN_EVIDENCE,
             },
             "localization": localization_metadata,
+            "equipment": equipment_catalog.document,
             "muscleOntology": MUSCLES,
             "sourceExerciseCount": len(exercises),
             "upstreamExerciseCount": len(source),

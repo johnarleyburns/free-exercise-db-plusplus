@@ -32,8 +32,8 @@
   "missingInformation": [],
   "planningPolicy": "upper-lower-general-v1",
   "provenance": {
-    "dbConverterVersion": "0.8.1",
-    "dbSchemaVersion": "0.3.0",
+    "dbConverterVersion": "0.9.0",
+    "dbSchemaVersion": "0.4.0",
     "environmentPolicy": {
       "policyId": "commercial-gym-general-v1",
       "policyVersion": "1"

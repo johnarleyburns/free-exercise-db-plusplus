@@ -27,6 +27,29 @@ No schema or upstream exercise-ID contract changes. Existing non-English transla
 
 # Changelog
 
+## 1.20.0 - 2026-11-29
+
+- Add a canonical, multilingual 70-item equipment catalog and a multi-valued
+  `requiredSetup` array to every exercise. The array captures support setup
+  that upstream's single `source.equipment` string cannot, including bench,
+  rack, pull-up bar, dip station, box, wall, band, and strongman implements.
+- Add deterministic equipment alias normalization (`pullup bar`, `pull-up bar`,
+  and `pull up bar` resolve to `pull_up_bar`) plus one-way capability
+  implications for adjustable/decline benches, power racks, and pull-up/dip
+  stations.
+- Add localized equipment labels and localized exercise instructions for all
+  14 non-English supported locales. Translations are explicitly machine
+  translated, provisional, and checked in ahead of build time; the build does
+  not call a translation service.
+- Add equipment-aware search and recommendation APIs in Python, Swift, Kotlin,
+  and R: filter by a caller's actual inventory, request partial matches for
+  substitutions, and rank performable exercises by setup complexity.
+- Add release-contract validation requiring canonical setup IDs, complete
+  equipment-label coverage, and complete localized-instruction coverage.
+- Bump the database schema to 0.4.0 and converter to 0.9.0. Existing upstream
+  IDs, source records, muscle annotations, set credits, and workout schemas are
+  unchanged.
+
 ## 1.18.2 - 2026-11-02
 
 - Promote Garmin FIT binary ACTUAL import/export to a tested Python and Swift

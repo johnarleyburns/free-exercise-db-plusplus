@@ -12,6 +12,17 @@ val volume = workout.effectiveSets(database)
 val healthConnect = workout.toHealthConnect() // preserves dbppExerciseId
 ```
 
+Equipment-aware search uses the canonical `requiredSetup` arrays:
+
+```kotlin
+val hotel = setOf("dumbbell", "bench")
+val chest = database.recommendExercises(hotel, muscle = "chest")
+val presses = database.findExercises("press", availableEquipment = hotel)
+```
+
+Aliases such as `pullup bar`, `pull-up bar`, and localized labels resolve to the
+same canonical equipment ID.
+
 Run `./packages/kotlin/fedbpp/gradlew --no-daemon test --project-dir packages/kotlin/fedbpp`.
 
 Effective-set helpers read `metadata.setCredits`, exclude `volumeEligible=false`, and apply `dbpp-default-volume-v1` top-level set-type counting.

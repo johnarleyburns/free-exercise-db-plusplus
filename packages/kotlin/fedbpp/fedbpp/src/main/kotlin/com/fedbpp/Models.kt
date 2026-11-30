@@ -1,6 +1,9 @@
 package com.fedbpp
 
 import kotlinx.serialization.Serializable
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonPrimitive
 import kotlinx.serialization.json.contentOrNull
 import java.util.Locale
@@ -18,11 +21,19 @@ import java.util.Locale
     val sourceRefs: List<String> = emptyList(),
     val reviewStatus: String = "provisional"
 )
+@Serializable data class LocalizedExerciseInstructions(
+    val instructions: List<String>,
+    val sourceRefs: List<String> = emptyList(),
+    val reviewStatus: String = "provisional",
+    val machineTranslated: Boolean? = null
+)
 @Serializable data class Exercise(
     val exerciseId: String,
     val annotation: ExerciseAnnotation = ExerciseAnnotation(),
     val source: Map<String, kotlinx.serialization.json.JsonElement> = emptyMap(),
-    val localizedNames: Map<String, LocalizedExerciseName> = emptyMap()
+    val localizedNames: Map<String, LocalizedExerciseName> = emptyMap(),
+    val requiredSetup: List<String> = emptyList(),
+    val localizedInstructions: Map<String, LocalizedExerciseInstructions> = emptyMap()
 ) {
     private fun localeCandidates(locale: Locale): List<String> {
         val requested = locale.toLanguageTag()
@@ -45,6 +56,13 @@ import java.util.Locale
         localizedName(locale)?.preferred ?: source["name"]?.jsonPrimitive?.contentOrNull ?: exerciseId
     fun aliases(locale: Locale = Locale.getDefault()): List<String> =
         localizedName(locale)?.let { it.aliases + it.searchOnly } ?: emptyList()
+    fun localizedInstructionEntry(locale: Locale = Locale.getDefault()): LocalizedExerciseInstructions? =
+        localeCandidates(locale).firstNotNullOfOrNull { localizedInstructions[it] }
+    /** Localized instructions with locale -> base language -> English fallback. */
+    fun instructions(locale: Locale = Locale.getDefault()): List<String> =
+        localizedInstructionEntry(locale)?.instructions
+            ?: (source["instructions"] as? JsonArray)?.mapNotNull { (it as? JsonPrimitive)?.contentOrNull }
+            ?: emptyList()
 }
 @Serializable internal data class DatabaseDocument(val metadata: Map<String, kotlinx.serialization.json.JsonElement> = emptyMap(), val exercises: Map<String, Exercise> = emptyMap())
 @Serializable data class ExerciseFamily(val familyId: String, val name: String, val aliases: List<String> = emptyList())

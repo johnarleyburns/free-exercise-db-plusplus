@@ -49,6 +49,37 @@ final class FreeExerciseDBPlusPlusTests: XCTestCase {
     XCTAssertTrue(db.exercisesForEquipment("barbell").contains { $0.exerciseId == "Barbell_Bench_Press_-_Medium_Grip" })
   }
 
+  func testRequiredSetupAliasesAndRestrictedGymSearch() throws {
+    let root = repositoryRoot()
+    let db = try FEDatabase.load(url: root.appendingPathComponent("free-exercise-db-plusplus.json"))
+    XCTAssertEqual(try db.getExercise("Pullups").requiredSetupIDs, ["pull_up_bar"])
+    XCTAssertEqual(Set(try db.getExercise("Barbell_Bench_Press_-_Medium_Grip").requiredSetupIDs), ["barbell", "bench", "squat_rack"])
+    XCTAssertEqual(db.normalizeEquipment("pullup bar"), "pull_up_bar")
+    XCTAssertEqual(db.normalizeEquipment("PULL-UP BAR"), "pull_up_bar")
+    XCTAssertEqual(db.normalizeEquipment("dumbbells"), "dumbbell")
+    XCTAssertEqual(db.equipmentLabel("pull_up_bar", locale: Locale(identifier: "es")), "Barra de dominadas")
+
+    let inventory: Set<String> = ["dumbbell", "bench"]
+    let recommended = Set(db.recommendExercises(availableEquipment: inventory).map(\.exerciseId))
+    XCTAssertTrue(recommended.contains("Dumbbell_Bench_Press"))
+    XCTAssertTrue(recommended.contains("Pushups"))
+    XCTAssertFalse(recommended.contains("Barbell_Bench_Press_-_Medium_Grip"))
+    XCTAssertFalse(recommended.contains("Pullups"))
+    let search = db.findExercises(containing: "press", availableEquipment: inventory)
+    XCTAssertTrue(search.contains { $0.exerciseId == "Dumbbell_Bench_Press" })
+    XCTAssertFalse(search.contains { $0.exerciseId == "Barbell_Bench_Press_-_Medium_Grip" })
+  }
+
+  func testLocalizedInstructionsHaveFallback() throws {
+    let root = repositoryRoot()
+    let db = try FEDatabase.load(url: root.appendingPathComponent("free-exercise-db-plusplus.json"))
+    let exercise = try db.getExercise("Pullups")
+    XCTAssertEqual(exercise.instructions(for: Locale(identifier: "es")).count, exercise.instructions(for: Locale(identifier: "en")).count)
+    XCTAssertTrue(exercise.instructions(for: Locale(identifier: "es")).joined(separator: " ").lowercased().contains("barra"))
+    XCTAssertEqual(exercise.localizedInstructionEntry(for: Locale(identifier: "es"))?.machineTranslated, true)
+    XCTAssertEqual(exercise.instructions(for: Locale(identifier: "xx-YY")), exercise.instructions(for: Locale(identifier: "en")))
+  }
+
   func testOffsetAwareTimestampParsingAndFutureBoundaries() throws {
     XCTAssertNotNil(parseOffsetAwareTimestamp("2026-08-25T12:00:00Z"))
     XCTAssertEqual(parseOffsetAwareTimestamp("2026-08-25T12:00:00-05:00")?.offsetSeconds, -18_000)

@@ -34,5 +34,21 @@
     "ru": "translations/ru.json",
     "nl": "translations/nl.json",
     "it": "translations/it.json"
+  },
+  "instructionCatalogs": {
+    "es": "translations/instructions/es.json",
+    "de": "translations/instructions/de.json",
+    "zh-Hans": "translations/instructions/zh-Hans.json",
+    "zh-Hant": "translations/instructions/zh-Hant.json",
+    "pt-BR": "translations/instructions/pt-BR.json",
+    "fr": "translations/instructions/fr.json",
+    "ja": "translations/instructions/ja.json",
+    "ko": "translations/instructions/ko.json",
+    "hi": "translations/instructions/hi.json",
+    "ar": "translations/instructions/ar.json",
+    "he": "translations/instructions/he.json",
+    "ru": "translations/instructions/ru.json",
+    "nl": "translations/instructions/nl.json",
+    "it": "translations/instructions/it.json"
   }
 }

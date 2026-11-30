@@ -162,7 +162,8 @@ jobs:
             mapping-loss.schema.json \
             exercise-relationships.json \
             exercise-relationships.schema.json \
-            family-interop-mapping.schema.json > SHA256SUMS
+            family-interop-mapping.schema.json \
+            resources/equipment.json > SHA256SUMS
           sha256sum translations.tar.gz >> SHA256SUMS
           (cd reports/interop && sha256sum garmin-fit-families.json) >> SHA256SUMS
           (cd reports/relationships && sha256sum summary.json) >> SHA256SUMS
@@ -188,6 +189,7 @@ jobs:
             exercise-relationships.json \
             exercise-relationships.schema.json \
             family-interop-mapping.schema.json \
+            resources/equipment.json \
             translations.tar.gz \
             reports/interop/garmin-fit-families.json \
             reports/relationships/summary.json \
@@ -214,6 +216,7 @@ jobs:
             docs/WORKOUT-INTENT.md \
             docs/GOAL-RESOLUTION.md \
             docs/ENVIRONMENT-PROFILES.md \
+            docs/REQUIRED-SETUP.md \
             docs/LANGUAGE-CAPABILITIES.md \
             docs/PLAN-EVALUATION.md \
             docs/TRAINING-STATE.md \

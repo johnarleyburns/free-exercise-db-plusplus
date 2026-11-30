@@ -32,6 +32,13 @@
       "license": "MIT",
       "licenseUrl": "https://github.com/muxuezzz/exercises-dataset-zh-cn/blob/main/LICENSE",
       "use": "Simplified Chinese exercise names matched by exact English source name; retained as provisional until native fitness review."
+    },
+    "google-translate": {
+      "title": "Google Translate (machine translation)",
+      "url": "https://translate.google.com/",
+      "license": "Google Translate Terms of Service",
+      "licenseUrl": "https://cloud.google.com/terms",
+      "use": "Machine-translated exercise instructions and equipment labels generated ahead of build time. Entries remain provisional and must not be presented as native-reviewed."
     }
   }
 }

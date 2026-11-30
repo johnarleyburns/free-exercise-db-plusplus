@@ -1,0 +1,1776 @@
+{
+  "schemaVersion": "1.0.0",
+  "defaultLocale": "en",
+  "supportedLocales": [
+    "en",
+    "es",
+    "de",
+    "zh-Hans",
+    "zh-Hant",
+    "pt-BR",
+    "fr",
+    "ja",
+    "ko",
+    "hi",
+    "ar",
+    "he",
+    "ru",
+    "nl",
+    "it"
+  ],
+  "items": {
+    "barbell": {
+      "labels": {
+        "en": "Barbell",
+        "es": "Barra",
+        "de": "Langhantel",
+        "zh-Hans": "杠铃",
+        "zh-Hant": "槓鈴",
+        "pt-BR": "Barra",
+        "fr": "Barre",
+        "ja": "バーベル",
+        "ko": "바벨",
+        "hi": "बारबेल",
+        "ar": "بار حديد",
+        "he": "מוט",
+        "ru": "Штанга",
+        "nl": "Halterstang",
+        "it": "Bilanciere"
+      },
+      "aliases": [
+        "bar",
+        "barbell",
+        "olympic bar",
+        "straight bar"
+      ],
+      "implies": []
+    },
+    "dumbbell": {
+      "labels": {
+        "en": "Dumbbell",
+        "es": "Mancuerna",
+        "de": "Kurzhantel",
+        "zh-Hans": "哑铃",
+        "zh-Hant": "啞鈴",
+        "pt-BR": "Haltere",
+        "fr": "Haltère",
+        "ja": "ダンベル",
+        "ko": "덤벨",
+        "hi": "डम्बल",
+        "ar": "دمبل",
+        "he": "משקולת יד",
+        "ru": "Гантель",
+        "nl": "Halter",
+        "it": "Manubrio"
+      },
+      "aliases": [
+        "dumbbell",
+        "dumbell",
+        "hand weight"
+      ],
+      "implies": []
+    },
+    "kettlebell": {
+      "labels": {
+        "en": "Kettlebell",
+        "es": "Pesa rusa",
+        "de": "Kettlebell",
+        "zh-Hans": "壶铃",
+        "zh-Hant": "壺鈴",
+        "pt-BR": "Kettlebell",
+        "fr": "Kettlebell",
+        "ja": "ケトルベル",
+        "ko": "케틀벨",
+        "hi": "केटलबेल",
+        "ar": "كيتل بيل",
+        "he": "קטלבל",
+        "ru": "Гиря",
+        "nl": "Kettlebell",
+        "it": "Kettlebell"
+      },
+      "aliases": [
+        "kettlebell",
+        "kettle bell",
+        "kb"
+      ],
+      "implies": []
+    },
+    "ez_curl_bar": {
+      "labels": {
+        "en": "EZ Curl Bar",
+        "es": "Barra EZ",
+        "de": "SZ-Stange",
+        "zh-Hans": "EZ 曲杆",
+        "zh-Hant": "EZ 曲槓",
+        "pt-BR": "Barra W",
+        "fr": "Barre EZ",
+        "ja": "EZバー",
+        "ko": "EZ 바",
+        "hi": "EZ कर्ल बार",
+        "ar": "بار EZ",
+        "he": "מוט EZ",
+        "ru": "EZ-гриф",
+        "nl": "EZ-stang",
+        "it": "Bilanciere EZ"
+      },
+      "aliases": [
+        "ez bar",
+        "ez-curl bar",
+        "e-z curl bar",
+        "curl bar",
+        "sz bar"
+      ],
+      "implies": []
+    },
+    "trap_bar": {
+      "labels": {
+        "en": "Trap Bar",
+        "es": "Barra trap",
+        "de": "Trap-Stange",
+        "zh-Hans": "六角杠铃",
+        "zh-Hant": "六角槓鈴",
+        "pt-BR": "Barra trapézio",
+        "fr": "Barre trapèze",
+        "ja": "トラップバー",
+        "ko": "트랩 바",
+        "hi": "ट्रैप बार",
+        "ar": "بار تراب",
+        "he": "מוט טראפ",
+        "ru": "Трап-гриф",
+        "nl": "Trapstang",
+        "it": "Bilanciere trap"
+      },
+      "aliases": [
+        "trap bar",
+        "hex bar",
+        "shrug bar"
+      ],
+      "implies": []
+    },
+    "axle_bar": {
+      "labels": {
+        "en": "Axle Bar",
+        "es": "Barra maciza",
+        "de": "Achsstange",
+        "zh-Hans": "粗杠",
+        "zh-Hant": "粗槓",
+        "pt-BR": "Barra grossa",
+        "fr": "Barre épaisse",
+        "ja": "アクスルバー",
+        "ko": "액슬 바",
+        "hi": "एक्सल बार",
+        "ar": "بار محور",
+        "he": "בר סרן",
+        "ru": "Толстый гриф",
+        "nl": "Axle bar",
+        "it": "Barra dell'asse"
+      },
+      "aliases": [
+        "axle",
+        "axle bar",
+        "thick bar"
+      ],
+      "implies": []
+    },
+    "weight_plate": {
+      "labels": {
+        "en": "Weight Plate",
+        "es": "Disco",
+        "de": "Hantelscheibe",
+        "zh-Hans": "杠铃片",
+        "zh-Hant": "槓片",
+        "pt-BR": "Anilha",
+        "fr": "Disque",
+        "ja": "ウェイトプレート",
+        "ko": "웨이트 플레이트",
+        "hi": "वेट प्लेट",
+        "ar": "قرص وزن",
+        "he": "פלטת משקל",
+        "ru": "Блин",
+        "nl": "Gewichtsschijf",
+        "it": "Disco"
+      },
+      "aliases": [
+        "plate",
+        "weight plate",
+        "disc"
+      ],
+      "implies": []
+    },
+    "chain": {
+      "labels": {
+        "en": "Chains",
+        "es": "Cadenas",
+        "de": "Ketten",
+        "zh-Hans": "链条",
+        "zh-Hant": "鏈條",
+        "pt-BR": "Correntes",
+        "fr": "Chaînes",
+        "ja": "チェーン",
+        "ko": "쇠사슬",
+        "hi": "चेन",
+        "ar": "سلاسل",
+        "he": "שרשראות",
+        "ru": "Цепи",
+        "nl": "Ketens",
+        "it": "Catene"
+      },
+      "aliases": [
+        "chain",
+        "chains"
+      ],
+      "implies": []
+    },
+    "cable_machine": {
+      "labels": {
+        "en": "Cable Machine",
+        "es": "Máquina de poleas",
+        "de": "Kabelzug",
+        "zh-Hans": "绳索器械",
+        "zh-Hant": "繩索器械",
+        "pt-BR": "Máquina de polias",
+        "fr": "Machine à poulies",
+        "ja": "ケーブルマシン",
+        "ko": "케이블 머신",
+        "hi": "केबल मशीन",
+        "ar": "جهاز كابل",
+        "he": "מכונת כבלים",
+        "ru": "Блочный тренажёр",
+        "nl": "Kabelmachine",
+        "it": "Macchina per cavi"
+      },
+      "aliases": [
+        "cable",
+        "cable station",
+        "pulley",
+        "functional trainer",
+        "cable crossover"
+      ],
+      "implies": []
+    },
+    "machine": {
+      "labels": {
+        "en": "Resistance Machine",
+        "es": "Máquina de fuerza",
+        "de": "Kraftmaschine",
+        "zh-Hans": "阻力器械",
+        "zh-Hant": "阻力器械",
+        "pt-BR": "Máquina de força",
+        "fr": "Machine de musculation",
+        "ja": "筋力マシン",
+        "ko": "웨이트 머신",
+        "hi": "वेट मशीन",
+        "ar": "جهاز مقاومة",
+        "he": "מכונת התנגדות",
+        "ru": "Силовой тренажёр",
+        "nl": "Krachtmachine",
+        "it": "Macchina per pesi"
+      },
+      "aliases": [
+        "machine",
+        "gym machine",
+        "selectorized machine"
+      ],
+      "implies": []
+    },
+    "smith_machine": {
+      "labels": {
+        "en": "Smith Machine",
+        "es": "Máquina Smith",
+        "de": "Smith-Maschine",
+        "zh-Hans": "史密斯机",
+        "zh-Hant": "史密斯機",
+        "pt-BR": "Máquina Smith",
+        "fr": "Machine Smith",
+        "ja": "スミスマシン",
+        "ko": "스미스 머신",
+        "hi": "स्मिथ मशीन",
+        "ar": "جهاز سميث",
+        "he": "מכונת סמית'",
+        "ru": "Тренажёр Смита",
+        "nl": "Smith-machine",
+        "it": "Macchina Smith"
+      },
+      "aliases": [
+        "smith",
+        "smith machine"
+      ],
+      "implies": []
+    },
+    "leg_press_machine": {
+      "labels": {
+        "en": "Leg Press Machine",
+        "es": "Máquina de prensa de piernas",
+        "de": "Beinpresse",
+        "zh-Hans": "腿举机",
+        "zh-Hant": "腿舉機",
+        "pt-BR": "Máquina de leg press",
+        "fr": "Presse à jambes",
+        "ja": "レッグプレスマシン",
+        "ko": "레그 프레스 머신",
+        "hi": "लेग प्रेस मशीन",
+        "ar": "جهاز ضغط الأرجل",
+        "he": "מכונת לחיצת רגליים",
+        "ru": "Тренажёр жима ногами",
+        "nl": "Beenpressmachine",
+        "it": "Macchina per pressa per gambe"
+      },
+      "aliases": [
+        "leg press",
+        "leg press machine"
+      ],
+      "implies": []
+    },
+    "hack_squat_machine": {
+      "labels": {
+        "en": "Hack Squat Machine",
+        "es": "Máquina de hack squat",
+        "de": "Hack-Squat-Maschine",
+        "zh-Hans": "哈克深蹲机",
+        "zh-Hant": "哈克深蹲機",
+        "pt-BR": "Máquina de hack squat",
+        "fr": "Hack Squat Machine",
+        "ja": "ハックスクワットマシン",
+        "ko": "핵 스쿼트 머신",
+        "hi": "हैक स्क्वाट मशीन",
+        "ar": "جهاز هاك سكوات",
+        "he": "מכונת האק סקוואט",
+        "ru": "Тренажёр хак-присед",
+        "nl": "Hack squat machine",
+        "it": "Macchina hack squat"
+      },
+      "aliases": [
+        "hack squat",
+        "hack squat machine"
+      ],
+      "implies": []
+    },
+    "bench": {
+      "labels": {
+        "en": "Flat Bench",
+        "es": "Banco plano",
+        "de": "Flachbank",
+        "zh-Hans": "平凳",
+        "zh-Hant": "平凳",
+        "pt-BR": "Banco plano",
+        "fr": "Banc plat",
+        "ja": "フラットベンチ",
+        "ko": "플랫 벤치",
+        "hi": "फ्लैट बेंच",
+        "ar": "مقعد مستوي",
+        "he": "ספסל שטוח",
+        "ru": "Горизонтальная скамья",
+        "nl": "Vlakke bank",
+        "it": "Panca piana"
+      },
+      "aliases": [
+        "bench",
+        "flat bench",
+        "weight bench"
+      ],
+      "implies": []
+    },
+    "adjustable_bench": {
+      "labels": {
+        "en": "Adjustable Bench",
+        "es": "Banco ajustable",
+        "de": "Verstellbare Bank",
+        "zh-Hans": "可调节训练凳",
+        "zh-Hant": "可調節訓練凳",
+        "pt-BR": "Banco ajustável",
+        "fr": "Banc réglable",
+        "ja": "アジャスタブルベンチ",
+        "ko": "조절식 벤치",
+        "hi": "एडजस्टेबल बेंच",
+        "ar": "مقعد قابل للتعديل",
+        "he": "ספסל מתכוונן",
+        "ru": "Регулируемая скамья",
+        "nl": "Verstelbare bank",
+        "it": "Panca regolabile"
+      },
+      "aliases": [
+        "adjustable bench",
+        "incline bench",
+        "fid bench"
+      ],
+      "implies": [
+        "bench"
+      ]
+    },
+    "decline_bench": {
+      "labels": {
+        "en": "Decline Bench",
+        "es": "Banco declinado",
+        "de": "Negativbank",
+        "zh-Hans": "下斜训练凳",
+        "zh-Hant": "下斜訓練凳",
+        "pt-BR": "Banco declinado",
+        "fr": "Banc décliné",
+        "ja": "デクラインベンチ",
+        "ko": "디클라인 벤치",
+        "hi": "डिक्लाइन बेंच",
+        "ar": "مقعد مايل للأسفل",
+        "he": "ספסל בשיפוע שלילי",
+        "ru": "Скамья с отрицательным наклоном",
+        "nl": "Negatieve bank",
+        "it": "Panca declinata"
+      },
+      "aliases": [
+        "decline bench"
+      ],
+      "implies": [
+        "bench"
+      ]
+    },
+    "preacher_bench": {
+      "labels": {
+        "en": "Preacher Bench",
+        "es": "Banco Scott",
+        "de": "Scott-Bank",
+        "zh-Hans": "牧师凳",
+        "zh-Hant": "牧師凳",
+        "pt-BR": "Banco Scott",
+        "fr": "Banc Larry Scott",
+        "ja": "プリーチャーベンチ",
+        "ko": "프리처 벤치",
+        "hi": "प्रीचर बेंच",
+        "ar": "مقعد سكوت",
+        "he": "ספסל פריצ'ר",
+        "ru": "Скамья Скотта",
+        "nl": "Preacher bank",
+        "it": "Panca Scott"
+      },
+      "aliases": [
+        "preacher bench",
+        "preacher curl bench",
+        "scott bench"
+      ],
+      "implies": [
+        "bench"
+      ]
+    },
+    "squat_rack": {
+      "labels": {
+        "en": "Squat Rack",
+        "es": "Rack de sentadillas",
+        "de": "Kniebeugenständer",
+        "zh-Hans": "深蹲架",
+        "zh-Hant": "深蹲架",
+        "pt-BR": "Rack de agachamento",
+        "fr": "Support à squats",
+        "ja": "スクワットラック",
+        "ko": "스쿼트 랙",
+        "hi": "स्क्वाट रैक",
+        "ar": "حامل سكوات",
+        "he": "מעמד סקוואט",
+        "ru": "Стойки для приседаний",
+        "nl": "Squat rek",
+        "it": "Rack per squat"
+      },
+      "aliases": [
+        "squat rack",
+        "rack",
+        "half rack",
+        "barbell rack",
+        "stands"
+      ],
+      "implies": []
+    },
+    "power_rack": {
+      "labels": {
+        "en": "Power Rack",
+        "es": "Jaula de potencia",
+        "de": "Power Rack",
+        "zh-Hans": "力量架",
+        "zh-Hant": "力量架",
+        "pt-BR": "Gaiola de agachamento",
+        "fr": "Cage de force",
+        "ja": "パワーラック",
+        "ko": "파워 랙",
+        "hi": "पावर रैक",
+        "ar": "قفص قوة",
+        "he": "כלוב כוח",
+        "ru": "Силовая рама",
+        "nl": "Power rack",
+        "it": "Power rack"
+      },
+      "aliases": [
+        "power rack",
+        "full rack",
+        "cage",
+        "squat cage",
+        "pins"
+      ],
+      "implies": [
+        "squat_rack"
+      ]
+    },
+    "pull_up_bar": {
+      "labels": {
+        "en": "Pull-Up Bar",
+        "es": "Barra de dominadas",
+        "de": "Klimmzugstange",
+        "zh-Hans": "引体向上杆",
+        "zh-Hant": "引體向上桿",
+        "pt-BR": "Barra fixa",
+        "fr": "Barre de traction",
+        "ja": "懸垂バー",
+        "ko": "풀업 바",
+        "hi": "पुल-अप बार",
+        "ar": "بار عقلة",
+        "he": "מוט משיכה",
+        "ru": "Турник",
+        "nl": "Optrekstang",
+        "it": "Sbarra per trazioni"
+      },
+      "aliases": [
+        "pull up bar",
+        "pullup bar",
+        "chin up bar",
+        "chinup bar",
+        "doorway pull-up bar"
+      ],
+      "implies": []
+    },
+    "pull_up_dip_station": {
+      "labels": {
+        "en": "Pull-Up/Dip Station",
+        "es": "Estación de dominadas y paralelas",
+        "de": "Klimmzug-/Dip-Station",
+        "zh-Hans": "引体/双杠架",
+        "zh-Hant": "引體/雙槓架",
+        "pt-BR": "Estação de barra fixa e paralelas",
+        "fr": "Station traction/dips",
+        "ja": "懸垂・ディップスタンド",
+        "ko": "풀업·딥 스테이션",
+        "hi": "पुल-अप/डिप स्टेशन",
+        "ar": "جهاز عقلة ومتوازي",
+        "he": "עמדת משיכה/מקבילים",
+        "ru": "Турник и брусья",
+        "nl": "Optrek-/dipstation",
+        "it": "Stazione trazioni/dip"
+      },
+      "aliases": [
+        "pull up dip station",
+        "pullup dip station",
+        "power tower"
+      ],
+      "implies": [
+        "pull_up_bar",
+        "dip_station"
+      ]
+    },
+    "dip_station": {
+      "labels": {
+        "en": "Dip Station",
+        "es": "Paralelas",
+        "de": "Dip-Barren",
+        "zh-Hans": "双杠架",
+        "zh-Hant": "雙槓架",
+        "pt-BR": "Barras paralelas",
+        "fr": "Barres parallèles",
+        "ja": "ディップスタンド",
+        "ko": "딥 스테이션",
+        "hi": "डिप स्टेशन",
+        "ar": "جهاز متوازي",
+        "he": "מקבילים",
+        "ru": "Брусья",
+        "nl": "Dip station",
+        "it": "Parallele"
+      },
+      "aliases": [
+        "dip station",
+        "parallel bars",
+        "dip bars",
+        "dip stand"
+      ],
+      "implies": []
+    },
+    "rings": {
+      "labels": {
+        "en": "Gymnastic Rings",
+        "es": "Anillos de gimnasia",
+        "de": "Gymnastikringe",
+        "zh-Hans": "体操吊环",
+        "zh-Hant": "體操吊環",
+        "pt-BR": "Anéis de Ginástica",
+        "fr": "Anneaux de gymnastique",
+        "ja": "体操リング",
+        "ko": "체조 링",
+        "hi": "जिम्नास्टिक रिंग्स",
+        "ar": "حلقات جمباز",
+        "he": "טבעות התעמלות",
+        "ru": "Гимнастические кольца",
+        "nl": "Gymnastiekringen",
+        "it": "Anelli da ginnastica"
+      },
+      "aliases": [
+        "rings",
+        "gymnastic rings",
+        "ring"
+      ],
+      "implies": []
+    },
+    "suspension_trainer": {
+      "labels": {
+        "en": "Suspension Trainer",
+        "es": "Arnés de suspensión",
+        "de": "Suspension-Trainer",
+        "zh-Hans": "悬吊训练带",
+        "zh-Hant": "懸吊訓練帶",
+        "pt-BR": "Faixa de suspensão",
+        "fr": "Sangle de suspension",
+        "ja": "サスペンショントレーナー",
+        "ko": "서스펜션 트레이너",
+        "hi": "सस्पेंशन ट्रेनर",
+        "ar": "جهاز تعليق",
+        "he": "מאמן השעיה",
+        "ru": "Петли TRX",
+        "nl": "TRX-suspensietrainer",
+        "it": "Sospensione TRX"
+      },
+      "aliases": [
+        "suspension trainer",
+        "trx",
+        "straps",
+        "suspension straps"
+      ],
+      "implies": []
+    },
+    "resistance_band": {
+      "labels": {
+        "en": "Resistance Band",
+        "es": "Banda elástica",
+        "de": "Widerstandsband",
+        "zh-Hans": "弹力带",
+        "zh-Hant": "彈力帶",
+        "pt-BR": "Banda de resistência",
+        "fr": "Bande de résistance",
+        "ja": "レジスタンスバンド",
+        "ko": "저항 밴드",
+        "hi": "रेज़िस्टेंस बैंड",
+        "ar": "شريط مقاومة",
+        "he": "גומי התנגדות",
+        "ru": "Резиновая петля",
+        "nl": "Weerstandsband",
+        "it": "Elastico"
+      },
+      "aliases": [
+        "resistance band",
+        "band",
+        "bands",
+        "elastic band",
+        "loop band",
+        "tube band"
+      ],
+      "implies": []
+    },
+    "medicine_ball": {
+      "labels": {
+        "en": "Medicine Ball",
+        "es": "Balón medicinal",
+        "de": "Medizinball",
+        "zh-Hans": "药球",
+        "zh-Hant": "藥球",
+        "pt-BR": "Bola medicinal",
+        "fr": "Médecine-ball",
+        "ja": "メディシンボール",
+        "ko": "메디신 볼",
+        "hi": "मेडिसिन बॉल",
+        "ar": "كرة طبية",
+        "he": "כדור רפואי",
+        "ru": "Медбол",
+        "nl": "Medicine bal",
+        "it": "Palla medica"
+      },
+      "aliases": [
+        "medicine ball",
+        "med ball",
+        "slam ball"
+      ],
+      "implies": []
+    },
+    "exercise_ball": {
+      "labels": {
+        "en": "Exercise Ball",
+        "es": "Fitball",
+        "de": "Gymnastikball",
+        "zh-Hans": "健身球",
+        "zh-Hant": "健身球",
+        "pt-BR": "Bola de exercício",
+        "fr": "Ballon d'exercice",
+        "ja": "エクササイズボール",
+        "ko": "짐볼",
+        "hi": "एक्सरसाइज़ बॉल",
+        "ar": "كرة تمارين",
+        "he": "כדור אימון",
+        "ru": "Фитбол",
+        "nl": "Gymnastiekbal",
+        "it": "Fitball"
+      },
+      "aliases": [
+        "exercise ball",
+        "stability ball",
+        "swiss ball",
+        "fitball"
+      ],
+      "implies": []
+    },
+    "foam_roller": {
+      "labels": {
+        "en": "Foam Roller",
+        "es": "Rodillo de espuma",
+        "de": "Faszienrolle",
+        "zh-Hans": "泡沫轴",
+        "zh-Hant": "泡沫軸",
+        "pt-BR": "Rolo de espuma",
+        "fr": "Rouleau en mousse",
+        "ja": "フォームローラー",
+        "ko": "폼롤러",
+        "hi": "फोम रोलर",
+        "ar": "أسطوانة فوم",
+        "he": "גליל קצף",
+        "ru": "Массажный ролл",
+        "nl": "Foam roller",
+        "it": "Foam roller"
+      },
+      "aliases": [
+        "foam roller",
+        "roller"
+      ],
+      "implies": []
+    },
+    "ab_wheel": {
+      "labels": {
+        "en": "Ab Wheel",
+        "es": "Rueda abdominal",
+        "de": "Ab-Rad",
+        "zh-Hans": "健腹轮",
+        "zh-Hant": "健腹輪",
+        "pt-BR": "Roda Abdominal",
+        "fr": "Roue abdominale",
+        "ja": "アブローラー",
+        "ko": "복근 롤러",
+        "hi": "एब व्हील",
+        "ar": "عجلة بطن",
+        "he": "גלגל בטן",
+        "ru": "Колесо для пресса",
+        "nl": "Ab-wiel",
+        "it": "Ruota per addominali"
+      },
+      "aliases": [
+        "ab wheel",
+        "ab roller",
+        "abdominal wheel"
+      ],
+      "implies": []
+    },
+    "balance_board": {
+      "labels": {
+        "en": "Balance Board",
+        "es": "Tabla de equilibrio",
+        "de": "Balance-Board",
+        "zh-Hans": "平衡板",
+        "zh-Hant": "平衡板",
+        "pt-BR": "Quadro de equilíbrio",
+        "fr": "Planche d'équilibre",
+        "ja": "バランスボード",
+        "ko": "밸런스 보드",
+        "hi": "बैलेंस बोर्ड",
+        "ar": "لوح توازن",
+        "he": "לוח איזון",
+        "ru": "Балансировочная платформа",
+        "nl": "Balansbord",
+        "it": "Tavola di equilibrio"
+      },
+      "aliases": [
+        "balance board",
+        "wobble board"
+      ],
+      "implies": []
+    },
+    "tib_bar": {
+      "labels": {
+        "en": "Tib Bar",
+        "es": "Barra tibial",
+        "de": "Tib-Bar",
+        "zh-Hans": "胫骨训练杆",
+        "zh-Hant": "脛骨訓練桿",
+        "pt-BR": "Barra Tib",
+        "fr": "Barre Tib",
+        "ja": "ティビアバー",
+        "ko": "티비아 바",
+        "hi": "टिब बार",
+        "ar": "بار تيب",
+        "he": "טיב בר",
+        "ru": "Тиб-бар",
+        "nl": "Tib Bar",
+        "it": "Tib Bar"
+      },
+      "aliases": [
+        "tib bar",
+        "tibialis bar"
+      ],
+      "implies": []
+    },
+    "head_harness": {
+      "labels": {
+        "en": "Head Harness",
+        "es": "Arnés para la cabeza",
+        "de": "Kopfgeschirr",
+        "zh-Hans": "头部负重带",
+        "zh-Hant": "頭部負重帶",
+        "pt-BR": "Arnês de cabeça",
+        "fr": "Harnais de tête",
+        "ja": "ヘッドハーネス",
+        "ko": "헤드 하네스",
+        "hi": "हेड हार्नेस",
+        "ar": "حزام رأس",
+        "he": "רתמת ראש",
+        "ru": "Ремень для шеи",
+        "nl": "Hoofd harnas",
+        "it": "Imbracatura per la testa"
+      },
+      "aliases": [
+        "head harness",
+        "neck harness"
+      ],
+      "implies": []
+    },
+    "wrist_roller": {
+      "labels": {
+        "en": "Wrist Roller",
+        "es": "Rodillo de muñeca",
+        "de": "Handgelenkroller",
+        "zh-Hans": "腕力滚轮",
+        "zh-Hant": "腕力滾輪",
+        "pt-BR": "Rolo de pulso",
+        "fr": "Rouleau de poignet",
+        "ja": "リストローラー",
+        "ko": "리스트 롤러",
+        "hi": "रिस्ट रोलर",
+        "ar": "بكرة رسغ",
+        "he": "רולר לשורש כף היד",
+        "ru": "Ролик для запястий",
+        "nl": "Polsroller",
+        "it": "Rullo da polso"
+      },
+      "aliases": [
+        "wrist roller",
+        "forearm roller"
+      ],
+      "implies": []
+    },
+    "landmine": {
+      "labels": {
+        "en": "Landmine",
+        "es": "Landmine",
+        "de": "Landmine",
+        "zh-Hans": "地雷管",
+        "zh-Hant": "地雷管",
+        "pt-BR": "Landmine",
+        "fr": "Landmine",
+        "ja": "ランドマイン",
+        "ko": "랜드마인",
+        "hi": "लैंडमाइन",
+        "ar": "لاندماين",
+        "he": "לנדמיין",
+        "ru": "Ландмайн",
+        "nl": "Landmine",
+        "it": "Landmine"
+      },
+      "aliases": [
+        "landmine",
+        "landmine attachment"
+      ],
+      "implies": []
+    },
+    "plyo_box": {
+      "labels": {
+        "en": "Plyo Box",
+        "es": "Caja plyo",
+        "de": "Plyo-Box",
+        "zh-Hans": "跳箱",
+        "zh-Hant": "跳箱",
+        "pt-BR": "Caixa pliométrica",
+        "fr": "Plio-box",
+        "ja": "プライオボックス",
+        "ko": "플라이오 박스",
+        "hi": "प्लायो बॉक्स",
+        "ar": "صندوق بليو",
+        "he": "קופסת פליו",
+        "ru": "Плиобокс",
+        "nl": "Plyo-doos",
+        "it": "Scatola Plio"
+      },
+      "aliases": [
+        "plyo box",
+        "box",
+        "jump box",
+        "platform"
+      ],
+      "implies": []
+    },
+    "step_platform": {
+      "labels": {
+        "en": "Step Platform",
+        "es": "Step",
+        "de": "Stufenplattform",
+        "zh-Hans": "踏板",
+        "zh-Hant": "踏板",
+        "pt-BR": "Plataforma de degraus",
+        "fr": "Plateforme marchepied",
+        "ja": "ステップ台",
+        "ko": "스텝 플랫폼",
+        "hi": "स्टेप प्लेटफ़ॉर्म",
+        "ar": "منصة خطوة",
+        "he": "פלטפורמת צעדים",
+        "ru": "Степ-платформа",
+        "nl": "Stap-platform",
+        "it": "Piattaforma a gradini"
+      },
+      "aliases": [
+        "step",
+        "step platform",
+        "bench step",
+        "stair"
+      ],
+      "implies": []
+    },
+    "wall": {
+      "labels": {
+        "en": "Wall",
+        "es": "Pared",
+        "de": "Wand",
+        "zh-Hans": "墙壁",
+        "zh-Hant": "牆壁",
+        "pt-BR": "Parede",
+        "fr": "Mur",
+        "ja": "壁",
+        "ko": "벽",
+        "hi": "दीवार",
+        "ar": "جدار",
+        "he": "קיר",
+        "ru": "Стена",
+        "nl": "Muur",
+        "it": "Parete"
+      },
+      "aliases": [
+        "wall"
+      ],
+      "implies": []
+    },
+    "chair": {
+      "labels": {
+        "en": "Chair",
+        "es": "Silla",
+        "de": "Stuhl",
+        "zh-Hans": "椅子",
+        "zh-Hant": "椅子",
+        "pt-BR": "Cadeira",
+        "fr": "Chaise",
+        "ja": "椅子",
+        "ko": "의자",
+        "hi": "कुर्सी",
+        "ar": "كرسي",
+        "he": "כיסא",
+        "ru": "Стул",
+        "nl": "Stoel",
+        "it": "Sedia"
+      },
+      "aliases": [
+        "chair",
+        "seat"
+      ],
+      "implies": []
+    },
+    "towel": {
+      "labels": {
+        "en": "Towel",
+        "es": "Toalla",
+        "de": "Handtuch",
+        "zh-Hans": "毛巾",
+        "zh-Hant": "毛巾",
+        "pt-BR": "Toalha",
+        "fr": "Serviette",
+        "ja": "タオル",
+        "ko": "수건",
+        "hi": "तौलिया",
+        "ar": "منشفة",
+        "he": "מגבת",
+        "ru": "Полотенце",
+        "nl": "Handdoek",
+        "it": "Asciugamano"
+      },
+      "aliases": [
+        "towel"
+      ],
+      "implies": []
+    },
+    "sled": {
+      "labels": {
+        "en": "Sled",
+        "es": "Trineo",
+        "de": "Schlitten",
+        "zh-Hans": "雪橇",
+        "zh-Hant": "雪橇",
+        "pt-BR": "Trenó",
+        "fr": "Traîneau",
+        "ja": "ソリ",
+        "ko": "슬레드",
+        "hi": "स्लेड",
+        "ar": "زلاجة",
+        "he": "מזחלת",
+        "ru": "Сани",
+        "nl": "Slee",
+        "it": "Slitta"
+      },
+      "aliases": [
+        "sled",
+        "prowler",
+        "weight sled",
+        "drag sled"
+      ],
+      "implies": []
+    },
+    "battle_ropes": {
+      "labels": {
+        "en": "Battle Ropes",
+        "es": "Cuerdas de batalla",
+        "de": "Kampfseile",
+        "zh-Hans": "战绳",
+        "zh-Hant": "戰繩",
+        "pt-BR": "Cordas de Batalha",
+        "fr": "Cordes de combat",
+        "ja": "バトルロープ",
+        "ko": "배틀 로프",
+        "hi": "बैटल रोप्स",
+        "ar": "حبال معركة",
+        "he": "חבלי קרב",
+        "ru": "Боевые канаты",
+        "nl": "Gevechtstouwen",
+        "it": "Corde da battaglia"
+      },
+      "aliases": [
+        "battle ropes",
+        "battling ropes",
+        "ropes"
+      ],
+      "implies": []
+    },
+    "climbing_rope": {
+      "labels": {
+        "en": "Climbing Rope",
+        "es": "Cuerda de escalada",
+        "de": "Kletterseil",
+        "zh-Hans": "攀爬绳",
+        "zh-Hant": "攀爬繩",
+        "pt-BR": "Corda de escalada",
+        "fr": "Corde d'escalade",
+        "ja": "クライミングロープ",
+        "ko": "클라이밍 로프",
+        "hi": "क्लाइमिंग रोप",
+        "ar": "حبل تسلق",
+        "he": "חבל טיפוס",
+        "ru": "Канат",
+        "nl": "Klimtouw",
+        "it": "Corda da arrampicata"
+      },
+      "aliases": [
+        "climbing rope",
+        "rope"
+      ],
+      "implies": []
+    },
+    "jump_rope": {
+      "labels": {
+        "en": "Jump Rope",
+        "es": "Cuerda para saltar",
+        "de": "Springseil",
+        "zh-Hans": "跳绳",
+        "zh-Hant": "跳繩",
+        "pt-BR": "Corda de pular",
+        "fr": "Corde à sauter",
+        "ja": "縄跳び",
+        "ko": "줄넘기",
+        "hi": "जंप रोप",
+        "ar": "حبل قفز",
+        "he": "חבל קפיצה",
+        "ru": "Скакалка",
+        "nl": "Touwtjespringen",
+        "it": "Salto della corda"
+      },
+      "aliases": [
+        "jump rope",
+        "skipping rope"
+      ],
+      "implies": []
+    },
+    "heavy_bag": {
+      "labels": {
+        "en": "Heavy Bag",
+        "es": "Bolsa pesada",
+        "de": "Schwere Tasche",
+        "zh-Hans": "重沙袋",
+        "zh-Hant": "重沙袋",
+        "pt-BR": "Saco Pesado",
+        "fr": "Sac lourd",
+        "ja": "ヘビーバッグ",
+        "ko": "헤비백",
+        "hi": "हेवी बैग",
+        "ar": "كيس ملاكمة ثقيل",
+        "he": "תיק כבד",
+        "ru": "Тяжёлый мешок",
+        "nl": "Zware tas",
+        "it": "Borsa pesante"
+      },
+      "aliases": [
+        "heavy bag",
+        "punching bag"
+      ],
+      "implies": []
+    },
+    "sledgehammer": {
+      "labels": {
+        "en": "Sledgehammer",
+        "es": "Mazo",
+        "de": "Vorschlaghammer",
+        "zh-Hans": "大锤",
+        "zh-Hant": "大錘",
+        "pt-BR": "Marreta",
+        "fr": "Marteau",
+        "ja": "スレッジハンマー",
+        "ko": "슬레지해머",
+        "hi": "स्लेजहैमर",
+        "ar": "مطرقة ثقيلة",
+        "he": "פטיש",
+        "ru": "Кувалда",
+        "nl": "Voorhamer",
+        "it": "Mazza"
+      },
+      "aliases": [
+        "sledgehammer",
+        "sledge hammer",
+        "hammer"
+      ],
+      "implies": []
+    },
+    "tire": {
+      "labels": {
+        "en": "Tire",
+        "es": "Neumático",
+        "de": "Reifen",
+        "zh-Hans": "轮胎",
+        "zh-Hant": "輪胎",
+        "pt-BR": "Pneu",
+        "fr": "Pneu",
+        "ja": "タイヤ",
+        "ko": "타이어",
+        "hi": "टायर",
+        "ar": "إطار",
+        "he": "צמיג",
+        "ru": "Покрышка",
+        "nl": "Band",
+        "it": "Pneumatico"
+      },
+      "aliases": [
+        "tire",
+        "tyre",
+        "giant tire"
+      ],
+      "implies": []
+    },
+    "atlas_stone": {
+      "labels": {
+        "en": "Atlas Stone",
+        "es": "Piedra del Atlas",
+        "de": "Atlasstein",
+        "zh-Hans": "阿特拉斯石",
+        "zh-Hant": "阿特拉斯石",
+        "pt-BR": "Pedra Atlas",
+        "fr": "Pierre de l'Atlas",
+        "ja": "アトラスストーン",
+        "ko": "아틀라스 스톤",
+        "hi": "एटलस स्टोन",
+        "ar": "حجر أطلس",
+        "he": "אבן אטלס",
+        "ru": "Камень Атласа",
+        "nl": "Atlassteen",
+        "it": "Pietra dell'Atlante"
+      },
+      "aliases": [
+        "atlas stone",
+        "stone"
+      ],
+      "implies": []
+    },
+    "log": {
+      "labels": {
+        "en": "Log",
+        "es": "Tronco",
+        "de": "Baumstamm",
+        "zh-Hans": "原木杠",
+        "zh-Hant": "原木槓",
+        "pt-BR": "Tronco",
+        "fr": "Bûche",
+        "ja": "ログバー",
+        "ko": "로그 바",
+        "hi": "लॉग",
+        "ar": "جذع",
+        "he": "בול עץ",
+        "ru": "Бревно",
+        "nl": "Boomstam",
+        "it": "Tronco d'albero"
+      },
+      "aliases": [
+        "log",
+        "log bar"
+      ],
+      "implies": []
+    },
+    "keg": {
+      "labels": {
+        "en": "Keg",
+        "es": "Barril",
+        "de": "Fass",
+        "zh-Hans": "木桶",
+        "zh-Hant": "木桶",
+        "pt-BR": "Barril",
+        "fr": "Tonnelet",
+        "ja": "ケグ",
+        "ko": "케그",
+        "hi": "केग",
+        "ar": "برميل",
+        "he": "חבית",
+        "ru": "Бочка",
+        "nl": "Vat",
+        "it": "Barile"
+      },
+      "aliases": [
+        "keg",
+        "beer keg"
+      ],
+      "implies": []
+    },
+    "sandbag": {
+      "labels": {
+        "en": "Sandbag",
+        "es": "Saco de arena",
+        "de": "Sandsack",
+        "zh-Hans": "沙袋",
+        "zh-Hant": "沙袋",
+        "pt-BR": "Saco de areia",
+        "fr": "Sac de sable",
+        "ja": "サンドバッグ",
+        "ko": "샌드백",
+        "hi": "सैंडबैग",
+        "ar": "كيس رمل",
+        "he": "שק חול",
+        "ru": "Мешок с песком",
+        "nl": "Zandzak",
+        "it": "Sacco di sabbia"
+      },
+      "aliases": [
+        "sandbag",
+        "sand bag"
+      ],
+      "implies": []
+    },
+    "yoke": {
+      "labels": {
+        "en": "Yoke",
+        "es": "Yugo",
+        "de": "Joch",
+        "zh-Hans": "轭架",
+        "zh-Hant": "軛架",
+        "pt-BR": "Canga",
+        "fr": "Joug",
+        "ja": "ヨーク",
+        "ko": "요크",
+        "hi": "योक",
+        "ar": "نير",
+        "he": "עול",
+        "ru": "Коромысло",
+        "nl": "Juk",
+        "it": "Giogo"
+      },
+      "aliases": [
+        "yoke",
+        "yoke bar"
+      ],
+      "implies": []
+    },
+    "farmers_handles": {
+      "labels": {
+        "en": "Farmer's Handles",
+        "es": "Asas de farmer walk",
+        "de": "Farmer-Handles",
+        "zh-Hans": "农夫行走把手",
+        "zh-Hant": "農夫行走把手",
+        "pt-BR": "Alças de farmer walk",
+        "fr": "Poignées farmer walk",
+        "ja": "ファーマーズハンドル",
+        "ko": "파머스 핸들",
+        "hi": "फार्मर्स हैंडल्स",
+        "ar": "مقابض فارمرز",
+        "he": "ידיות פארמר",
+        "ru": "Ручки фермера",
+        "nl": "Farmer handles",
+        "it": "Maniglie farmer"
+      },
+      "aliases": [
+        "farmer's handles",
+        "farmers handles",
+        "farmer handles",
+        "farmer walk handles"
+      ],
+      "implies": []
+    },
+    "circus_bell": {
+      "labels": {
+        "en": "Circus Bell",
+        "es": "Campana de circo",
+        "de": "Zirkusglocke",
+        "zh-Hans": "马戏铃",
+        "zh-Hant": "馬戲鈴",
+        "pt-BR": "Sino de circo",
+        "fr": "Cloche de cirque",
+        "ja": "サーカスベル",
+        "ko": "서커스 벨",
+        "hi": "सर्कस बेल",
+        "ar": "جرس سيرك",
+        "he": "פעמון קרקס",
+        "ru": "Цирковая гиря",
+        "nl": "Circusbel",
+        "it": "Campana del circo"
+      },
+      "aliases": [
+        "circus bell",
+        "circus dumbbell"
+      ],
+      "implies": []
+    },
+    "conans_wheel": {
+      "labels": {
+        "en": "Conan's Wheel",
+        "es": "Rueda de Conan",
+        "de": "Conan's Wheel",
+        "zh-Hans": "康纳轮",
+        "zh-Hant": "康納輪",
+        "pt-BR": "Roda de Conan",
+        "fr": "Roue de Conan",
+        "ja": "コナンズホイール",
+        "ko": "코난 휠",
+        "hi": "कोनान्स व्हील",
+        "ar": "عجلة كونان",
+        "he": "גלגל קונאן",
+        "ru": "Колесо Конана",
+        "nl": "Conan's wheel",
+        "it": "Ruota di Conan"
+      },
+      "aliases": [
+        "conan's wheel",
+        "conans wheel"
+      ],
+      "implies": []
+    },
+    "rickshaw": {
+      "labels": {
+        "en": "Rickshaw",
+        "es": "Rickshaw",
+        "de": "Rikscha",
+        "zh-Hans": "人力车架",
+        "zh-Hant": "人力車架",
+        "pt-BR": "Riquixá",
+        "fr": "Pousse-pousse",
+        "ja": "リクシャー",
+        "ko": "릭쇼",
+        "hi": "रिक्शा",
+        "ar": "ريكشا",
+        "he": "ריקשה",
+        "ru": "Рикша",
+        "nl": "Riksja",
+        "it": "Risciò"
+      },
+      "aliases": [
+        "rickshaw",
+        "rickshaw frame"
+      ],
+      "implies": []
+    },
+    "power_stairs": {
+      "labels": {
+        "en": "Power Stairs",
+        "es": "Escaleras de potencia",
+        "de": "Power Stairs",
+        "zh-Hans": "力量台阶",
+        "zh-Hant": "力量台階",
+        "pt-BR": "Escadas de potência",
+        "fr": "Escaliers de puissance",
+        "ja": "パワーステア",
+        "ko": "파워 스테어",
+        "hi": "पावर स्टेयर्स",
+        "ar": "سلالم قوة",
+        "he": "מדרגות כוח",
+        "ru": "Ступени",
+        "nl": "Power stairs",
+        "it": "Scale di potenza"
+      },
+      "aliases": [
+        "power stairs",
+        "stairs"
+      ],
+      "implies": []
+    },
+    "treadmill": {
+      "labels": {
+        "en": "Treadmill",
+        "es": "Cinta de correr",
+        "de": "Laufband",
+        "zh-Hans": "跑步机",
+        "zh-Hant": "跑步機",
+        "pt-BR": "Esteira",
+        "fr": "Tapis roulant",
+        "ja": "トレッドミル",
+        "ko": "러닝머신",
+        "hi": "ट्रेडमिल",
+        "ar": "جهاز مشي",
+        "he": "הליכון",
+        "ru": "Беговая дорожка",
+        "nl": "Loopband",
+        "it": "Tapis roulant"
+      },
+      "aliases": [
+        "treadmill",
+        "running machine"
+      ],
+      "implies": []
+    },
+    "stationary_bike": {
+      "labels": {
+        "en": "Stationary Bike",
+        "es": "Bicicleta estática",
+        "de": "Ergometer",
+        "zh-Hans": "固定自行车",
+        "zh-Hant": "固定自行車",
+        "pt-BR": "Bicicleta ergométrica",
+        "fr": "Vélo stationnaire",
+        "ja": "エアロバイク",
+        "ko": "실내 자전거",
+        "hi": "स्टेशनरी बाइक",
+        "ar": "دراجة ثابتة",
+        "he": "אופניים נייחים",
+        "ru": "Велотренажёр",
+        "nl": "Hometrainer",
+        "it": "Cyclette"
+      },
+      "aliases": [
+        "stationary bike",
+        "exercise bike",
+        "spin bike"
+      ],
+      "implies": []
+    },
+    "elliptical_trainer": {
+      "labels": {
+        "en": "Elliptical Trainer",
+        "es": "Entrenador elíptico",
+        "de": "Ellipsentrainer",
+        "zh-Hans": "椭圆机",
+        "zh-Hant": "橢圓機",
+        "pt-BR": "Treinador elíptico",
+        "fr": "Vélo elliptique",
+        "ja": "エリプティカル",
+        "ko": "일립티컬",
+        "hi": "एलिप्टिकल ट्रेनर",
+        "ar": "جهاز إليبتيكال",
+        "he": "מאמן אליפטי",
+        "ru": "Эллиптический тренажёр",
+        "nl": "Elliptische trainer",
+        "it": "Allenatore ellittico"
+      },
+      "aliases": [
+        "elliptical",
+        "elliptical trainer",
+        "cross trainer"
+      ],
+      "implies": []
+    },
+    "rowing_machine": {
+      "labels": {
+        "en": "Rowing Machine",
+        "es": "Máquina de remo",
+        "de": "Rudergerät",
+        "zh-Hans": "划船机",
+        "zh-Hant": "划船機",
+        "pt-BR": "Máquina de remo",
+        "fr": "Rameur",
+        "ja": "ローイングマシン",
+        "ko": "로잉 머신",
+        "hi": "रोइंग मशीन",
+        "ar": "جهاز تجديف",
+        "he": "מכשיר חתירה",
+        "ru": "Гребной тренажёр",
+        "nl": "Roeimachine",
+        "it": "Vogatore"
+      },
+      "aliases": [
+        "rowing machine",
+        "rower",
+        "erg"
+      ],
+      "implies": []
+    },
+    "stair_climber": {
+      "labels": {
+        "en": "Stair Climber",
+        "es": "Máquina de escaleras",
+        "de": "Treppensteiger",
+        "zh-Hans": "登阶机",
+        "zh-Hant": "登階機",
+        "pt-BR": "Simulador de escada",
+        "fr": "Simulateur d'escalier",
+        "ja": "ステアクライマー",
+        "ko": "스테어 클라이머",
+        "hi": "स्टेयर क्लाइंबर",
+        "ar": "جهاز درج",
+        "he": "מטפס מדרגות",
+        "ru": "Степпер",
+        "nl": "Traploper",
+        "it": "Stair climber"
+      },
+      "aliases": [
+        "stair climber",
+        "stairmaster",
+        "step mill"
+      ],
+      "implies": []
+    },
+    "bicycle": {
+      "labels": {
+        "en": "Bicycle",
+        "es": "Bicicleta",
+        "de": "Fahrrad",
+        "zh-Hans": "自行车",
+        "zh-Hant": "自行車",
+        "pt-BR": "Bicicleta",
+        "fr": "Vélo",
+        "ja": "自転車",
+        "ko": "자전거",
+        "hi": "साइकिल",
+        "ar": "دراجة",
+        "he": "אופניים",
+        "ru": "Велосипед",
+        "nl": "Fiets",
+        "it": "Bicicletta"
+      },
+      "aliases": [
+        "bicycle",
+        "bike",
+        "cycle"
+      ],
+      "implies": []
+    },
+    "vehicle": {
+      "labels": {
+        "en": "Vehicle",
+        "es": "Vehículo",
+        "de": "Fahrzeug",
+        "zh-Hans": "汽车",
+        "zh-Hant": "汽車",
+        "pt-BR": "Veículo",
+        "fr": "Véhicule",
+        "ja": "車両",
+        "ko": "차량",
+        "hi": "वाहन",
+        "ar": "مركبة",
+        "he": "רֶכֶב",
+        "ru": "Автомобиль",
+        "nl": "Voertuig",
+        "it": "Veicolo"
+      },
+      "aliases": [
+        "vehicle",
+        "car"
+      ],
+      "implies": []
+    },
+    "sliding_surface": {
+      "labels": {
+        "en": "Sliding Surface",
+        "es": "Superficie deslizante",
+        "de": "Gleitfläche",
+        "zh-Hans": "滑动面",
+        "zh-Hant": "滑動面",
+        "pt-BR": "Superfície Deslizante",
+        "fr": "Surface coulissante",
+        "ja": "スライド面",
+        "ko": "슬라이딩 표면",
+        "hi": "स्लाइडिंग सरफेस",
+        "ar": "سطح انزلاقي",
+        "he": "משטח החלקה",
+        "ru": "Скользящая поверхность",
+        "nl": "Glijoppervlak",
+        "it": "Superficie scorrevole"
+      },
+      "aliases": [
+        "sliding surface",
+        "slide board",
+        "slippery surface"
+      ],
+      "implies": []
+    },
+    "back_extension_bench": {
+      "labels": {
+        "en": "Back Extension Bench",
+        "es": "Banco de extensiones lumbares",
+        "de": "Rückenstrecker-Bank",
+        "zh-Hans": "山羊挺身凳",
+        "zh-Hant": "山羊挺身凳",
+        "pt-BR": "Banco de extensão lombar",
+        "fr": "Banc à extensions lombaires",
+        "ja": "バックエクステンションベンチ",
+        "ko": "백 익스텐션 벤치",
+        "hi": "बैक एक्सटेंशन बेंच",
+        "ar": "مقعد تمديد الظهر",
+        "he": "ספסל הארכת גב",
+        "ru": "Скамья для гиперэкстензии",
+        "nl": "Rugstrekkingsbank",
+        "it": "Panca per iperestensioni"
+      },
+      "aliases": [
+        "back extension bench",
+        "hyperextension bench",
+        "roman chair"
+      ],
+      "implies": []
+    },
+    "glute_ham_developer": {
+      "labels": {
+        "en": "Glute-Ham Developer",
+        "es": "Máquina de glúteo-isquiosurales",
+        "de": "Glute-Ham-Developer",
+        "zh-Hans": "臀腿训练器",
+        "zh-Hant": "臀腿訓練器",
+        "pt-BR": "Máquina de glúteo e isquiotibiais",
+        "fr": "Machine glute-ham",
+        "ja": "グルートハムディベロッパー",
+        "ko": "글루트햄 디벨로퍼",
+        "hi": "ग्लूट-हैम डेवलपर",
+        "ar": "جهاز جلوت-هام",
+        "he": "מכשיר גלוט-האם",
+        "ru": "Тренажёр для ягодиц и бицепса бедра",
+        "nl": "Glute-ham developer",
+        "it": "Macchina glute-ham"
+      },
+      "aliases": [
+        "glute ham developer",
+        "ghd",
+        "glute-ham bench"
+      ],
+      "implies": []
+    },
+    "other_equipment": {
+      "labels": {
+        "en": "Other Equipment",
+        "es": "Otro equipo",
+        "de": "Sonstiges Gerät",
+        "zh-Hans": "其他器械",
+        "zh-Hant": "其他器械",
+        "pt-BR": "Outro equipamento",
+        "fr": "Autre équipement",
+        "ja": "その他の器具",
+        "ko": "기타 장비",
+        "hi": "अन्य उपकरण",
+        "ar": "معدات أخرى",
+        "he": "ציוד אחר",
+        "ru": "Другое оборудование",
+        "nl": "Overige apparatuur",
+        "it": "Altre attrezzature"
+      },
+      "aliases": [
+        "other",
+        "miscellaneous equipment"
+      ],
+      "implies": []
+    },
+    "body_bar": {
+      "labels": {
+        "en": "Body Bar / Dowel",
+        "es": "Barra de cuerpo / listón",
+        "de": "Body Bar / Stab",
+        "zh-Hans": "体操杆/木棍",
+        "zh-Hant": "體操桿/木棍",
+        "pt-BR": "Barra corporal / bastão",
+        "fr": "Barre de gymnastique / bâton",
+        "ja": "ボディバー/棒",
+        "ko": "바디 바/막대",
+        "hi": "बॉडी बार / डॉवेल",
+        "ar": "بار جسم / عصا",
+        "he": "מוט גוף / מקל",
+        "ru": "Боди-бар / гимнастическая палка",
+        "nl": "Body bar / stok",
+        "it": "Body bar / bacchetta"
+      },
+      "aliases": [
+        "body bar",
+        "bodybar",
+        "dowel",
+        "broomstick",
+        "pole",
+        "gymnastic bar"
+      ],
+      "implies": []
+    },
+    "cone": {
+      "labels": {
+        "en": "Cone",
+        "es": "Cono",
+        "de": "Hütchen",
+        "zh-Hans": "标志锥",
+        "zh-Hant": "標誌錐",
+        "pt-BR": "Cone",
+        "fr": "Plot",
+        "ja": "コーン",
+        "ko": "콘",
+        "hi": "कोन",
+        "ar": "مخروط",
+        "he": "קונוס",
+        "ru": "Конус",
+        "nl": "Pion",
+        "it": "Cono"
+      },
+      "aliases": [
+        "cone",
+        "training cone",
+        "marker cone"
+      ],
+      "implies": []
+    },
+    "agility_hurdle": {
+      "labels": {
+        "en": "Agility Hurdle",
+        "es": "Valla de agilidad",
+        "de": "Agilitätshürde",
+        "zh-Hans": "敏捷栏架",
+        "zh-Hant": "敏捷欄架",
+        "pt-BR": "Barreira de agilidade",
+        "fr": "Haie d’agilité",
+        "ja": "アジリティハードル",
+        "ko": "민첩성 허들",
+        "hi": "एजिलिटी हर्डल",
+        "ar": "حاجز رشاقة",
+        "he": "משוכת זריזות",
+        "ru": "Барьер для ловкости",
+        "nl": "Behendigheidshek",
+        "it": "Ostacolo per agilità"
+      },
+      "aliases": [
+        "hurdle",
+        "agility hurdle",
+        "mini hurdle"
+      ],
+      "implies": []
+    }
+  }
+}

@@ -31,6 +31,18 @@ if validation.isValid {
 }
 ```
 
+Equipment-aware search uses the canonical `requiredSetup` arrays:
+
+```swift
+let database = try FEDatabase.bundled()
+let hotel: Set<String> = ["dumbbell", "bench"]
+let chest = database.recommendExercises(availableEquipment: hotel, muscle: "chest")
+let presses = database.findExercises(containing: "press", availableEquipment: hotel)
+```
+
+Aliases such as `pullup bar`, `pull-up bar`, and localized labels resolve to the
+same canonical equipment ID.
+
 For a persisted or returning user, decode the typed artifacts your app owns and
 derive state at an explicit instant:
 

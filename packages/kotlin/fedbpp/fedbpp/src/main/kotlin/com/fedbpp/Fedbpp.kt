@@ -3,12 +3,15 @@ package com.fedbpp
 import java.io.File
 import java.io.InputStream
 import kotlinx.serialization.json.Json
+import kotlinx.serialization.json.JsonArray
+import kotlinx.serialization.json.JsonObject
+import kotlinx.serialization.json.JsonPrimitive
+import kotlinx.serialization.json.buildJsonObject
+import kotlinx.serialization.json.contentOrNull
 import kotlinx.serialization.json.doubleOrNull
+import kotlinx.serialization.json.jsonArray
 import kotlinx.serialization.json.jsonObject
 import kotlinx.serialization.json.jsonPrimitive
-import kotlinx.serialization.json.contentOrNull
-import kotlinx.serialization.json.JsonObject
-import kotlinx.serialization.json.buildJsonObject
 import kotlinx.serialization.json.put
 import java.text.Normalizer
 import java.util.Locale
@@ -21,21 +24,161 @@ internal val fedbppJson = Json { ignoreUnknownKeys = true; explicitNulls = false
 // defaults. Raw JsonElement-backed documents still preserve missing vs null.
 internal val apiJson = Json { ignoreUnknownKeys = true; explicitNulls = true; encodeDefaults = true }
 
+data class EquipmentItem(
+    val labels: Map<String, String> = emptyMap(),
+    val aliases: List<String> = emptyList(),
+    val implies: List<String> = emptyList()
+)
+
+class EquipmentRegistry private constructor(val items: Map<String, EquipmentItem>) {
+    private val exact = mutableMapOf<String, String>()
+    private val variants = mutableMapOf<String, MutableSet<String>>()
+    private val localized = mutableMapOf<String, MutableSet<String>>()
+
+    init {
+        for ((identifier, item) in items) {
+            val phrases = listOf(identifier.replace("_", " "), item.labels["en"] ?: "") + item.aliases
+            for (phrase in phrases) {
+                val folded = normalizeEquipment(phrase)
+                if (folded.isEmpty()) continue
+                val previous = exact[folded]
+                exact[folded] = if (previous != null && previous != identifier) "" else identifier
+                for (variant in equipmentVariants(phrase)) {
+                    val existing = exact[variant]
+                    if (existing != null && existing != identifier) continue
+                    variants.getOrPut(variant) { mutableSetOf() }.add(identifier)
+                }
+            }
+        }
+        for ((identifier, item) in items) for ((locale, label) in item.labels) {
+            if (locale == "en") continue
+            val folded = normalizeEquipment(label)
+            if (folded.isEmpty()) continue
+            if (exact[folded] != null && exact[folded] != identifier) continue
+            localized.getOrPut(folded) { mutableSetOf() }.add(identifier)
+        }
+    }
+
+    fun canonical(value: String): String? {
+        val folded = normalizeEquipment(value)
+        exact[folded]?.takeIf { it.isNotEmpty() }?.let { return it }
+        variants[folded]?.singleOrNull()?.let { return it }
+        localized[folded]?.singleOrNull()?.let { return it }
+        val compact = folded.replace(" ", "")
+        val matches = exact.filter { (key, id) -> id.isNotEmpty() && key.replace(" ", "") == compact }.values.toSet()
+        return matches.singleOrNull()
+    }
+
+    fun label(identifier: String, locale: Locale = Locale.getDefault()): String? {
+        val item = items[identifier] ?: return null
+        val requested = locale.toLanguageTag()
+        item.labels[requested]?.let { return it }
+        item.labels.entries.firstOrNull { it.key.substringBefore("-") == locale.language }?.let { return it.value }
+        return item.labels["en"] ?: identifier
+    }
+
+    fun resolveAvailable(values: Set<String>): Set<String> {
+        val available = mutableSetOf<String>()
+        for (value in values) {
+            var pending = canonical(value)?.let { mutableListOf(it) } ?: continue
+            while (pending.isNotEmpty()) {
+                val current = pending.removeAt(pending.lastIndex)
+                if (!available.add(current)) continue
+                pending.addAll(items[current]?.implies ?: emptyList())
+            }
+        }
+        return available
+    }
+
+    fun satisfies(required: List<String>, available: Set<String>): Boolean =
+        resolveAvailable(available).containsAll(required)
+
+    companion object {
+        fun fromMetadata(metadata: Map<String, kotlinx.serialization.json.JsonElement>): EquipmentRegistry? {
+            val catalog = metadata["equipment"] as? JsonObject ?: return null
+            val rawItems = catalog["items"] as? JsonObject ?: return null
+            val parsed = rawItems.mapNotNull { (identifier, value) ->
+                val objectValue = value as? JsonObject ?: return@mapNotNull null
+                val labels = (objectValue["labels"] as? JsonObject)?.mapNotNull { (locale, label) ->
+                    (label as? JsonPrimitive)?.contentOrNull?.let { locale to it }
+                }?.toMap() ?: emptyMap()
+                val aliases = (objectValue["aliases"] as? JsonArray)?.mapNotNull { (it as? JsonPrimitive)?.contentOrNull } ?: emptyList()
+                val implies = (objectValue["implies"] as? JsonArray)?.mapNotNull { (it as? JsonPrimitive)?.contentOrNull } ?: emptyList()
+                identifier to EquipmentItem(labels, aliases, implies)
+            }.toMap()
+            return if (parsed.isEmpty()) null else EquipmentRegistry(parsed)
+        }
+    }
+}
+
+private fun normalizeEquipment(value: String): String = Normalizer.normalize(value, Normalizer.Form.NFKC)
+    .replace("&", " and ")
+    .lowercase(Locale.ROOT)
+    .replace("[^\\p{L}\\p{N}]+".toRegex(), " ")
+    .trim()
+    .replace("\\s+".toRegex(), " ")
+
+private fun equipmentVariants(value: String): Set<String> {
+    val folded = normalizeEquipment(value)
+    if (folded.isEmpty()) return emptySet()
+    val result = mutableSetOf(folded, folded.replace(" ", ""), folded.replace(" ", "-"))
+    if (folded.endsWith("s") && folded.length > 3) result.add(folded.dropLast(1)) else result.add(folded + "s")
+    return result
+}
+
 class Database private constructor(private val document: DatabaseDocument) {
     val metadata get() = document.metadata
     val size get() = document.exercises.size
     val exerciseIds get() = document.exercises.keys.toSet()
     /** Stable DB++ exercise view for native analysis and planning. */
     val exercises get() = document.exercises.toSortedMap()
+    val equipment: EquipmentRegistry? by lazy { EquipmentRegistry.fromMetadata(metadata) }
     val equipmentVocabulary get() = document.exercises.values.mapNotNull { it.source["equipment"]?.jsonPrimitive?.contentOrNull }.toSet()
+    val requiredEquipmentVocabulary get() = document.exercises.values.flatMap { it.requiredSetup }.toSet()
     fun getExercise(id: String): Exercise = document.exercises[id] ?: throw ExerciseNotFoundException(id)
-    fun findExercises(query: String, locale: Locale = Locale.getDefault()): List<Exercise> {
+    fun normalizeEquipment(value: String): String? = equipment?.canonical(value)
+    fun equipmentLabel(identifier: String, locale: Locale = Locale.getDefault()): String? = equipment?.label(identifier, locale)
+    fun findExercises(
+        query: String,
+        locale: Locale = Locale.getDefault(),
+        availableEquipment: Set<String>? = null,
+        includePartial: Boolean = false
+    ): List<Exercise> {
         val needle = searchable(query)
-        return document.exercises.values.filter { exercise ->
+        val matches = document.exercises.values.filter { exercise ->
             val values = listOf(exercise.exerciseId, exercise.preferredName(locale)) + exercise.aliases(locale) +
                 listOf(exercise.source["name"]?.jsonPrimitive?.contentOrNull ?: "")
             values.any { searchable(it).contains(needle) }
         }.sortedBy { it.exerciseId }
+        return availableEquipment?.let { filterByAvailableEquipment(matches, it, includePartial) } ?: matches
+    }
+    fun exercisesForAvailableEquipment(availableEquipment: Set<String>, includePartial: Boolean = false): List<Exercise> =
+        filterByAvailableEquipment(document.exercises.values.sortedBy { it.exerciseId }, availableEquipment, includePartial)
+    fun recommendExercises(
+        availableEquipment: Set<String>,
+        muscle: String? = null,
+        pattern: String? = null,
+        category: String? = null,
+        limit: Int? = null,
+        volumeEligible: Boolean = false
+    ): List<Exercise> {
+        val available = equipment?.resolveAvailable(availableEquipment) ?: availableEquipment
+        val candidates = document.exercises.values.filter { exercise ->
+            if (!available.containsAll(exercise.requiredSetup)) return@filter false
+            if (volumeEligible && !exercise.annotation.volumeEligible) return@filter false
+            if (muscle != null && muscle !in exercise.annotation.direct && muscle !in exercise.annotation.indirect && muscle !in exercise.annotation.stabilizers) return@filter false
+            if (pattern != null && pattern !in exercise.annotation.patterns) return@filter false
+            if (category != null && exercise.source["category"]?.jsonPrimitive?.contentOrNull != category) return@filter false
+            true
+        }.sortedWith(compareBy({ it.requiredSetup.size }, { it.exerciseId }))
+        return if (limit != null) candidates.take(limit.coerceAtLeast(0)) else candidates
+    }
+    private fun filterByAvailableEquipment(values: Collection<Exercise>, availableEquipment: Set<String>, includePartial: Boolean): List<Exercise> {
+        val available = equipment?.resolveAvailable(availableEquipment) ?: availableEquipment
+        return values.filter { exercise ->
+            val required = exercise.requiredSetup.toSet()
+            required.all { it in available } || (includePartial && required.any { it in available })
+        }
     }
     fun exercisesForMuscle(muscle: String): List<Exercise> = document.exercises.values.filter { muscle in it.annotation.direct || muscle in it.annotation.indirect }.sortedBy { it.exerciseId }
     /** Return an immutable database view with explicit metadata overrides. */
