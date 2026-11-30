@@ -7,6 +7,7 @@ on:
     paths:
       - "src/**"
       - "translations/**"
+      - "resources/**"
       - "tests/**"
       - "free-exercise-db-plusplus.schema.json"
       - "workout.schema.json"
@@ -39,6 +40,7 @@ on:
     paths:
       - "src/**"
       - "translations/**"
+      - "resources/**"
       - "tests/**"
       - "free-exercise-db-plusplus.schema.json"
       - "workout.schema.json"
@@ -176,6 +178,16 @@ jobs:
           print('relationship artifact valid:', len(rel['families']), 'families')
           PY
           cmp exercise-relationships.json packages/python/fedbpp/data/exercise-relationships.json
+
+      - name: Sync canonical package resources
+        run: |
+          cp free-exercise-db-plusplus.json packages/swift/FreeExerciseDBPlusPlus/Sources/FreeExerciseDBPlusPlus/Resources/free-exercise-db-plusplus.json
+          cp exercise-relationships.json packages/swift/FreeExerciseDBPlusPlus/Sources/FreeExerciseDBPlusPlus/Resources/exercise-relationships.json
+          cp free-exercise-db-plusplus.json packages/kotlin/fedbpp/fedbpp/src/main/resources/free-exercise-db-plusplus.json
+          cp exercise-relationships.json packages/kotlin/fedbpp/fedbpp/src/main/resources/exercise-relationships.json
+          cp free-exercise-db-plusplus.json packages/r/fedbpp/inst/extdata/free-exercise-db-plusplus.json
+          cp exercise-relationships.json packages/r/fedbpp/inst/extdata/exercise-relationships.json
+          cp exercise-relationships.json packages/python/fedbpp/data/exercise-relationships.json
 
       - name: Run relationship schema, golden, API, PLAN, ACTUAL, and interop tests
         run: |
@@ -704,7 +716,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add free-exercise-db-plusplus.json reports/
+          git add free-exercise-db-plusplus.json reports/ \
+            packages/swift/FreeExerciseDBPlusPlus/Sources/FreeExerciseDBPlusPlus/Resources/free-exercise-db-plusplus.json \
+            packages/swift/FreeExerciseDBPlusPlus/Sources/FreeExerciseDBPlusPlus/Resources/exercise-relationships.json \
+            packages/kotlin/fedbpp/fedbpp/src/main/resources/free-exercise-db-plusplus.json \
+            packages/kotlin/fedbpp/fedbpp/src/main/resources/exercise-relationships.json \
+            packages/r/fedbpp/inst/extdata/free-exercise-db-plusplus.json \
+            packages/r/fedbpp/inst/extdata/exercise-relationships.json \
+            packages/python/fedbpp/data/exercise-relationships.json
           if git diff --cached --quiet; then
             echo "Generated outputs are unchanged; nothing to commit."
             exit 0

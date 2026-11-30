@@ -4,6 +4,20 @@ These files are the source catalogs for localized exercise names. The converter
 embeds them into `free-exercise-db-plusplus.json` under each exercise's
 `localizedNames` field so runtime consumers remain self-contained.
 
+## Localized instructions and equipment
+
+`translations/instructions/<locale>.json` contains translated instruction
+arrays for every exercise. `resources/equipment.json` contains the canonical
+equipment catalog with a display label per supported locale. Both are checked
+in and consumed by the build; the build itself performs no network translation.
+
+Instruction and equipment translations are machine translated from English,
+marked `provisional`, and carry the `google-translate` provenance reference and
+`machineTranslated: true`. They are usable for search, display, and
+equipment-aware recommendations, but must not be presented as native-reviewed.
+Upstream blank instruction lines remain blank in every locale so arrays stay
+positionally aligned with the preserved source record.
+
 Names are semantic fitness terminology, not mechanical translations. Each entry
 must have at least one source reference and a status of `reviewed`, `provisional`,
 or `untranslated`.

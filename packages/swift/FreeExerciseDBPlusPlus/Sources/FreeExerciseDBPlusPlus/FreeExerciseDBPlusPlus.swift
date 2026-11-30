@@ -84,15 +84,48 @@ public struct LocalizedExerciseName: Codable, Sendable, Equatable {
     }
 }
 
+public struct LocalizedExerciseInstructions: Codable, Sendable, Equatable {
+    public let instructions: [String]
+    public let sourceRefs: [String]
+    public let reviewStatus: String
+    public let machineTranslated: Bool?
+    public init(instructions: [String], sourceRefs: [String] = [], reviewStatus: String = "provisional", machineTranslated: Bool? = nil) {
+        self.instructions = instructions; self.sourceRefs = sourceRefs; self.reviewStatus = reviewStatus; self.machineTranslated = machineTranslated
+    }
+    private enum CodingKeys: String, CodingKey { case instructions, sourceRefs, reviewStatus, machineTranslated }
+    public init(from decoder: Decoder) throws {
+        let container = try decoder.container(keyedBy: CodingKeys.self)
+        instructions = try container.decode([String].self, forKey: .instructions)
+        sourceRefs = try container.decodeIfPresent([String].self, forKey: .sourceRefs) ?? []
+        reviewStatus = try container.decodeIfPresent(String.self, forKey: .reviewStatus) ?? "provisional"
+        machineTranslated = try container.decodeIfPresent(Bool.self, forKey: .machineTranslated)
+    }
+}
+
 public struct Exercise: Codable, Sendable, Equatable, Identifiable {
     public let exerciseId: String
     public let annotation: ExerciseAnnotation
     public let source: [String: JSONValue]?
     public let localizedNames: [String: LocalizedExerciseName]?
-    public init(exerciseId: String, annotation: ExerciseAnnotation, source: [String: JSONValue]? = nil, localizedNames: [String: LocalizedExerciseName]? = nil) {
+    public let requiredSetup: [String]?
+    public let localizedInstructions: [String: LocalizedExerciseInstructions]?
+    public init(exerciseId: String, annotation: ExerciseAnnotation, source: [String: JSONValue]? = nil, localizedNames: [String: LocalizedExerciseName]? = nil, requiredSetup: [String]? = nil, localizedInstructions: [String: LocalizedExerciseInstructions]? = nil) {
         self.exerciseId = exerciseId; self.annotation = annotation; self.source = source; self.localizedNames = localizedNames
+        self.requiredSetup = requiredSetup; self.localizedInstructions = localizedInstructions
     }
     public var id: String { exerciseId }
+    /// Canonical equipment IDs required to perform this exercise.
+    public var requiredSetupIDs: [String] { requiredSetup ?? [] }
+    public func localizedInstructionEntry(for locale: Locale = .current) -> LocalizedExerciseInstructions? {
+        for candidate in localeCandidates(locale) { if let value = localizedInstructions?[candidate] { return value } }
+        return nil
+    }
+    /// Localized instructions with locale -> base language -> English fallback.
+    public func instructions(for locale: Locale = .current) -> [String] {
+        if let entry = localizedInstructionEntry(for: locale) { return entry.instructions }
+        guard case .array(let values)? = source?["instructions"] else { return [] }
+        return values.compactMap { value in if case .string(let text) = value { return text }; return nil }
+    }
     private func localeCandidates(_ locale: Locale) -> [String] {
         let requested = locale.identifier.replacingOccurrences(of: "_", with: "-")
         let parts = requested.split(separator: "-").map(String.init)
@@ -125,10 +158,121 @@ public struct Exercise: Codable, Sendable, Equatable, Identifiable {
     }
 }
 
+public struct EquipmentItem: Sendable, Equatable {
+    public let labels: [String: String]
+    public let aliases: [String]
+    public let implies: [String]
+}
+
+private func equipmentFold(_ value: String) -> String {
+    let folded = value.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: Locale(identifier: "en_US_POSIX"))
+        .replacingOccurrences(of: "&", with: " and ")
+    let scalars = folded.unicodeScalars.map { scalar -> Character in
+        if CharacterSet.alphanumerics.contains(scalar) { return Character(scalar) }
+        return " "
+    }
+    return String(scalars).split(whereSeparator: { $0 == " " }).joined(separator: " ").lowercased()
+}
+
+private func equipmentVariants(_ value: String) -> Set<String> {
+    let folded = equipmentFold(value)
+    guard !folded.isEmpty else { return [] }
+    var result: Set<String> = [folded, folded.replacingOccurrences(of: " ", with: ""), folded.replacingOccurrences(of: " ", with: "-")]
+    if folded.hasSuffix("s") && folded.count > 3 { result.insert(String(folded.dropLast())) }
+    else { result.insert(folded + "s") }
+    return result
+}
+
+public struct EquipmentRegistry: Sendable {
+    public let items: [String: EquipmentItem]
+    private let exact: [String: String]
+    private let localized: [String: Set<String>]
+    private let variants: [String: Set<String>]
+    public init?(metadata: [String: JSONValue]) {
+        guard case .object(let catalog)? = metadata["equipment"],
+              case .object(let rawItems)? = catalog["items"] else { return nil }
+        var parsed: [String: EquipmentItem] = [:]
+        for (identifier, value) in rawItems {
+            guard case .object(let object) = value,
+                  case .object(let labels)? = object["labels"] else { continue }
+            let labelMap = labels.compactMapValues { value -> String? in if case .string(let text) = value { return text }; return nil }
+            let aliases: [String] = {
+                guard case .array(let values)? = object["aliases"] else { return [] }
+                return values.compactMap { value in if case .string(let text) = value { return text }; return nil }
+            }()
+            let implies: [String] = {
+                guard case .array(let values)? = object["implies"] else { return [] }
+                return values.compactMap { value in if case .string(let text) = value { return text }; return nil }
+            }()
+            parsed[identifier] = EquipmentItem(labels: labelMap, aliases: aliases, implies: implies)
+        }
+        guard !parsed.isEmpty else { return nil }
+        self.items = parsed
+        var exact: [String: String] = [:]
+        var variants: [String: Set<String>] = [:]
+        for (identifier, item) in parsed {
+            for phrase in [identifier.replacingOccurrences(of: "_", with: " "), item.labels["en"] ?? ""] + item.aliases {
+                let folded = equipmentFold(phrase)
+                if !folded.isEmpty {
+                    exact[folded] = exact[folded].map { $0 == identifier ? identifier : "" } ?? identifier
+                    for variant in equipmentVariants(phrase) {
+                        if let existing = exact[variant], existing != identifier { continue }
+                        variants[variant, default: []].insert(identifier)
+                    }
+                }
+            }
+        }
+        var localized: [String: Set<String>] = [:]
+        for (identifier, item) in parsed {
+            for (locale, label) in item.labels where locale != "en" {
+                let folded = equipmentFold(label)
+                if !folded.isEmpty { localized[folded, default: []].insert(identifier) }
+            }
+        }
+        self.exact = exact
+        self.localized = localized
+        self.variants = variants
+    }
+    public func canonical(_ value: String) -> String? {
+        let folded = equipmentFold(value)
+        if let identifier = exact[folded], !identifier.isEmpty { return identifier }
+        if let candidates = variants[folded], candidates.count == 1 { return candidates.first }
+        if let candidates = localized[folded], candidates.count == 1 { return candidates.first }
+        let compact = folded.replacingOccurrences(of: " ", with: "")
+        let matches = Set(exact.compactMap { key, value in key.replacingOccurrences(of: " ", with: "") == compact && !value.isEmpty ? value : nil })
+        return matches.count == 1 ? matches.first : nil
+    }
+    public func label(_ identifier: String, locale: Locale = .current) -> String? {
+        guard let item = items[identifier] else { return nil }
+        let requested = locale.identifier.replacingOccurrences(of: "_", with: "-")
+        if let value = item.labels[requested] { return value }
+        let base = requested.split(separator: "-").first.map(String.init) ?? requested
+        if let value = item.labels.first(where: { $0.key.split(separator: "-").first.map(String.init) == base })?.value { return value }
+        return item.labels["en"] ?? identifier
+    }
+    public func resolveAvailable(_ values: Set<String>) -> Set<String> {
+        var available: Set<String> = []
+        for value in values {
+            guard let identifier = canonical(value) else { continue }
+            var pending = [identifier]
+            while let current = pending.popLast() {
+                if available.contains(current) { continue }
+                available.insert(current)
+                pending.append(contentsOf: items[current]?.implies ?? [])
+            }
+        }
+        return available
+    }
+    public func satisfies(_ required: [String], available: Set<String>) -> Bool {
+        Set(required).isSubset(of: resolveAvailable(available))
+    }
+}
+
 private struct DatabaseDocument: Codable, Sendable { let metadata: [String: JSONValue]?; let exercises: [String: Exercise] }
 
 public struct FEDatabase: Sendable {
     public let metadata: [String: JSONValue]
+    public let equipment: EquipmentRegistry?
     private let exercises: [String: Exercise]
     private let indexes: DatabaseIndexes
     public static func load(url: URL) throws -> FEDatabase {
@@ -144,6 +288,7 @@ public struct FEDatabase: Sendable {
     }
     public init(metadata: [String: JSONValue] = [:], exercises: [String: Exercise]) {
         self.metadata = metadata
+        self.equipment = EquipmentRegistry(metadata: metadata)
         self.exercises = exercises
         self.indexes = DatabaseIndexes(exercises: exercises)
     }
@@ -157,9 +302,14 @@ public struct FEDatabase: Sendable {
         return (number("direct", 1), number("indirect", 0.5), number("stabilizer", 0))
     }
     public func getExercise(_ id: String) throws -> Exercise { guard let e = exercises[id] else { throw FEDBError.exerciseNotFound(id) }; return e }
-    public func findExercises(containing query: String, locale: Locale = .current) -> [Exercise] {
+    public func findExercises(
+        containing query: String,
+        locale: Locale = .current,
+        availableEquipment: Set<String>? = nil,
+        includePartial: Bool = false
+    ) -> [Exercise] {
         let q = query.precomposedStringWithCanonicalMapping.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: locale)
-        return indexes.all.filter { exercise in
+        let matches = indexes.all.filter { exercise in
             let values = [exercise.exerciseId, exercise.preferredName(locale: locale)] + exercise.aliases(locale: locale) + [
                 (exercise.source?["name"].flatMap { if case .string(let value) = $0 { return value }; return nil } ?? "")
             ]
@@ -167,11 +317,54 @@ public struct FEDatabase: Sendable {
                 value.precomposedStringWithCanonicalMapping.folding(options: [.caseInsensitive, .diacriticInsensitive], locale: locale).contains(q)
             }
         }
+        guard let inventory = availableEquipment else { return matches }
+        return filterByAvailableEquipment(matches, availableEquipment: inventory, includePartial: includePartial)
     }
+    public func normalizeEquipment(_ value: String) -> String? { equipment?.canonical(value) }
+    public func equipmentLabel(_ identifier: String, locale: Locale = .current) -> String? { equipment?.label(identifier, locale: locale) }
     public func exercisesForMuscle(_ muscle: String) -> [Exercise] { indexes.byMuscle[muscle, default: []].compactMap { exercises[$0] } }
     public func exercisesForMovementPattern(_ pattern: String) -> [Exercise] { indexes.byMovementPattern[pattern, default: []].compactMap { exercises[$0] } }
     public func exercisesForEquipment(_ equipment: String) -> [Exercise] { indexes.byEquipment[equipment, default: []].compactMap { exercises[$0] } }
+    public func exercisesForAvailableEquipment(_ availableEquipment: Set<String>, includePartial: Bool = false) -> [Exercise] {
+        filterByAvailableEquipment(indexes.all, availableEquipment: availableEquipment, includePartial: includePartial)
+    }
+    public func recommendExercises(
+        availableEquipment: Set<String>,
+        muscle: String? = nil,
+        pattern: String? = nil,
+        category: String? = nil,
+        limit: Int? = nil,
+        volumeEligible: Bool = false
+    ) -> [Exercise] {
+        let available = equipment?.resolveAvailable(availableEquipment) ?? availableEquipment
+        var candidates = indexes.all.filter { exercise in
+            let required = Set(exercise.requiredSetupIDs)
+            guard required.isSubset(of: available) else { return false }
+            if volumeEligible && !exercise.annotation.volumeEligible { return false }
+            if let muscle, ![exercise.annotation.direct, exercise.annotation.indirect, exercise.annotation.stabilizers].contains(where: { $0.contains(muscle) }) { return false }
+            if let pattern, !exercise.annotation.patterns.contains(pattern) { return false }
+            if let category {
+                guard case .string(let sourceCategory)? = exercise.source?["category"], sourceCategory == category else { return false }
+            }
+            return true
+        }
+        candidates.sort { lhs, rhs in
+            let left = lhs.requiredSetupIDs.count, right = rhs.requiredSetupIDs.count
+            return left == right ? lhs.exerciseId < rhs.exerciseId : left < right
+        }
+        if let limit { return Array(candidates.prefix(max(0, limit))) }
+        return candidates
+    }
+    private func filterByAvailableEquipment(_ values: [Exercise], availableEquipment: Set<String>, includePartial: Bool) -> [Exercise] {
+        let available = equipment?.resolveAvailable(availableEquipment) ?? availableEquipment
+        return values.filter { exercise in
+            let required = Set(exercise.requiredSetupIDs)
+            if required.isSubset(of: available) { return true }
+            return includePartial && !required.isDisjoint(with: available)
+        }
+    }
     public var equipmentVocabulary: Set<String> { Set(indexes.byEquipment.keys) }
+    public var requiredEquipmentVocabulary: Set<String> { Set(indexes.all.flatMap(\.requiredSetupIDs)) }
 }
 
 private struct DatabaseIndexes: Sendable {

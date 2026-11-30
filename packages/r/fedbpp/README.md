@@ -16,6 +16,11 @@ db <- load_database()                         # bundled resource
 w <- read_workout("examples/workouts/basic-barbell-strength.json")
 sets <- effective_sets(w, db)       # credits from database metadata
 observations <- workout_observations(w)
+
+# v1.20 restricted-gym search.
+hotel <- c("dumbbell", "bench")
+chest <- recommend_exercises(db, hotel, muscle = "chest")
+presses <- search_exercises(db, "press", available_equipment = hotel)
 ```
 
 Analyses retain source exercise IDs and annotation confidence. Missing IDs, names, and confidence values remain `NA`; derived tables never mutate source observations.

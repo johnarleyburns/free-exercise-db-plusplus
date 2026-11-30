@@ -28,3 +28,6 @@
 - [ ] Published assets, checksums, release body, tag target, raw main URLs, release URLs, and a released-artifact Python quick start are verified.
 
 - [ ] Validate localized names and their honest review statuses; provisional/non-English names are allowed in releases. Native review is not a publication gate. See `translations/README.md`.
+- [ ] Validate that every exercise has a canonical `requiredSetup` array, every setup ID exists in `resources/equipment.json`, and every equipment item has a label in every supported locale.
+- [ ] Validate that every exercise has localized instructions in every supported non-English locale, with `provisional`/`machineTranslated` status preserved and no machine translation relabeled as reviewed.
+- [ ] Exercise the restricted-gym search/recommendation APIs in Python, Swift, Kotlin, and R using a dumbbell-plus-bench inventory.

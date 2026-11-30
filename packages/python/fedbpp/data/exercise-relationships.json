@@ -251,7 +251,7 @@
       "laterality_variant_of"
     ],
     "semanticNotice": "Taxonomic/descriptive relationships do not imply physiological equivalence or substitution advice.",
-    "sourceDatabaseSchemaVersion": "0.3.0",
+    "sourceDatabaseSchemaVersion": "0.4.0",
     "sourceExerciseCount": 938,
     "sourceSha256": "d68a817484964095e6af0be2cdcbcc2c2504168d1d190c7d5c725ce52f3ae1f4"
   },

@@ -1,6 +1,7 @@
 package com.fedbpp
 
 import java.io.File
+import java.util.Locale
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertFailsWith
@@ -191,5 +192,35 @@ class FedbppTest {
         val relationships = loadRelationships(File(root, "exercise-relationships.json"))
         assertEquals("bench_press", relationships.familyFor("Dumbbell_Bench_Press")?.familyId)
         assert("Barbell_Bench_Press_-_Medium_Grip" in relationships.members("bench_press"))
+    }
+    @Test fun requiredSetupAndRestrictedGymRecommendations() {
+        val root = generateSequence(File(".").absoluteFile) { it.parentFile }.first { File(it, "free-exercise-db-plusplus.json").exists() }
+        val db = Database.load(File(root, "free-exercise-db-plusplus.json"))
+        assertEquals(listOf("pull_up_bar"), db.getExercise("Pullups").requiredSetup)
+        assertEquals(setOf("barbell", "bench", "squat_rack"), db.getExercise("Barbell_Bench_Press_-_Medium_Grip").requiredSetup.toSet())
+        assertEquals("pull_up_bar", db.normalizeEquipment("pullup bar"))
+        assertEquals("pull_up_bar", db.normalizeEquipment("PULL-UP BAR"))
+        assertEquals("dumbbell", db.normalizeEquipment("dumbbells"))
+        assertEquals("Barra de dominadas", db.equipmentLabel("pull_up_bar", Locale.forLanguageTag("es")))
+        val inventory = setOf("dumbbell", "bench")
+        val recommended = db.recommendExercises(inventory).map { it.exerciseId }.toSet()
+        assert("Dumbbell_Bench_Press" in recommended)
+        assert("Pushups" in recommended)
+        assert("Barbell_Bench_Press_-_Medium_Grip" !in recommended)
+        assert("Pullups" !in recommended)
+        val search = db.findExercises("press", availableEquipment = inventory).map { it.exerciseId }.toSet()
+        assert("Dumbbell_Bench_Press" in search)
+        assert("Barbell_Bench_Press_-_Medium_Grip" !in search)
+    }
+    @Test fun localizedInstructionsHaveFallback() {
+        val root = generateSequence(File(".").absoluteFile) { it.parentFile }.first { File(it, "free-exercise-db-plusplus.json").exists() }
+        val db = Database.load(File(root, "free-exercise-db-plusplus.json"))
+        val exercise = db.getExercise("Pullups")
+        val english = exercise.instructions(Locale.ENGLISH)
+        val spanish = exercise.instructions(Locale.forLanguageTag("es"))
+        assertEquals(english.size, spanish.size)
+        assert(spanish.joinToString(" ").lowercase().contains("barra"))
+        assertEquals(true, exercise.localizedInstructionEntry(Locale.forLanguageTag("es"))?.machineTranslated)
+        assertEquals(english, exercise.instructions(Locale.forLanguageTag("xx-YY")))
     }
 }

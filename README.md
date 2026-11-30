@@ -7,7 +7,31 @@ It preserves every upstream exercise record and adds normalized movement classif
 muscle-role annotations, resistance-volume eligibility, confidence, and embedded evidence
 provenance for training apps, coaches, researchers, and fitness software.
 
-Current release: **v1.19.0**
+Current release: **v1.20.0**
+
+## Restricted gyms and required setup
+
+Every exercise now carries a `requiredSetup` array drawn from a multilingual
+equipment catalog. This lets an app answer: “what can I do with only dumbbells
+and a bench?”
+
+```python
+from fedbpp import Database
+
+db = Database.load("free-exercise-db-plusplus.json")
+hotel = {"dumbbell", "bench"}
+chest = db.recommend_exercises(hotel, muscle="chest")
+```
+
+`requiredSetup` distinguishes benches, racks, pull-up bars, dip stations,
+boxes, bands, and other setup items that the upstream single equipment string
+does not capture. Aliases normalize `pullup bar`, `pull-up bar`, and
+`pull up bar` to the same canonical ID. Equipment labels and exercise
+instructions are translated into every supported locale.
+
+See [Required setup and restricted-gym search](docs/REQUIRED-SETUP.md) for the
+vocabulary, inference rules, localization status, and Python/Swift/Kotlin/R
+examples.
 
 ## Build an app with DB++
 
@@ -41,6 +65,10 @@ https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/
 
 **Database JSON Schema:**  
 https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/free-exercise-db-plusplus.schema.json
+
+**Equipment catalog:**
+
+https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/resources/equipment.json
 
 **Exercise relationships:**
 https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/exercise-relationships.json

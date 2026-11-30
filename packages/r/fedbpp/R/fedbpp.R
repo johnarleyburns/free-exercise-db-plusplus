@@ -181,7 +181,40 @@ adherence_observations<-function(state){x<-.doc(state)$adherenceState$sessionAdh
 coach_decision_observations<-function(decisions){d<-.doc(decisions);if(is.list(d)&&!is.null(d$decisions))d<-d$decisions;if(!length(d))return(data.frame());do.call(rbind,lapply(d,function(x)data.frame(decision_id=x$decisionId%||%NA_character_,decision_type=x$decisionType%||%NA_character_,policy_id=x$policyId%||%NA_character_,prescription_id=x$prescriptionId%||%NA_character_,exercise_id=x$exerciseId%||%NA_character_,reason_codes=paste(.strings(x$reasonCodes),collapse="|"),stringsAsFactors=FALSE)))}
 plan_evaluation_observations<-function(evaluation){e<-.doc(evaluation);rows<-lapply(names(e$muscleCoverage%||%list()),function(k){x<-e$muscleCoverage[[k]];data.frame(muscle_id=k,actual_effective_sets=x$actualEffectiveSets%||%NA_real_,target=x$target%||%NA_real_,state=x$state%||%NA_character_,stringsAsFactors=FALSE)});if(length(rows))do.call(rbind,rows)else data.frame()}
 longitudinal_volume<-function(workouts,database){ws<-if(is.list(workouts)&&!is.null(workouts$schemaVersion))list(workouts)else workouts;rows<-lapply(ws,function(w){x<-effective_sets(w,database);if(!nrow(x))return(NULL);a<-aggregate(x$effective_sets,list(x$muscle),sum);data.frame(session_id=w$sessionId,start_time=w$startTime,muscle=a$Group.1,effective_sets=a$x,stringsAsFactors=FALSE)});rows<-Filter(Negate(is.null),rows);if(length(rows))do.call(rbind,rows)else .empty_df(session_id=character(),start_time=character(),muscle=character(),effective_sets=numeric())}
-analysis_provenance<-function(db=NULL,state=NULL,as_of=NULL,window=NULL)list(packageVersion="1.19.0",dbSchemaVersion=db$metadata$schemaVersion%||%NULL,dbConverterVersion=db$metadata$converterVersion%||%NULL,setCredits=if(!is.null(db)) .set_credits(db)else NULL,asOf=as_of%||%state$asOf%||%NULL,historyWindow=window%||%state$historyWindow%||%NULL)
+analysis_provenance<-function(db=NULL,state=NULL,as_of=NULL,window=NULL)list(packageVersion="1.20.0",dbSchemaVersion=db$metadata$schemaVersion%||%NULL,dbConverterVersion=db$metadata$converterVersion%||%NULL,setCredits=if(!is.null(db)) .set_credits(db)else NULL,asOf=as_of%||%state$asOf%||%NULL,historyWindow=window%||%state$historyWindow%||%NULL)
+
+.equipment_norm <- function(value) { x <- tolower(as.character(value %||% "")); x <- gsub("[[:punct:]_]+", " ", x); trimws(gsub("[[:space:]]+", " ", x)) }
+.equipment_variants <- function(value) { x <- .equipment_norm(value); if (!nzchar(x)) return(character()); z <- unique(c(x, gsub(" ", "", x, fixed=TRUE), gsub(" ", "-", x, fixed=TRUE))); z <- c(z, if (grepl("s$", x) && nchar(x) > 3L) sub("s$", "", x) else paste0(x, "s")); unique(z) }
+.equipment_index <- function(db) {
+  items <- (db$metadata$equipment %||% list())$items %||% list(); idx <- list()
+  for (id in names(items)) { item <- items[[id]]; phrases <- c(gsub("_", " ", id), unlist(item$labels %||% list(), use.names=FALSE), .strings(item$aliases)); for (p in phrases) for (v in .equipment_variants(p)) idx[[v]] <- unique(c(idx[[v]] %||% character(), id)) }
+  idx
+}
+normalize_equipment <- function(db, value) { idx <- .equipment_index(db); hit <- idx[[.equipment_norm(value)]] %||% character(); if (length(hit) == 1L) hit else NULL }
+equipment_label <- function(db, equipment_id, locale="en") { item <- ((db$metadata$equipment %||% list())$items %||% list())[[equipment_id]]; if (is.null(item)) return(NULL); labels <- item$labels %||% list(); labels[[locale]] %||% labels[[sub("-.*$", "", locale)]] %||% labels[["en"]] %||% equipment_id }
+.available_set <- function(db, values) { idx <- .equipment_index(db); ids <- unique(unlist(lapply(values, function(v) idx[[.equipment_norm(v)]] %||% character()))); out <- character(); pending <- ids; while(length(pending)){ id <- pending[[1L]]; pending <- pending[-1L]; if (id %in% out) next; out <- c(out, id); pending <- c(pending, .strings(((db$metadata$equipment %||% list())$items %||% list())[[id]]$implies)) }; out }
+.exercise_required <- function(ex) .strings(ex$requiredSetup)
+.searchable <- function(value) { x <- tolower(as.character(value %||% "")); x <- iconv(x, to="ASCII//TRANSLIT"); if (is.na(x)) x <- tolower(as.character(value %||% "")); gsub("[[:space:]]+", " ", gsub("[[:punct:]]+", " ", x)) }
+search_exercises <- function(db, query="", locale="en", available_equipment=NULL, include_partial=FALSE) {
+  needle <- .searchable(query); exs <- db$exercises
+  hits <- Filter(function(ex) { loc <- (ex$localizedNames %||% list())[[locale]] %||% list(); vals <- c(ex$exerciseId, loc$preferred %||% NULL, .strings(loc$aliases), .strings(loc$searchOnly), ex$source$name %||% NULL); any(grepl(needle, .searchable(vals), fixed=TRUE)) }, exs)
+  if (is.null(available_equipment)) return(hits); av <- .available_set(db, available_equipment)
+  Filter(function(ex) { req <- .exercise_required(ex); all(req %in% av) || (isTRUE(include_partial) && any(req %in% av)) }, hits)
+}
+recommend_exercises <- function(db, available_equipment, muscle=NULL, pattern=NULL, category=NULL, limit=NULL, volume_eligible=FALSE) {
+  av <- .available_set(db, available_equipment); exs <- Filter(function(ex) {
+    req <- .exercise_required(ex); if (!all(req %in% av)) return(FALSE)
+    if (isTRUE(volume_eligible) && !isTRUE(ex$annotation$volumeEligible)) return(FALSE)
+    if (!is.null(muscle) && !muscle %in% c(.strings(ex$annotation$direct), .strings(ex$annotation$indirect), .strings(ex$annotation$stabilizers))) return(FALSE)
+    if (!is.null(pattern) && !pattern %in% .strings(ex$annotation$patterns)) return(FALSE)
+    if (!is.null(category) && !identical(ex$source$category, category)) return(FALSE)
+    TRUE
+  }, db$exercises)
+  exs <- exs[order(vapply(exs, function(ex) length(.exercise_required(ex)), integer(1)), names(exs))]
+  if (!is.null(limit)) exs <- head(exs, limit)
+  exs
+}
+exercise_instructions <- function(exercise, locale="en") { entry <- (exercise$localizedInstructions %||% list())[[locale]]; if (!is.null(entry)) return(.strings(entry$instructions)); .strings((exercise$source %||% list())$instructions) }
 
 read_training_request <- function(path) .copy_class(.read_json(path), "fedbpp_training_request")
 write_training_request <- function(request, path=NULL, pretty=TRUE) .write_json(.doc(request), path, pretty)
