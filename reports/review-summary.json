@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "schemaVersion": "0.3.0",
-    "converterVersion": "0.8.1",
-    "generatedAt": "2026-11-23T21:33:39.671928+00:00",
+    "schemaVersion": "0.4.0",
+    "converterVersion": "0.9.0",
+    "generatedAt": "2026-11-30T00:27:00.155187+00:00",
     "upstream": {
       "project": "yuhonas/free-exercise-db",
       "sourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json",
@@ -1401,6 +1401,1952 @@
           "reviewedCount": 0,
           "provisionalCount": 938,
           "untranslatedCount": 0
+        }
+      },
+      "instructionCatalogs": {
+        "es": {
+          "source": "translations/instructions/es.json",
+          "sha256": "1929006ae73232d1233ed754b7c1f3919579c9cb0d268beadef8110f28b71dcf",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "de": {
+          "source": "translations/instructions/de.json",
+          "sha256": "33db9e3c552eb7ba1f1aee439cddb8395c95a086a7c251b9a4907f7d7e22d073",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "zh-Hans": {
+          "source": "translations/instructions/zh-Hans.json",
+          "sha256": "65b044b187ceb7c513592d6d6473f55e8dcb0ce2fdceb6f3ae23f3f38bbb9f30",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "zh-Hant": {
+          "source": "translations/instructions/zh-Hant.json",
+          "sha256": "4ad7e7f2523935986098b720baa4dc5b9be7352f8e25774256b5600a4fd2f117",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "pt-BR": {
+          "source": "translations/instructions/pt-BR.json",
+          "sha256": "1d6402a03f387e5ecbbd5c7c62fa9036a96198712a84318e3cf83104660e941f",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "fr": {
+          "source": "translations/instructions/fr.json",
+          "sha256": "4dcf162ade31a5b279687cc4d499555451b16a6d5d032a4b034a16e700350df2",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "ja": {
+          "source": "translations/instructions/ja.json",
+          "sha256": "f5451ca028152b21936fa7b318b8f1d369afa3b4860bec3de8a78691cc1bd82b",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "ko": {
+          "source": "translations/instructions/ko.json",
+          "sha256": "26a885f5b004ce067e389e38abeda69af7a9c8a78b3aca032acc333c1373b4e6",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "hi": {
+          "source": "translations/instructions/hi.json",
+          "sha256": "4e6ef07d7bf5f3c8085fa659eb2cf6a451ad89199a575e69d795f89cbb73d9a9",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "ar": {
+          "source": "translations/instructions/ar.json",
+          "sha256": "1718ff86186cd3ada52c1c31053ea8a301bc9a0543292e7a2d83ada832fabf60",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "he": {
+          "source": "translations/instructions/he.json",
+          "sha256": "4ea90b84960b6e94fee72f57ab9b4d05cb97151f5584086c04d5eab3f135a243",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "ru": {
+          "source": "translations/instructions/ru.json",
+          "sha256": "8cb4e0b6c93a8e459e3df1433a324e3ae53dcaa5b61c17b2b1383c8d58152da2",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "nl": {
+          "source": "translations/instructions/nl.json",
+          "sha256": "940afe1536dc26c0373cf626b24e9674a3e7287a14078beacacb1ec8035d0385",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        },
+        "it": {
+          "source": "translations/instructions/it.json",
+          "sha256": "fda106c2d07b5737422d61284aa526f429668289a1e63c490f6da574ef767e3e",
+          "entryCount": 938,
+          "instructionCount": 3917,
+          "reviewedCount": 0,
+          "provisionalCount": 938,
+          "untranslatedCount": 0,
+          "sourceRefs": [
+            "google-translate"
+          ]
+        }
+      }
+    },
+    "equipment": {
+      "schemaVersion": "1.0.0",
+      "defaultLocale": "en",
+      "supportedLocales": [
+        "en",
+        "es",
+        "de",
+        "zh-Hans",
+        "zh-Hant",
+        "pt-BR",
+        "fr",
+        "ja",
+        "ko",
+        "hi",
+        "ar",
+        "he",
+        "ru",
+        "nl",
+        "it"
+      ],
+      "items": {
+        "barbell": {
+          "labels": {
+            "en": "Barbell",
+            "es": "Barra",
+            "de": "Langhantel",
+            "zh-Hans": "\u6760\u94c3",
+            "zh-Hant": "\u69d3\u9234",
+            "pt-BR": "Barra",
+            "fr": "Barre",
+            "ja": "\u30d0\u30fc\u30d9\u30eb",
+            "ko": "\ubc14\ubca8",
+            "hi": "\u092c\u093e\u0930\u092c\u0947\u0932",
+            "ar": "\u0628\u0627\u0631 \u062d\u062f\u064a\u062f",
+            "he": "\u05de\u05d5\u05d8",
+            "ru": "\u0428\u0442\u0430\u043d\u0433\u0430",
+            "nl": "Halterstang",
+            "it": "Bilanciere"
+          },
+          "aliases": [
+            "bar",
+            "barbell",
+            "olympic bar",
+            "straight bar"
+          ],
+          "implies": []
+        },
+        "dumbbell": {
+          "labels": {
+            "en": "Dumbbell",
+            "es": "Mancuerna",
+            "de": "Kurzhantel",
+            "zh-Hans": "\u54d1\u94c3",
+            "zh-Hant": "\u555e\u9234",
+            "pt-BR": "Haltere",
+            "fr": "Halt\u00e8re",
+            "ja": "\u30c0\u30f3\u30d9\u30eb",
+            "ko": "\ub364\ubca8",
+            "hi": "\u0921\u092e\u094d\u092c\u0932",
+            "ar": "\u062f\u0645\u0628\u0644",
+            "he": "\u05de\u05e9\u05e7\u05d5\u05dc\u05ea \u05d9\u05d3",
+            "ru": "\u0413\u0430\u043d\u0442\u0435\u043b\u044c",
+            "nl": "Halter",
+            "it": "Manubrio"
+          },
+          "aliases": [
+            "dumbbell",
+            "dumbell",
+            "hand weight"
+          ],
+          "implies": []
+        },
+        "kettlebell": {
+          "labels": {
+            "en": "Kettlebell",
+            "es": "Pesa rusa",
+            "de": "Kettlebell",
+            "zh-Hans": "\u58f6\u94c3",
+            "zh-Hant": "\u58fa\u9234",
+            "pt-BR": "Kettlebell",
+            "fr": "Kettlebell",
+            "ja": "\u30b1\u30c8\u30eb\u30d9\u30eb",
+            "ko": "\ucf00\ud2c0\ubca8",
+            "hi": "\u0915\u0947\u091f\u0932\u092c\u0947\u0932",
+            "ar": "\u0643\u064a\u062a\u0644 \u0628\u064a\u0644",
+            "he": "\u05e7\u05d8\u05dc\u05d1\u05dc",
+            "ru": "\u0413\u0438\u0440\u044f",
+            "nl": "Kettlebell",
+            "it": "Kettlebell"
+          },
+          "aliases": [
+            "kettlebell",
+            "kettle bell",
+            "kb"
+          ],
+          "implies": []
+        },
+        "ez_curl_bar": {
+          "labels": {
+            "en": "EZ Curl Bar",
+            "es": "Barra EZ",
+            "de": "SZ-Stange",
+            "zh-Hans": "EZ \u66f2\u6746",
+            "zh-Hant": "EZ \u66f2\u69d3",
+            "pt-BR": "Barra W",
+            "fr": "Barre EZ",
+            "ja": "EZ\u30d0\u30fc",
+            "ko": "EZ \ubc14",
+            "hi": "EZ \u0915\u0930\u094d\u0932 \u092c\u093e\u0930",
+            "ar": "\u0628\u0627\u0631 EZ",
+            "he": "\u05de\u05d5\u05d8 EZ",
+            "ru": "EZ-\u0433\u0440\u0438\u0444",
+            "nl": "EZ-stang",
+            "it": "Bilanciere EZ"
+          },
+          "aliases": [
+            "ez bar",
+            "ez-curl bar",
+            "e-z curl bar",
+            "curl bar",
+            "sz bar"
+          ],
+          "implies": []
+        },
+        "trap_bar": {
+          "labels": {
+            "en": "Trap Bar",
+            "es": "Barra trap",
+            "de": "Trap-Stange",
+            "zh-Hans": "\u516d\u89d2\u6760\u94c3",
+            "zh-Hant": "\u516d\u89d2\u69d3\u9234",
+            "pt-BR": "Barra trap\u00e9zio",
+            "fr": "Barre trap\u00e8ze",
+            "ja": "\u30c8\u30e9\u30c3\u30d7\u30d0\u30fc",
+            "ko": "\ud2b8\ub7a9 \ubc14",
+            "hi": "\u091f\u094d\u0930\u0948\u092a \u092c\u093e\u0930",
+            "ar": "\u0628\u0627\u0631 \u062a\u0631\u0627\u0628",
+            "he": "\u05de\u05d5\u05d8 \u05d8\u05e8\u05d0\u05e4",
+            "ru": "\u0422\u0440\u0430\u043f-\u0433\u0440\u0438\u0444",
+            "nl": "Trapstang",
+            "it": "Bilanciere trap"
+          },
+          "aliases": [
+            "trap bar",
+            "hex bar",
+            "shrug bar"
+          ],
+          "implies": []
+        },
+        "axle_bar": {
+          "labels": {
+            "en": "Axle Bar",
+            "es": "Barra maciza",
+            "de": "Achsstange",
+            "zh-Hans": "\u7c97\u6760",
+            "zh-Hant": "\u7c97\u69d3",
+            "pt-BR": "Barra grossa",
+            "fr": "Barre \u00e9paisse",
+            "ja": "\u30a2\u30af\u30b9\u30eb\u30d0\u30fc",
+            "ko": "\uc561\uc2ac \ubc14",
+            "hi": "\u090f\u0915\u094d\u0938\u0932 \u092c\u093e\u0930",
+            "ar": "\u0628\u0627\u0631 \u0645\u062d\u0648\u0631",
+            "he": "\u05d1\u05e8 \u05e1\u05e8\u05df",
+            "ru": "\u0422\u043e\u043b\u0441\u0442\u044b\u0439 \u0433\u0440\u0438\u0444",
+            "nl": "Axle bar",
+            "it": "Barra dell'asse"
+          },
+          "aliases": [
+            "axle",
+            "axle bar",
+            "thick bar"
+          ],
+          "implies": []
+        },
+        "weight_plate": {
+          "labels": {
+            "en": "Weight Plate",
+            "es": "Disco",
+            "de": "Hantelscheibe",
+            "zh-Hans": "\u6760\u94c3\u7247",
+            "zh-Hant": "\u69d3\u7247",
+            "pt-BR": "Anilha",
+            "fr": "Disque",
+            "ja": "\u30a6\u30a7\u30a4\u30c8\u30d7\u30ec\u30fc\u30c8",
+            "ko": "\uc6e8\uc774\ud2b8 \ud50c\ub808\uc774\ud2b8",
+            "hi": "\u0935\u0947\u091f \u092a\u094d\u0932\u0947\u091f",
+            "ar": "\u0642\u0631\u0635 \u0648\u0632\u0646",
+            "he": "\u05e4\u05dc\u05d8\u05ea \u05de\u05e9\u05e7\u05dc",
+            "ru": "\u0411\u043b\u0438\u043d",
+            "nl": "Gewichtsschijf",
+            "it": "Disco"
+          },
+          "aliases": [
+            "plate",
+            "weight plate",
+            "disc"
+          ],
+          "implies": []
+        },
+        "chain": {
+          "labels": {
+            "en": "Chains",
+            "es": "Cadenas",
+            "de": "Ketten",
+            "zh-Hans": "\u94fe\u6761",
+            "zh-Hant": "\u93c8\u689d",
+            "pt-BR": "Correntes",
+            "fr": "Cha\u00eenes",
+            "ja": "\u30c1\u30a7\u30fc\u30f3",
+            "ko": "\uc1e0\uc0ac\uc2ac",
+            "hi": "\u091a\u0947\u0928",
+            "ar": "\u0633\u0644\u0627\u0633\u0644",
+            "he": "\u05e9\u05e8\u05e9\u05e8\u05d0\u05d5\u05ea",
+            "ru": "\u0426\u0435\u043f\u0438",
+            "nl": "Ketens",
+            "it": "Catene"
+          },
+          "aliases": [
+            "chain",
+            "chains"
+          ],
+          "implies": []
+        },
+        "cable_machine": {
+          "labels": {
+            "en": "Cable Machine",
+            "es": "M\u00e1quina de poleas",
+            "de": "Kabelzug",
+            "zh-Hans": "\u7ef3\u7d22\u5668\u68b0",
+            "zh-Hant": "\u7e69\u7d22\u5668\u68b0",
+            "pt-BR": "M\u00e1quina de polias",
+            "fr": "Machine \u00e0 poulies",
+            "ja": "\u30b1\u30fc\u30d6\u30eb\u30de\u30b7\u30f3",
+            "ko": "\ucf00\uc774\ube14 \uba38\uc2e0",
+            "hi": "\u0915\u0947\u092c\u0932 \u092e\u0936\u0940\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0643\u0627\u0628\u0644",
+            "he": "\u05de\u05db\u05d5\u05e0\u05ea \u05db\u05d1\u05dc\u05d9\u05dd",
+            "ru": "\u0411\u043b\u043e\u0447\u043d\u044b\u0439 \u0442\u0440\u0435\u043d\u0430\u0436\u0451\u0440",
+            "nl": "Kabelmachine",
+            "it": "Macchina per cavi"
+          },
+          "aliases": [
+            "cable",
+            "cable station",
+            "pulley",
+            "functional trainer",
+            "cable crossover"
+          ],
+          "implies": []
+        },
+        "machine": {
+          "labels": {
+            "en": "Resistance Machine",
+            "es": "M\u00e1quina de fuerza",
+            "de": "Kraftmaschine",
+            "zh-Hans": "\u963b\u529b\u5668\u68b0",
+            "zh-Hant": "\u963b\u529b\u5668\u68b0",
+            "pt-BR": "M\u00e1quina de for\u00e7a",
+            "fr": "Machine de musculation",
+            "ja": "\u7b4b\u529b\u30de\u30b7\u30f3",
+            "ko": "\uc6e8\uc774\ud2b8 \uba38\uc2e0",
+            "hi": "\u0935\u0947\u091f \u092e\u0936\u0940\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0645\u0642\u0627\u0648\u0645\u0629",
+            "he": "\u05de\u05db\u05d5\u05e0\u05ea \u05d4\u05ea\u05e0\u05d2\u05d3\u05d5\u05ea",
+            "ru": "\u0421\u0438\u043b\u043e\u0432\u043e\u0439 \u0442\u0440\u0435\u043d\u0430\u0436\u0451\u0440",
+            "nl": "Krachtmachine",
+            "it": "Macchina per pesi"
+          },
+          "aliases": [
+            "machine",
+            "gym machine",
+            "selectorized machine"
+          ],
+          "implies": []
+        },
+        "smith_machine": {
+          "labels": {
+            "en": "Smith Machine",
+            "es": "M\u00e1quina Smith",
+            "de": "Smith-Maschine",
+            "zh-Hans": "\u53f2\u5bc6\u65af\u673a",
+            "zh-Hant": "\u53f2\u5bc6\u65af\u6a5f",
+            "pt-BR": "M\u00e1quina Smith",
+            "fr": "Machine Smith",
+            "ja": "\u30b9\u30df\u30b9\u30de\u30b7\u30f3",
+            "ko": "\uc2a4\ubbf8\uc2a4 \uba38\uc2e0",
+            "hi": "\u0938\u094d\u092e\u093f\u0925 \u092e\u0936\u0940\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0633\u0645\u064a\u062b",
+            "he": "\u05de\u05db\u05d5\u05e0\u05ea \u05e1\u05de\u05d9\u05ea'",
+            "ru": "\u0422\u0440\u0435\u043d\u0430\u0436\u0451\u0440 \u0421\u043c\u0438\u0442\u0430",
+            "nl": "Smith-machine",
+            "it": "Macchina Smith"
+          },
+          "aliases": [
+            "smith",
+            "smith machine"
+          ],
+          "implies": []
+        },
+        "leg_press_machine": {
+          "labels": {
+            "en": "Leg Press Machine",
+            "es": "M\u00e1quina de prensa de piernas",
+            "de": "Beinpresse",
+            "zh-Hans": "\u817f\u4e3e\u673a",
+            "zh-Hant": "\u817f\u8209\u6a5f",
+            "pt-BR": "M\u00e1quina de leg press",
+            "fr": "Presse \u00e0 jambes",
+            "ja": "\u30ec\u30c3\u30b0\u30d7\u30ec\u30b9\u30de\u30b7\u30f3",
+            "ko": "\ub808\uadf8 \ud504\ub808\uc2a4 \uba38\uc2e0",
+            "hi": "\u0932\u0947\u0917 \u092a\u094d\u0930\u0947\u0938 \u092e\u0936\u0940\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0636\u063a\u0637 \u0627\u0644\u0623\u0631\u062c\u0644",
+            "he": "\u05de\u05db\u05d5\u05e0\u05ea \u05dc\u05d7\u05d9\u05e6\u05ea \u05e8\u05d2\u05dc\u05d9\u05d9\u05dd",
+            "ru": "\u0422\u0440\u0435\u043d\u0430\u0436\u0451\u0440 \u0436\u0438\u043c\u0430 \u043d\u043e\u0433\u0430\u043c\u0438",
+            "nl": "Beenpressmachine",
+            "it": "Macchina per pressa per gambe"
+          },
+          "aliases": [
+            "leg press",
+            "leg press machine"
+          ],
+          "implies": []
+        },
+        "hack_squat_machine": {
+          "labels": {
+            "en": "Hack Squat Machine",
+            "es": "M\u00e1quina de hack squat",
+            "de": "Hack-Squat-Maschine",
+            "zh-Hans": "\u54c8\u514b\u6df1\u8e72\u673a",
+            "zh-Hant": "\u54c8\u514b\u6df1\u8e72\u6a5f",
+            "pt-BR": "M\u00e1quina de hack squat",
+            "fr": "Hack Squat Machine",
+            "ja": "\u30cf\u30c3\u30af\u30b9\u30af\u30ef\u30c3\u30c8\u30de\u30b7\u30f3",
+            "ko": "\ud575 \uc2a4\ucffc\ud2b8 \uba38\uc2e0",
+            "hi": "\u0939\u0948\u0915 \u0938\u094d\u0915\u094d\u0935\u093e\u091f \u092e\u0936\u0940\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0647\u0627\u0643 \u0633\u0643\u0648\u0627\u062a",
+            "he": "\u05de\u05db\u05d5\u05e0\u05ea \u05d4\u05d0\u05e7 \u05e1\u05e7\u05d5\u05d5\u05d0\u05d8",
+            "ru": "\u0422\u0440\u0435\u043d\u0430\u0436\u0451\u0440 \u0445\u0430\u043a-\u043f\u0440\u0438\u0441\u0435\u0434",
+            "nl": "Hack squat machine",
+            "it": "Macchina hack squat"
+          },
+          "aliases": [
+            "hack squat",
+            "hack squat machine"
+          ],
+          "implies": []
+        },
+        "bench": {
+          "labels": {
+            "en": "Flat Bench",
+            "es": "Banco plano",
+            "de": "Flachbank",
+            "zh-Hans": "\u5e73\u51f3",
+            "zh-Hant": "\u5e73\u51f3",
+            "pt-BR": "Banco plano",
+            "fr": "Banc plat",
+            "ja": "\u30d5\u30e9\u30c3\u30c8\u30d9\u30f3\u30c1",
+            "ko": "\ud50c\ub7ab \ubca4\uce58",
+            "hi": "\u092b\u094d\u0932\u0948\u091f \u092c\u0947\u0902\u091a",
+            "ar": "\u0645\u0642\u0639\u062f \u0645\u0633\u062a\u0648\u064a",
+            "he": "\u05e1\u05e4\u05e1\u05dc \u05e9\u05d8\u05d5\u05d7",
+            "ru": "\u0413\u043e\u0440\u0438\u0437\u043e\u043d\u0442\u0430\u043b\u044c\u043d\u0430\u044f \u0441\u043a\u0430\u043c\u044c\u044f",
+            "nl": "Vlakke bank",
+            "it": "Panca piana"
+          },
+          "aliases": [
+            "bench",
+            "flat bench",
+            "weight bench"
+          ],
+          "implies": []
+        },
+        "adjustable_bench": {
+          "labels": {
+            "en": "Adjustable Bench",
+            "es": "Banco ajustable",
+            "de": "Verstellbare Bank",
+            "zh-Hans": "\u53ef\u8c03\u8282\u8bad\u7ec3\u51f3",
+            "zh-Hant": "\u53ef\u8abf\u7bc0\u8a13\u7df4\u51f3",
+            "pt-BR": "Banco ajust\u00e1vel",
+            "fr": "Banc r\u00e9glable",
+            "ja": "\u30a2\u30b8\u30e3\u30b9\u30bf\u30d6\u30eb\u30d9\u30f3\u30c1",
+            "ko": "\uc870\uc808\uc2dd \ubca4\uce58",
+            "hi": "\u090f\u0921\u091c\u0938\u094d\u091f\u0947\u092c\u0932 \u092c\u0947\u0902\u091a",
+            "ar": "\u0645\u0642\u0639\u062f \u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0639\u062f\u064a\u0644",
+            "he": "\u05e1\u05e4\u05e1\u05dc \u05de\u05ea\u05db\u05d5\u05d5\u05e0\u05df",
+            "ru": "\u0420\u0435\u0433\u0443\u043b\u0438\u0440\u0443\u0435\u043c\u0430\u044f \u0441\u043a\u0430\u043c\u044c\u044f",
+            "nl": "Verstelbare bank",
+            "it": "Panca regolabile"
+          },
+          "aliases": [
+            "adjustable bench",
+            "incline bench",
+            "fid bench"
+          ],
+          "implies": [
+            "bench"
+          ]
+        },
+        "decline_bench": {
+          "labels": {
+            "en": "Decline Bench",
+            "es": "Banco declinado",
+            "de": "Negativbank",
+            "zh-Hans": "\u4e0b\u659c\u8bad\u7ec3\u51f3",
+            "zh-Hant": "\u4e0b\u659c\u8a13\u7df4\u51f3",
+            "pt-BR": "Banco declinado",
+            "fr": "Banc d\u00e9clin\u00e9",
+            "ja": "\u30c7\u30af\u30e9\u30a4\u30f3\u30d9\u30f3\u30c1",
+            "ko": "\ub514\ud074\ub77c\uc778 \ubca4\uce58",
+            "hi": "\u0921\u093f\u0915\u094d\u0932\u093e\u0907\u0928 \u092c\u0947\u0902\u091a",
+            "ar": "\u0645\u0642\u0639\u062f \u0645\u0627\u064a\u0644 \u0644\u0644\u0623\u0633\u0641\u0644",
+            "he": "\u05e1\u05e4\u05e1\u05dc \u05d1\u05e9\u05d9\u05e4\u05d5\u05e2 \u05e9\u05dc\u05d9\u05dc\u05d9",
+            "ru": "\u0421\u043a\u0430\u043c\u044c\u044f \u0441 \u043e\u0442\u0440\u0438\u0446\u0430\u0442\u0435\u043b\u044c\u043d\u044b\u043c \u043d\u0430\u043a\u043b\u043e\u043d\u043e\u043c",
+            "nl": "Negatieve bank",
+            "it": "Panca declinata"
+          },
+          "aliases": [
+            "decline bench"
+          ],
+          "implies": [
+            "bench"
+          ]
+        },
+        "preacher_bench": {
+          "labels": {
+            "en": "Preacher Bench",
+            "es": "Banco Scott",
+            "de": "Scott-Bank",
+            "zh-Hans": "\u7267\u5e08\u51f3",
+            "zh-Hant": "\u7267\u5e2b\u51f3",
+            "pt-BR": "Banco Scott",
+            "fr": "Banc Larry Scott",
+            "ja": "\u30d7\u30ea\u30fc\u30c1\u30e3\u30fc\u30d9\u30f3\u30c1",
+            "ko": "\ud504\ub9ac\ucc98 \ubca4\uce58",
+            "hi": "\u092a\u094d\u0930\u0940\u091a\u0930 \u092c\u0947\u0902\u091a",
+            "ar": "\u0645\u0642\u0639\u062f \u0633\u0643\u0648\u062a",
+            "he": "\u05e1\u05e4\u05e1\u05dc \u05e4\u05e8\u05d9\u05e6'\u05e8",
+            "ru": "\u0421\u043a\u0430\u043c\u044c\u044f \u0421\u043a\u043e\u0442\u0442\u0430",
+            "nl": "Preacher bank",
+            "it": "Panca Scott"
+          },
+          "aliases": [
+            "preacher bench",
+            "preacher curl bench",
+            "scott bench"
+          ],
+          "implies": [
+            "bench"
+          ]
+        },
+        "squat_rack": {
+          "labels": {
+            "en": "Squat Rack",
+            "es": "Rack de sentadillas",
+            "de": "Kniebeugenst\u00e4nder",
+            "zh-Hans": "\u6df1\u8e72\u67b6",
+            "zh-Hant": "\u6df1\u8e72\u67b6",
+            "pt-BR": "Rack de agachamento",
+            "fr": "Support \u00e0 squats",
+            "ja": "\u30b9\u30af\u30ef\u30c3\u30c8\u30e9\u30c3\u30af",
+            "ko": "\uc2a4\ucffc\ud2b8 \ub799",
+            "hi": "\u0938\u094d\u0915\u094d\u0935\u093e\u091f \u0930\u0948\u0915",
+            "ar": "\u062d\u0627\u0645\u0644 \u0633\u0643\u0648\u0627\u062a",
+            "he": "\u05de\u05e2\u05de\u05d3 \u05e1\u05e7\u05d5\u05d5\u05d0\u05d8",
+            "ru": "\u0421\u0442\u043e\u0439\u043a\u0438 \u0434\u043b\u044f \u043f\u0440\u0438\u0441\u0435\u0434\u0430\u043d\u0438\u0439",
+            "nl": "Squat rek",
+            "it": "Rack per squat"
+          },
+          "aliases": [
+            "squat rack",
+            "rack",
+            "half rack",
+            "barbell rack",
+            "stands"
+          ],
+          "implies": []
+        },
+        "power_rack": {
+          "labels": {
+            "en": "Power Rack",
+            "es": "Jaula de potencia",
+            "de": "Power Rack",
+            "zh-Hans": "\u529b\u91cf\u67b6",
+            "zh-Hant": "\u529b\u91cf\u67b6",
+            "pt-BR": "Gaiola de agachamento",
+            "fr": "Cage de force",
+            "ja": "\u30d1\u30ef\u30fc\u30e9\u30c3\u30af",
+            "ko": "\ud30c\uc6cc \ub799",
+            "hi": "\u092a\u093e\u0935\u0930 \u0930\u0948\u0915",
+            "ar": "\u0642\u0641\u0635 \u0642\u0648\u0629",
+            "he": "\u05db\u05dc\u05d5\u05d1 \u05db\u05d5\u05d7",
+            "ru": "\u0421\u0438\u043b\u043e\u0432\u0430\u044f \u0440\u0430\u043c\u0430",
+            "nl": "Power rack",
+            "it": "Power rack"
+          },
+          "aliases": [
+            "power rack",
+            "full rack",
+            "cage",
+            "squat cage",
+            "pins"
+          ],
+          "implies": [
+            "squat_rack"
+          ]
+        },
+        "pull_up_bar": {
+          "labels": {
+            "en": "Pull-Up Bar",
+            "es": "Barra de dominadas",
+            "de": "Klimmzugstange",
+            "zh-Hans": "\u5f15\u4f53\u5411\u4e0a\u6746",
+            "zh-Hant": "\u5f15\u9ad4\u5411\u4e0a\u687f",
+            "pt-BR": "Barra fixa",
+            "fr": "Barre de traction",
+            "ja": "\u61f8\u5782\u30d0\u30fc",
+            "ko": "\ud480\uc5c5 \ubc14",
+            "hi": "\u092a\u0941\u0932-\u0905\u092a \u092c\u093e\u0930",
+            "ar": "\u0628\u0627\u0631 \u0639\u0642\u0644\u0629",
+            "he": "\u05de\u05d5\u05d8 \u05de\u05e9\u05d9\u05db\u05d4",
+            "ru": "\u0422\u0443\u0440\u043d\u0438\u043a",
+            "nl": "Optrekstang",
+            "it": "Sbarra per trazioni"
+          },
+          "aliases": [
+            "pull up bar",
+            "pullup bar",
+            "chin up bar",
+            "chinup bar",
+            "doorway pull-up bar"
+          ],
+          "implies": []
+        },
+        "pull_up_dip_station": {
+          "labels": {
+            "en": "Pull-Up/Dip Station",
+            "es": "Estaci\u00f3n de dominadas y paralelas",
+            "de": "Klimmzug-/Dip-Station",
+            "zh-Hans": "\u5f15\u4f53/\u53cc\u6760\u67b6",
+            "zh-Hant": "\u5f15\u9ad4/\u96d9\u69d3\u67b6",
+            "pt-BR": "Esta\u00e7\u00e3o de barra fixa e paralelas",
+            "fr": "Station traction/dips",
+            "ja": "\u61f8\u5782\u30fb\u30c7\u30a3\u30c3\u30d7\u30b9\u30bf\u30f3\u30c9",
+            "ko": "\ud480\uc5c5\u00b7\ub525 \uc2a4\ud14c\uc774\uc158",
+            "hi": "\u092a\u0941\u0932-\u0905\u092a/\u0921\u093f\u092a \u0938\u094d\u091f\u0947\u0936\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0639\u0642\u0644\u0629 \u0648\u0645\u062a\u0648\u0627\u0632\u064a",
+            "he": "\u05e2\u05de\u05d3\u05ea \u05de\u05e9\u05d9\u05db\u05d4/\u05de\u05e7\u05d1\u05d9\u05dc\u05d9\u05dd",
+            "ru": "\u0422\u0443\u0440\u043d\u0438\u043a \u0438 \u0431\u0440\u0443\u0441\u044c\u044f",
+            "nl": "Optrek-/dipstation",
+            "it": "Stazione trazioni/dip"
+          },
+          "aliases": [
+            "pull up dip station",
+            "pullup dip station",
+            "power tower"
+          ],
+          "implies": [
+            "pull_up_bar",
+            "dip_station"
+          ]
+        },
+        "dip_station": {
+          "labels": {
+            "en": "Dip Station",
+            "es": "Paralelas",
+            "de": "Dip-Barren",
+            "zh-Hans": "\u53cc\u6760\u67b6",
+            "zh-Hant": "\u96d9\u69d3\u67b6",
+            "pt-BR": "Barras paralelas",
+            "fr": "Barres parall\u00e8les",
+            "ja": "\u30c7\u30a3\u30c3\u30d7\u30b9\u30bf\u30f3\u30c9",
+            "ko": "\ub525 \uc2a4\ud14c\uc774\uc158",
+            "hi": "\u0921\u093f\u092a \u0938\u094d\u091f\u0947\u0936\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u0645\u062a\u0648\u0627\u0632\u064a",
+            "he": "\u05de\u05e7\u05d1\u05d9\u05dc\u05d9\u05dd",
+            "ru": "\u0411\u0440\u0443\u0441\u044c\u044f",
+            "nl": "Dip station",
+            "it": "Parallele"
+          },
+          "aliases": [
+            "dip station",
+            "parallel bars",
+            "dip bars",
+            "dip stand"
+          ],
+          "implies": []
+        },
+        "rings": {
+          "labels": {
+            "en": "Gymnastic Rings",
+            "es": "Anillos de gimnasia",
+            "de": "Gymnastikringe",
+            "zh-Hans": "\u4f53\u64cd\u540a\u73af",
+            "zh-Hant": "\u9ad4\u64cd\u540a\u74b0",
+            "pt-BR": "An\u00e9is de Gin\u00e1stica",
+            "fr": "Anneaux de gymnastique",
+            "ja": "\u4f53\u64cd\u30ea\u30f3\u30b0",
+            "ko": "\uccb4\uc870 \ub9c1",
+            "hi": "\u091c\u093f\u092e\u094d\u0928\u093e\u0938\u094d\u091f\u093f\u0915 \u0930\u093f\u0902\u0917\u094d\u0938",
+            "ar": "\u062d\u0644\u0642\u0627\u062a \u062c\u0645\u0628\u0627\u0632",
+            "he": "\u05d8\u05d1\u05e2\u05d5\u05ea \u05d4\u05ea\u05e2\u05de\u05dc\u05d5\u05ea",
+            "ru": "\u0413\u0438\u043c\u043d\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043a\u043e\u043b\u044c\u0446\u0430",
+            "nl": "Gymnastiekringen",
+            "it": "Anelli da ginnastica"
+          },
+          "aliases": [
+            "rings",
+            "gymnastic rings",
+            "ring"
+          ],
+          "implies": []
+        },
+        "suspension_trainer": {
+          "labels": {
+            "en": "Suspension Trainer",
+            "es": "Arn\u00e9s de suspensi\u00f3n",
+            "de": "Suspension-Trainer",
+            "zh-Hans": "\u60ac\u540a\u8bad\u7ec3\u5e26",
+            "zh-Hant": "\u61f8\u540a\u8a13\u7df4\u5e36",
+            "pt-BR": "Faixa de suspens\u00e3o",
+            "fr": "Sangle de suspension",
+            "ja": "\u30b5\u30b9\u30da\u30f3\u30b7\u30e7\u30f3\u30c8\u30ec\u30fc\u30ca\u30fc",
+            "ko": "\uc11c\uc2a4\ud39c\uc158 \ud2b8\ub808\uc774\ub108",
+            "hi": "\u0938\u0938\u094d\u092a\u0947\u0902\u0936\u0928 \u091f\u094d\u0930\u0947\u0928\u0930",
+            "ar": "\u062c\u0647\u0627\u0632 \u062a\u0639\u0644\u064a\u0642",
+            "he": "\u05de\u05d0\u05de\u05df \u05d4\u05e9\u05e2\u05d9\u05d4",
+            "ru": "\u041f\u0435\u0442\u043b\u0438 TRX",
+            "nl": "TRX-suspensietrainer",
+            "it": "Sospensione TRX"
+          },
+          "aliases": [
+            "suspension trainer",
+            "trx",
+            "straps",
+            "suspension straps"
+          ],
+          "implies": []
+        },
+        "resistance_band": {
+          "labels": {
+            "en": "Resistance Band",
+            "es": "Banda el\u00e1stica",
+            "de": "Widerstandsband",
+            "zh-Hans": "\u5f39\u529b\u5e26",
+            "zh-Hant": "\u5f48\u529b\u5e36",
+            "pt-BR": "Banda de resist\u00eancia",
+            "fr": "Bande de r\u00e9sistance",
+            "ja": "\u30ec\u30b8\u30b9\u30bf\u30f3\u30b9\u30d0\u30f3\u30c9",
+            "ko": "\uc800\ud56d \ubc34\ub4dc",
+            "hi": "\u0930\u0947\u091c\u093c\u093f\u0938\u094d\u091f\u0947\u0902\u0938 \u092c\u0948\u0902\u0921",
+            "ar": "\u0634\u0631\u064a\u0637 \u0645\u0642\u0627\u0648\u0645\u0629",
+            "he": "\u05d2\u05d5\u05de\u05d9 \u05d4\u05ea\u05e0\u05d2\u05d3\u05d5\u05ea",
+            "ru": "\u0420\u0435\u0437\u0438\u043d\u043e\u0432\u0430\u044f \u043f\u0435\u0442\u043b\u044f",
+            "nl": "Weerstandsband",
+            "it": "Elastico"
+          },
+          "aliases": [
+            "resistance band",
+            "band",
+            "bands",
+            "elastic band",
+            "loop band",
+            "tube band"
+          ],
+          "implies": []
+        },
+        "medicine_ball": {
+          "labels": {
+            "en": "Medicine Ball",
+            "es": "Bal\u00f3n medicinal",
+            "de": "Medizinball",
+            "zh-Hans": "\u836f\u7403",
+            "zh-Hant": "\u85e5\u7403",
+            "pt-BR": "Bola medicinal",
+            "fr": "M\u00e9decine-ball",
+            "ja": "\u30e1\u30c7\u30a3\u30b7\u30f3\u30dc\u30fc\u30eb",
+            "ko": "\uba54\ub514\uc2e0 \ubcfc",
+            "hi": "\u092e\u0947\u0921\u093f\u0938\u093f\u0928 \u092c\u0949\u0932",
+            "ar": "\u0643\u0631\u0629 \u0637\u0628\u064a\u0629",
+            "he": "\u05db\u05d3\u05d5\u05e8 \u05e8\u05e4\u05d5\u05d0\u05d9",
+            "ru": "\u041c\u0435\u0434\u0431\u043e\u043b",
+            "nl": "Medicine bal",
+            "it": "Palla medica"
+          },
+          "aliases": [
+            "medicine ball",
+            "med ball",
+            "slam ball"
+          ],
+          "implies": []
+        },
+        "exercise_ball": {
+          "labels": {
+            "en": "Exercise Ball",
+            "es": "Fitball",
+            "de": "Gymnastikball",
+            "zh-Hans": "\u5065\u8eab\u7403",
+            "zh-Hant": "\u5065\u8eab\u7403",
+            "pt-BR": "Bola de exerc\u00edcio",
+            "fr": "Ballon d'exercice",
+            "ja": "\u30a8\u30af\u30b5\u30b5\u30a4\u30ba\u30dc\u30fc\u30eb",
+            "ko": "\uc9d0\ubcfc",
+            "hi": "\u090f\u0915\u094d\u0938\u0930\u0938\u093e\u0907\u091c\u093c \u092c\u0949\u0932",
+            "ar": "\u0643\u0631\u0629 \u062a\u0645\u0627\u0631\u064a\u0646",
+            "he": "\u05db\u05d3\u05d5\u05e8 \u05d0\u05d9\u05de\u05d5\u05df",
+            "ru": "\u0424\u0438\u0442\u0431\u043e\u043b",
+            "nl": "Gymnastiekbal",
+            "it": "Fitball"
+          },
+          "aliases": [
+            "exercise ball",
+            "stability ball",
+            "swiss ball",
+            "fitball"
+          ],
+          "implies": []
+        },
+        "foam_roller": {
+          "labels": {
+            "en": "Foam Roller",
+            "es": "Rodillo de espuma",
+            "de": "Faszienrolle",
+            "zh-Hans": "\u6ce1\u6cab\u8f74",
+            "zh-Hant": "\u6ce1\u6cab\u8ef8",
+            "pt-BR": "Rolo de espuma",
+            "fr": "Rouleau en mousse",
+            "ja": "\u30d5\u30a9\u30fc\u30e0\u30ed\u30fc\u30e9\u30fc",
+            "ko": "\ud3fc\ub864\ub7ec",
+            "hi": "\u092b\u094b\u092e \u0930\u094b\u0932\u0930",
+            "ar": "\u0623\u0633\u0637\u0648\u0627\u0646\u0629 \u0641\u0648\u0645",
+            "he": "\u05d2\u05dc\u05d9\u05dc \u05e7\u05e6\u05e3",
+            "ru": "\u041c\u0430\u0441\u0441\u0430\u0436\u043d\u044b\u0439 \u0440\u043e\u043b\u043b",
+            "nl": "Foam roller",
+            "it": "Foam roller"
+          },
+          "aliases": [
+            "foam roller",
+            "roller"
+          ],
+          "implies": []
+        },
+        "ab_wheel": {
+          "labels": {
+            "en": "Ab Wheel",
+            "es": "Rueda abdominal",
+            "de": "Ab-Rad",
+            "zh-Hans": "\u5065\u8179\u8f6e",
+            "zh-Hant": "\u5065\u8179\u8f2a",
+            "pt-BR": "Roda Abdominal",
+            "fr": "Roue abdominale",
+            "ja": "\u30a2\u30d6\u30ed\u30fc\u30e9\u30fc",
+            "ko": "\ubcf5\uadfc \ub864\ub7ec",
+            "hi": "\u090f\u092c \u0935\u094d\u0939\u0940\u0932",
+            "ar": "\u0639\u062c\u0644\u0629 \u0628\u0637\u0646",
+            "he": "\u05d2\u05dc\u05d2\u05dc \u05d1\u05d8\u05df",
+            "ru": "\u041a\u043e\u043b\u0435\u0441\u043e \u0434\u043b\u044f \u043f\u0440\u0435\u0441\u0441\u0430",
+            "nl": "Ab-wiel",
+            "it": "Ruota per addominali"
+          },
+          "aliases": [
+            "ab wheel",
+            "ab roller",
+            "abdominal wheel"
+          ],
+          "implies": []
+        },
+        "balance_board": {
+          "labels": {
+            "en": "Balance Board",
+            "es": "Tabla de equilibrio",
+            "de": "Balance-Board",
+            "zh-Hans": "\u5e73\u8861\u677f",
+            "zh-Hant": "\u5e73\u8861\u677f",
+            "pt-BR": "Quadro de equil\u00edbrio",
+            "fr": "Planche d'\u00e9quilibre",
+            "ja": "\u30d0\u30e9\u30f3\u30b9\u30dc\u30fc\u30c9",
+            "ko": "\ubc38\ub7f0\uc2a4 \ubcf4\ub4dc",
+            "hi": "\u092c\u0948\u0932\u0947\u0902\u0938 \u092c\u094b\u0930\u094d\u0921",
+            "ar": "\u0644\u0648\u062d \u062a\u0648\u0627\u0632\u0646",
+            "he": "\u05dc\u05d5\u05d7 \u05d0\u05d9\u05d6\u05d5\u05df",
+            "ru": "\u0411\u0430\u043b\u0430\u043d\u0441\u0438\u0440\u043e\u0432\u043e\u0447\u043d\u0430\u044f \u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430",
+            "nl": "Balansbord",
+            "it": "Tavola di equilibrio"
+          },
+          "aliases": [
+            "balance board",
+            "wobble board"
+          ],
+          "implies": []
+        },
+        "tib_bar": {
+          "labels": {
+            "en": "Tib Bar",
+            "es": "Barra tibial",
+            "de": "Tib-Bar",
+            "zh-Hans": "\u80eb\u9aa8\u8bad\u7ec3\u6746",
+            "zh-Hant": "\u811b\u9aa8\u8a13\u7df4\u687f",
+            "pt-BR": "Barra Tib",
+            "fr": "Barre Tib",
+            "ja": "\u30c6\u30a3\u30d3\u30a2\u30d0\u30fc",
+            "ko": "\ud2f0\ube44\uc544 \ubc14",
+            "hi": "\u091f\u093f\u092c \u092c\u093e\u0930",
+            "ar": "\u0628\u0627\u0631 \u062a\u064a\u0628",
+            "he": "\u05d8\u05d9\u05d1 \u05d1\u05e8",
+            "ru": "\u0422\u0438\u0431-\u0431\u0430\u0440",
+            "nl": "Tib Bar",
+            "it": "Tib Bar"
+          },
+          "aliases": [
+            "tib bar",
+            "tibialis bar"
+          ],
+          "implies": []
+        },
+        "head_harness": {
+          "labels": {
+            "en": "Head Harness",
+            "es": "Arn\u00e9s para la cabeza",
+            "de": "Kopfgeschirr",
+            "zh-Hans": "\u5934\u90e8\u8d1f\u91cd\u5e26",
+            "zh-Hant": "\u982d\u90e8\u8ca0\u91cd\u5e36",
+            "pt-BR": "Arn\u00eas de cabe\u00e7a",
+            "fr": "Harnais de t\u00eate",
+            "ja": "\u30d8\u30c3\u30c9\u30cf\u30fc\u30cd\u30b9",
+            "ko": "\ud5e4\ub4dc \ud558\ub124\uc2a4",
+            "hi": "\u0939\u0947\u0921 \u0939\u093e\u0930\u094d\u0928\u0947\u0938",
+            "ar": "\u062d\u0632\u0627\u0645 \u0631\u0623\u0633",
+            "he": "\u05e8\u05ea\u05de\u05ea \u05e8\u05d0\u05e9",
+            "ru": "\u0420\u0435\u043c\u0435\u043d\u044c \u0434\u043b\u044f \u0448\u0435\u0438",
+            "nl": "Hoofd harnas",
+            "it": "Imbracatura per la testa"
+          },
+          "aliases": [
+            "head harness",
+            "neck harness"
+          ],
+          "implies": []
+        },
+        "wrist_roller": {
+          "labels": {
+            "en": "Wrist Roller",
+            "es": "Rodillo de mu\u00f1eca",
+            "de": "Handgelenkroller",
+            "zh-Hans": "\u8155\u529b\u6eda\u8f6e",
+            "zh-Hant": "\u8155\u529b\u6efe\u8f2a",
+            "pt-BR": "Rolo de pulso",
+            "fr": "Rouleau de poignet",
+            "ja": "\u30ea\u30b9\u30c8\u30ed\u30fc\u30e9\u30fc",
+            "ko": "\ub9ac\uc2a4\ud2b8 \ub864\ub7ec",
+            "hi": "\u0930\u093f\u0938\u094d\u091f \u0930\u094b\u0932\u0930",
+            "ar": "\u0628\u0643\u0631\u0629 \u0631\u0633\u063a",
+            "he": "\u05e8\u05d5\u05dc\u05e8 \u05dc\u05e9\u05d5\u05e8\u05e9 \u05db\u05e3 \u05d4\u05d9\u05d3",
+            "ru": "\u0420\u043e\u043b\u0438\u043a \u0434\u043b\u044f \u0437\u0430\u043f\u044f\u0441\u0442\u0438\u0439",
+            "nl": "Polsroller",
+            "it": "Rullo da polso"
+          },
+          "aliases": [
+            "wrist roller",
+            "forearm roller"
+          ],
+          "implies": []
+        },
+        "landmine": {
+          "labels": {
+            "en": "Landmine",
+            "es": "Landmine",
+            "de": "Landmine",
+            "zh-Hans": "\u5730\u96f7\u7ba1",
+            "zh-Hant": "\u5730\u96f7\u7ba1",
+            "pt-BR": "Landmine",
+            "fr": "Landmine",
+            "ja": "\u30e9\u30f3\u30c9\u30de\u30a4\u30f3",
+            "ko": "\ub79c\ub4dc\ub9c8\uc778",
+            "hi": "\u0932\u0948\u0902\u0921\u092e\u093e\u0907\u0928",
+            "ar": "\u0644\u0627\u0646\u062f\u0645\u0627\u064a\u0646",
+            "he": "\u05dc\u05e0\u05d3\u05de\u05d9\u05d9\u05df",
+            "ru": "\u041b\u0430\u043d\u0434\u043c\u0430\u0439\u043d",
+            "nl": "Landmine",
+            "it": "Landmine"
+          },
+          "aliases": [
+            "landmine",
+            "landmine attachment"
+          ],
+          "implies": []
+        },
+        "plyo_box": {
+          "labels": {
+            "en": "Plyo Box",
+            "es": "Caja plyo",
+            "de": "Plyo-Box",
+            "zh-Hans": "\u8df3\u7bb1",
+            "zh-Hant": "\u8df3\u7bb1",
+            "pt-BR": "Caixa pliom\u00e9trica",
+            "fr": "Plio-box",
+            "ja": "\u30d7\u30e9\u30a4\u30aa\u30dc\u30c3\u30af\u30b9",
+            "ko": "\ud50c\ub77c\uc774\uc624 \ubc15\uc2a4",
+            "hi": "\u092a\u094d\u0932\u093e\u092f\u094b \u092c\u0949\u0915\u094d\u0938",
+            "ar": "\u0635\u0646\u062f\u0648\u0642 \u0628\u0644\u064a\u0648",
+            "he": "\u05e7\u05d5\u05e4\u05e1\u05ea \u05e4\u05dc\u05d9\u05d5",
+            "ru": "\u041f\u043b\u0438\u043e\u0431\u043e\u043a\u0441",
+            "nl": "Plyo-doos",
+            "it": "Scatola Plio"
+          },
+          "aliases": [
+            "plyo box",
+            "box",
+            "jump box",
+            "platform"
+          ],
+          "implies": []
+        },
+        "step_platform": {
+          "labels": {
+            "en": "Step Platform",
+            "es": "Step",
+            "de": "Stufenplattform",
+            "zh-Hans": "\u8e0f\u677f",
+            "zh-Hant": "\u8e0f\u677f",
+            "pt-BR": "Plataforma de degraus",
+            "fr": "Plateforme marchepied",
+            "ja": "\u30b9\u30c6\u30c3\u30d7\u53f0",
+            "ko": "\uc2a4\ud15d \ud50c\ub7ab\ud3fc",
+            "hi": "\u0938\u094d\u091f\u0947\u092a \u092a\u094d\u0932\u0947\u091f\u092b\u093c\u0949\u0930\u094d\u092e",
+            "ar": "\u0645\u0646\u0635\u0629 \u062e\u0637\u0648\u0629",
+            "he": "\u05e4\u05dc\u05d8\u05e4\u05d5\u05e8\u05de\u05ea \u05e6\u05e2\u05d3\u05d9\u05dd",
+            "ru": "\u0421\u0442\u0435\u043f-\u043f\u043b\u0430\u0442\u0444\u043e\u0440\u043c\u0430",
+            "nl": "Stap-platform",
+            "it": "Piattaforma a gradini"
+          },
+          "aliases": [
+            "step",
+            "step platform",
+            "bench step",
+            "stair"
+          ],
+          "implies": []
+        },
+        "wall": {
+          "labels": {
+            "en": "Wall",
+            "es": "Pared",
+            "de": "Wand",
+            "zh-Hans": "\u5899\u58c1",
+            "zh-Hant": "\u7246\u58c1",
+            "pt-BR": "Parede",
+            "fr": "Mur",
+            "ja": "\u58c1",
+            "ko": "\ubcbd",
+            "hi": "\u0926\u0940\u0935\u093e\u0930",
+            "ar": "\u062c\u062f\u0627\u0631",
+            "he": "\u05e7\u05d9\u05e8",
+            "ru": "\u0421\u0442\u0435\u043d\u0430",
+            "nl": "Muur",
+            "it": "Parete"
+          },
+          "aliases": [
+            "wall"
+          ],
+          "implies": []
+        },
+        "chair": {
+          "labels": {
+            "en": "Chair",
+            "es": "Silla",
+            "de": "Stuhl",
+            "zh-Hans": "\u6905\u5b50",
+            "zh-Hant": "\u6905\u5b50",
+            "pt-BR": "Cadeira",
+            "fr": "Chaise",
+            "ja": "\u6905\u5b50",
+            "ko": "\uc758\uc790",
+            "hi": "\u0915\u0941\u0930\u094d\u0938\u0940",
+            "ar": "\u0643\u0631\u0633\u064a",
+            "he": "\u05db\u05d9\u05e1\u05d0",
+            "ru": "\u0421\u0442\u0443\u043b",
+            "nl": "Stoel",
+            "it": "Sedia"
+          },
+          "aliases": [
+            "chair",
+            "seat"
+          ],
+          "implies": []
+        },
+        "towel": {
+          "labels": {
+            "en": "Towel",
+            "es": "Toalla",
+            "de": "Handtuch",
+            "zh-Hans": "\u6bdb\u5dfe",
+            "zh-Hant": "\u6bdb\u5dfe",
+            "pt-BR": "Toalha",
+            "fr": "Serviette",
+            "ja": "\u30bf\u30aa\u30eb",
+            "ko": "\uc218\uac74",
+            "hi": "\u0924\u094c\u0932\u093f\u092f\u093e",
+            "ar": "\u0645\u0646\u0634\u0641\u0629",
+            "he": "\u05de\u05d2\u05d1\u05ea",
+            "ru": "\u041f\u043e\u043b\u043e\u0442\u0435\u043d\u0446\u0435",
+            "nl": "Handdoek",
+            "it": "Asciugamano"
+          },
+          "aliases": [
+            "towel"
+          ],
+          "implies": []
+        },
+        "sled": {
+          "labels": {
+            "en": "Sled",
+            "es": "Trineo",
+            "de": "Schlitten",
+            "zh-Hans": "\u96ea\u6a47",
+            "zh-Hant": "\u96ea\u6a47",
+            "pt-BR": "Tren\u00f3",
+            "fr": "Tra\u00eeneau",
+            "ja": "\u30bd\u30ea",
+            "ko": "\uc2ac\ub808\ub4dc",
+            "hi": "\u0938\u094d\u0932\u0947\u0921",
+            "ar": "\u0632\u0644\u0627\u062c\u0629",
+            "he": "\u05de\u05d6\u05d7\u05dc\u05ea",
+            "ru": "\u0421\u0430\u043d\u0438",
+            "nl": "Slee",
+            "it": "Slitta"
+          },
+          "aliases": [
+            "sled",
+            "prowler",
+            "weight sled",
+            "drag sled"
+          ],
+          "implies": []
+        },
+        "battle_ropes": {
+          "labels": {
+            "en": "Battle Ropes",
+            "es": "Cuerdas de batalla",
+            "de": "Kampfseile",
+            "zh-Hans": "\u6218\u7ef3",
+            "zh-Hant": "\u6230\u7e69",
+            "pt-BR": "Cordas de Batalha",
+            "fr": "Cordes de combat",
+            "ja": "\u30d0\u30c8\u30eb\u30ed\u30fc\u30d7",
+            "ko": "\ubc30\ud2c0 \ub85c\ud504",
+            "hi": "\u092c\u0948\u091f\u0932 \u0930\u094b\u092a\u094d\u0938",
+            "ar": "\u062d\u0628\u0627\u0644 \u0645\u0639\u0631\u0643\u0629",
+            "he": "\u05d7\u05d1\u05dc\u05d9 \u05e7\u05e8\u05d1",
+            "ru": "\u0411\u043e\u0435\u0432\u044b\u0435 \u043a\u0430\u043d\u0430\u0442\u044b",
+            "nl": "Gevechtstouwen",
+            "it": "Corde da battaglia"
+          },
+          "aliases": [
+            "battle ropes",
+            "battling ropes",
+            "ropes"
+          ],
+          "implies": []
+        },
+        "climbing_rope": {
+          "labels": {
+            "en": "Climbing Rope",
+            "es": "Cuerda de escalada",
+            "de": "Kletterseil",
+            "zh-Hans": "\u6500\u722c\u7ef3",
+            "zh-Hant": "\u6500\u722c\u7e69",
+            "pt-BR": "Corda de escalada",
+            "fr": "Corde d'escalade",
+            "ja": "\u30af\u30e9\u30a4\u30df\u30f3\u30b0\u30ed\u30fc\u30d7",
+            "ko": "\ud074\ub77c\uc774\ubc0d \ub85c\ud504",
+            "hi": "\u0915\u094d\u0932\u093e\u0907\u092e\u093f\u0902\u0917 \u0930\u094b\u092a",
+            "ar": "\u062d\u0628\u0644 \u062a\u0633\u0644\u0642",
+            "he": "\u05d7\u05d1\u05dc \u05d8\u05d9\u05e4\u05d5\u05e1",
+            "ru": "\u041a\u0430\u043d\u0430\u0442",
+            "nl": "Klimtouw",
+            "it": "Corda da arrampicata"
+          },
+          "aliases": [
+            "climbing rope",
+            "rope"
+          ],
+          "implies": []
+        },
+        "jump_rope": {
+          "labels": {
+            "en": "Jump Rope",
+            "es": "Cuerda para saltar",
+            "de": "Springseil",
+            "zh-Hans": "\u8df3\u7ef3",
+            "zh-Hant": "\u8df3\u7e69",
+            "pt-BR": "Corda de pular",
+            "fr": "Corde \u00e0 sauter",
+            "ja": "\u7e04\u8df3\u3073",
+            "ko": "\uc904\ub118\uae30",
+            "hi": "\u091c\u0902\u092a \u0930\u094b\u092a",
+            "ar": "\u062d\u0628\u0644 \u0642\u0641\u0632",
+            "he": "\u05d7\u05d1\u05dc \u05e7\u05e4\u05d9\u05e6\u05d4",
+            "ru": "\u0421\u043a\u0430\u043a\u0430\u043b\u043a\u0430",
+            "nl": "Touwtjespringen",
+            "it": "Salto della corda"
+          },
+          "aliases": [
+            "jump rope",
+            "skipping rope"
+          ],
+          "implies": []
+        },
+        "heavy_bag": {
+          "labels": {
+            "en": "Heavy Bag",
+            "es": "Bolsa pesada",
+            "de": "Schwere Tasche",
+            "zh-Hans": "\u91cd\u6c99\u888b",
+            "zh-Hant": "\u91cd\u6c99\u888b",
+            "pt-BR": "Saco Pesado",
+            "fr": "Sac lourd",
+            "ja": "\u30d8\u30d3\u30fc\u30d0\u30c3\u30b0",
+            "ko": "\ud5e4\ube44\ubc31",
+            "hi": "\u0939\u0947\u0935\u0940 \u092c\u0948\u0917",
+            "ar": "\u0643\u064a\u0633 \u0645\u0644\u0627\u0643\u0645\u0629 \u062b\u0642\u064a\u0644",
+            "he": "\u05ea\u05d9\u05e7 \u05db\u05d1\u05d3",
+            "ru": "\u0422\u044f\u0436\u0451\u043b\u044b\u0439 \u043c\u0435\u0448\u043e\u043a",
+            "nl": "Zware tas",
+            "it": "Borsa pesante"
+          },
+          "aliases": [
+            "heavy bag",
+            "punching bag"
+          ],
+          "implies": []
+        },
+        "sledgehammer": {
+          "labels": {
+            "en": "Sledgehammer",
+            "es": "Mazo",
+            "de": "Vorschlaghammer",
+            "zh-Hans": "\u5927\u9524",
+            "zh-Hant": "\u5927\u9318",
+            "pt-BR": "Marreta",
+            "fr": "Marteau",
+            "ja": "\u30b9\u30ec\u30c3\u30b8\u30cf\u30f3\u30de\u30fc",
+            "ko": "\uc2ac\ub808\uc9c0\ud574\uba38",
+            "hi": "\u0938\u094d\u0932\u0947\u091c\u0939\u0948\u092e\u0930",
+            "ar": "\u0645\u0637\u0631\u0642\u0629 \u062b\u0642\u064a\u0644\u0629",
+            "he": "\u05e4\u05d8\u05d9\u05e9",
+            "ru": "\u041a\u0443\u0432\u0430\u043b\u0434\u0430",
+            "nl": "Voorhamer",
+            "it": "Mazza"
+          },
+          "aliases": [
+            "sledgehammer",
+            "sledge hammer",
+            "hammer"
+          ],
+          "implies": []
+        },
+        "tire": {
+          "labels": {
+            "en": "Tire",
+            "es": "Neum\u00e1tico",
+            "de": "Reifen",
+            "zh-Hans": "\u8f6e\u80ce",
+            "zh-Hant": "\u8f2a\u80ce",
+            "pt-BR": "Pneu",
+            "fr": "Pneu",
+            "ja": "\u30bf\u30a4\u30e4",
+            "ko": "\ud0c0\uc774\uc5b4",
+            "hi": "\u091f\u093e\u092f\u0930",
+            "ar": "\u0625\u0637\u0627\u0631",
+            "he": "\u05e6\u05de\u05d9\u05d2",
+            "ru": "\u041f\u043e\u043a\u0440\u044b\u0448\u043a\u0430",
+            "nl": "Band",
+            "it": "Pneumatico"
+          },
+          "aliases": [
+            "tire",
+            "tyre",
+            "giant tire"
+          ],
+          "implies": []
+        },
+        "atlas_stone": {
+          "labels": {
+            "en": "Atlas Stone",
+            "es": "Piedra del Atlas",
+            "de": "Atlasstein",
+            "zh-Hans": "\u963f\u7279\u62c9\u65af\u77f3",
+            "zh-Hant": "\u963f\u7279\u62c9\u65af\u77f3",
+            "pt-BR": "Pedra Atlas",
+            "fr": "Pierre de l'Atlas",
+            "ja": "\u30a2\u30c8\u30e9\u30b9\u30b9\u30c8\u30fc\u30f3",
+            "ko": "\uc544\ud2c0\ub77c\uc2a4 \uc2a4\ud1a4",
+            "hi": "\u090f\u091f\u0932\u0938 \u0938\u094d\u091f\u094b\u0928",
+            "ar": "\u062d\u062c\u0631 \u0623\u0637\u0644\u0633",
+            "he": "\u05d0\u05d1\u05df \u05d0\u05d8\u05dc\u05e1",
+            "ru": "\u041a\u0430\u043c\u0435\u043d\u044c \u0410\u0442\u043b\u0430\u0441\u0430",
+            "nl": "Atlassteen",
+            "it": "Pietra dell'Atlante"
+          },
+          "aliases": [
+            "atlas stone",
+            "stone"
+          ],
+          "implies": []
+        },
+        "log": {
+          "labels": {
+            "en": "Log",
+            "es": "Tronco",
+            "de": "Baumstamm",
+            "zh-Hans": "\u539f\u6728\u6760",
+            "zh-Hant": "\u539f\u6728\u69d3",
+            "pt-BR": "Tronco",
+            "fr": "B\u00fbche",
+            "ja": "\u30ed\u30b0\u30d0\u30fc",
+            "ko": "\ub85c\uadf8 \ubc14",
+            "hi": "\u0932\u0949\u0917",
+            "ar": "\u062c\u0630\u0639",
+            "he": "\u05d1\u05d5\u05dc \u05e2\u05e5",
+            "ru": "\u0411\u0440\u0435\u0432\u043d\u043e",
+            "nl": "Boomstam",
+            "it": "Tronco d'albero"
+          },
+          "aliases": [
+            "log",
+            "log bar"
+          ],
+          "implies": []
+        },
+        "keg": {
+          "labels": {
+            "en": "Keg",
+            "es": "Barril",
+            "de": "Fass",
+            "zh-Hans": "\u6728\u6876",
+            "zh-Hant": "\u6728\u6876",
+            "pt-BR": "Barril",
+            "fr": "Tonnelet",
+            "ja": "\u30b1\u30b0",
+            "ko": "\ucf00\uadf8",
+            "hi": "\u0915\u0947\u0917",
+            "ar": "\u0628\u0631\u0645\u064a\u0644",
+            "he": "\u05d7\u05d1\u05d9\u05ea",
+            "ru": "\u0411\u043e\u0447\u043a\u0430",
+            "nl": "Vat",
+            "it": "Barile"
+          },
+          "aliases": [
+            "keg",
+            "beer keg"
+          ],
+          "implies": []
+        },
+        "sandbag": {
+          "labels": {
+            "en": "Sandbag",
+            "es": "Saco de arena",
+            "de": "Sandsack",
+            "zh-Hans": "\u6c99\u888b",
+            "zh-Hant": "\u6c99\u888b",
+            "pt-BR": "Saco de areia",
+            "fr": "Sac de sable",
+            "ja": "\u30b5\u30f3\u30c9\u30d0\u30c3\u30b0",
+            "ko": "\uc0cc\ub4dc\ubc31",
+            "hi": "\u0938\u0948\u0902\u0921\u092c\u0948\u0917",
+            "ar": "\u0643\u064a\u0633 \u0631\u0645\u0644",
+            "he": "\u05e9\u05e7 \u05d7\u05d5\u05dc",
+            "ru": "\u041c\u0435\u0448\u043e\u043a \u0441 \u043f\u0435\u0441\u043a\u043e\u043c",
+            "nl": "Zandzak",
+            "it": "Sacco di sabbia"
+          },
+          "aliases": [
+            "sandbag",
+            "sand bag"
+          ],
+          "implies": []
+        },
+        "yoke": {
+          "labels": {
+            "en": "Yoke",
+            "es": "Yugo",
+            "de": "Joch",
+            "zh-Hans": "\u8f6d\u67b6",
+            "zh-Hant": "\u8edb\u67b6",
+            "pt-BR": "Canga",
+            "fr": "Joug",
+            "ja": "\u30e8\u30fc\u30af",
+            "ko": "\uc694\ud06c",
+            "hi": "\u092f\u094b\u0915",
+            "ar": "\u0646\u064a\u0631",
+            "he": "\u05e2\u05d5\u05dc",
+            "ru": "\u041a\u043e\u0440\u043e\u043c\u044b\u0441\u043b\u043e",
+            "nl": "Juk",
+            "it": "Giogo"
+          },
+          "aliases": [
+            "yoke",
+            "yoke bar"
+          ],
+          "implies": []
+        },
+        "farmers_handles": {
+          "labels": {
+            "en": "Farmer's Handles",
+            "es": "Asas de farmer walk",
+            "de": "Farmer-Handles",
+            "zh-Hans": "\u519c\u592b\u884c\u8d70\u628a\u624b",
+            "zh-Hant": "\u8fb2\u592b\u884c\u8d70\u628a\u624b",
+            "pt-BR": "Al\u00e7as de farmer walk",
+            "fr": "Poign\u00e9es farmer walk",
+            "ja": "\u30d5\u30a1\u30fc\u30de\u30fc\u30ba\u30cf\u30f3\u30c9\u30eb",
+            "ko": "\ud30c\uba38\uc2a4 \ud578\ub4e4",
+            "hi": "\u092b\u093e\u0930\u094d\u092e\u0930\u094d\u0938 \u0939\u0948\u0902\u0921\u0932\u094d\u0938",
+            "ar": "\u0645\u0642\u0627\u0628\u0636 \u0641\u0627\u0631\u0645\u0631\u0632",
+            "he": "\u05d9\u05d3\u05d9\u05d5\u05ea \u05e4\u05d0\u05e8\u05de\u05e8",
+            "ru": "\u0420\u0443\u0447\u043a\u0438 \u0444\u0435\u0440\u043c\u0435\u0440\u0430",
+            "nl": "Farmer handles",
+            "it": "Maniglie farmer"
+          },
+          "aliases": [
+            "farmer's handles",
+            "farmers handles",
+            "farmer handles",
+            "farmer walk handles"
+          ],
+          "implies": []
+        },
+        "circus_bell": {
+          "labels": {
+            "en": "Circus Bell",
+            "es": "Campana de circo",
+            "de": "Zirkusglocke",
+            "zh-Hans": "\u9a6c\u620f\u94c3",
+            "zh-Hant": "\u99ac\u6232\u9234",
+            "pt-BR": "Sino de circo",
+            "fr": "Cloche de cirque",
+            "ja": "\u30b5\u30fc\u30ab\u30b9\u30d9\u30eb",
+            "ko": "\uc11c\ucee4\uc2a4 \ubca8",
+            "hi": "\u0938\u0930\u094d\u0915\u0938 \u092c\u0947\u0932",
+            "ar": "\u062c\u0631\u0633 \u0633\u064a\u0631\u0643",
+            "he": "\u05e4\u05e2\u05de\u05d5\u05df \u05e7\u05e8\u05e7\u05e1",
+            "ru": "\u0426\u0438\u0440\u043a\u043e\u0432\u0430\u044f \u0433\u0438\u0440\u044f",
+            "nl": "Circusbel",
+            "it": "Campana del circo"
+          },
+          "aliases": [
+            "circus bell",
+            "circus dumbbell"
+          ],
+          "implies": []
+        },
+        "conans_wheel": {
+          "labels": {
+            "en": "Conan's Wheel",
+            "es": "Rueda de Conan",
+            "de": "Conan's Wheel",
+            "zh-Hans": "\u5eb7\u7eb3\u8f6e",
+            "zh-Hant": "\u5eb7\u7d0d\u8f2a",
+            "pt-BR": "Roda de Conan",
+            "fr": "Roue de Conan",
+            "ja": "\u30b3\u30ca\u30f3\u30ba\u30db\u30a4\u30fc\u30eb",
+            "ko": "\ucf54\ub09c \ud720",
+            "hi": "\u0915\u094b\u0928\u093e\u0928\u094d\u0938 \u0935\u094d\u0939\u0940\u0932",
+            "ar": "\u0639\u062c\u0644\u0629 \u0643\u0648\u0646\u0627\u0646",
+            "he": "\u05d2\u05dc\u05d2\u05dc \u05e7\u05d5\u05e0\u05d0\u05df",
+            "ru": "\u041a\u043e\u043b\u0435\u0441\u043e \u041a\u043e\u043d\u0430\u043d\u0430",
+            "nl": "Conan's wheel",
+            "it": "Ruota di Conan"
+          },
+          "aliases": [
+            "conan's wheel",
+            "conans wheel"
+          ],
+          "implies": []
+        },
+        "rickshaw": {
+          "labels": {
+            "en": "Rickshaw",
+            "es": "Rickshaw",
+            "de": "Rikscha",
+            "zh-Hans": "\u4eba\u529b\u8f66\u67b6",
+            "zh-Hant": "\u4eba\u529b\u8eca\u67b6",
+            "pt-BR": "Riquix\u00e1",
+            "fr": "Pousse-pousse",
+            "ja": "\u30ea\u30af\u30b7\u30e3\u30fc",
+            "ko": "\ub9ad\uc1fc",
+            "hi": "\u0930\u093f\u0915\u094d\u0936\u093e",
+            "ar": "\u0631\u064a\u0643\u0634\u0627",
+            "he": "\u05e8\u05d9\u05e7\u05e9\u05d4",
+            "ru": "\u0420\u0438\u043a\u0448\u0430",
+            "nl": "Riksja",
+            "it": "Risci\u00f2"
+          },
+          "aliases": [
+            "rickshaw",
+            "rickshaw frame"
+          ],
+          "implies": []
+        },
+        "power_stairs": {
+          "labels": {
+            "en": "Power Stairs",
+            "es": "Escaleras de potencia",
+            "de": "Power Stairs",
+            "zh-Hans": "\u529b\u91cf\u53f0\u9636",
+            "zh-Hant": "\u529b\u91cf\u53f0\u968e",
+            "pt-BR": "Escadas de pot\u00eancia",
+            "fr": "Escaliers de puissance",
+            "ja": "\u30d1\u30ef\u30fc\u30b9\u30c6\u30a2",
+            "ko": "\ud30c\uc6cc \uc2a4\ud14c\uc5b4",
+            "hi": "\u092a\u093e\u0935\u0930 \u0938\u094d\u091f\u0947\u092f\u0930\u094d\u0938",
+            "ar": "\u0633\u0644\u0627\u0644\u0645 \u0642\u0648\u0629",
+            "he": "\u05de\u05d3\u05e8\u05d2\u05d5\u05ea \u05db\u05d5\u05d7",
+            "ru": "\u0421\u0442\u0443\u043f\u0435\u043d\u0438",
+            "nl": "Power stairs",
+            "it": "Scale di potenza"
+          },
+          "aliases": [
+            "power stairs",
+            "stairs"
+          ],
+          "implies": []
+        },
+        "treadmill": {
+          "labels": {
+            "en": "Treadmill",
+            "es": "Cinta de correr",
+            "de": "Laufband",
+            "zh-Hans": "\u8dd1\u6b65\u673a",
+            "zh-Hant": "\u8dd1\u6b65\u6a5f",
+            "pt-BR": "Esteira",
+            "fr": "Tapis roulant",
+            "ja": "\u30c8\u30ec\u30c3\u30c9\u30df\u30eb",
+            "ko": "\ub7ec\ub2dd\uba38\uc2e0",
+            "hi": "\u091f\u094d\u0930\u0947\u0921\u092e\u093f\u0932",
+            "ar": "\u062c\u0647\u0627\u0632 \u0645\u0634\u064a",
+            "he": "\u05d4\u05dc\u05d9\u05db\u05d5\u05df",
+            "ru": "\u0411\u0435\u0433\u043e\u0432\u0430\u044f \u0434\u043e\u0440\u043e\u0436\u043a\u0430",
+            "nl": "Loopband",
+            "it": "Tapis roulant"
+          },
+          "aliases": [
+            "treadmill",
+            "running machine"
+          ],
+          "implies": []
+        },
+        "stationary_bike": {
+          "labels": {
+            "en": "Stationary Bike",
+            "es": "Bicicleta est\u00e1tica",
+            "de": "Ergometer",
+            "zh-Hans": "\u56fa\u5b9a\u81ea\u884c\u8f66",
+            "zh-Hant": "\u56fa\u5b9a\u81ea\u884c\u8eca",
+            "pt-BR": "Bicicleta ergom\u00e9trica",
+            "fr": "V\u00e9lo stationnaire",
+            "ja": "\u30a8\u30a2\u30ed\u30d0\u30a4\u30af",
+            "ko": "\uc2e4\ub0b4 \uc790\uc804\uac70",
+            "hi": "\u0938\u094d\u091f\u0947\u0936\u0928\u0930\u0940 \u092c\u093e\u0907\u0915",
+            "ar": "\u062f\u0631\u0627\u062c\u0629 \u062b\u0627\u0628\u062a\u0629",
+            "he": "\u05d0\u05d5\u05e4\u05e0\u05d9\u05d9\u05dd \u05e0\u05d9\u05d9\u05d7\u05d9\u05dd",
+            "ru": "\u0412\u0435\u043b\u043e\u0442\u0440\u0435\u043d\u0430\u0436\u0451\u0440",
+            "nl": "Hometrainer",
+            "it": "Cyclette"
+          },
+          "aliases": [
+            "stationary bike",
+            "exercise bike",
+            "spin bike"
+          ],
+          "implies": []
+        },
+        "elliptical_trainer": {
+          "labels": {
+            "en": "Elliptical Trainer",
+            "es": "Entrenador el\u00edptico",
+            "de": "Ellipsentrainer",
+            "zh-Hans": "\u692d\u5706\u673a",
+            "zh-Hant": "\u6a62\u5713\u6a5f",
+            "pt-BR": "Treinador el\u00edptico",
+            "fr": "V\u00e9lo elliptique",
+            "ja": "\u30a8\u30ea\u30d7\u30c6\u30a3\u30ab\u30eb",
+            "ko": "\uc77c\ub9bd\ud2f0\uceec",
+            "hi": "\u090f\u0932\u093f\u092a\u094d\u091f\u093f\u0915\u0932 \u091f\u094d\u0930\u0947\u0928\u0930",
+            "ar": "\u062c\u0647\u0627\u0632 \u0625\u0644\u064a\u0628\u062a\u064a\u0643\u0627\u0644",
+            "he": "\u05de\u05d0\u05de\u05df \u05d0\u05dc\u05d9\u05e4\u05d8\u05d9",
+            "ru": "\u042d\u043b\u043b\u0438\u043f\u0442\u0438\u0447\u0435\u0441\u043a\u0438\u0439 \u0442\u0440\u0435\u043d\u0430\u0436\u0451\u0440",
+            "nl": "Elliptische trainer",
+            "it": "Allenatore ellittico"
+          },
+          "aliases": [
+            "elliptical",
+            "elliptical trainer",
+            "cross trainer"
+          ],
+          "implies": []
+        },
+        "rowing_machine": {
+          "labels": {
+            "en": "Rowing Machine",
+            "es": "M\u00e1quina de remo",
+            "de": "Ruderger\u00e4t",
+            "zh-Hans": "\u5212\u8239\u673a",
+            "zh-Hant": "\u5212\u8239\u6a5f",
+            "pt-BR": "M\u00e1quina de remo",
+            "fr": "Rameur",
+            "ja": "\u30ed\u30fc\u30a4\u30f3\u30b0\u30de\u30b7\u30f3",
+            "ko": "\ub85c\uc789 \uba38\uc2e0",
+            "hi": "\u0930\u094b\u0907\u0902\u0917 \u092e\u0936\u0940\u0928",
+            "ar": "\u062c\u0647\u0627\u0632 \u062a\u062c\u062f\u064a\u0641",
+            "he": "\u05de\u05db\u05e9\u05d9\u05e8 \u05d7\u05ea\u05d9\u05e8\u05d4",
+            "ru": "\u0413\u0440\u0435\u0431\u043d\u043e\u0439 \u0442\u0440\u0435\u043d\u0430\u0436\u0451\u0440",
+            "nl": "Roeimachine",
+            "it": "Vogatore"
+          },
+          "aliases": [
+            "rowing machine",
+            "rower",
+            "erg"
+          ],
+          "implies": []
+        },
+        "stair_climber": {
+          "labels": {
+            "en": "Stair Climber",
+            "es": "M\u00e1quina de escaleras",
+            "de": "Treppensteiger",
+            "zh-Hans": "\u767b\u9636\u673a",
+            "zh-Hant": "\u767b\u968e\u6a5f",
+            "pt-BR": "Simulador de escada",
+            "fr": "Simulateur d'escalier",
+            "ja": "\u30b9\u30c6\u30a2\u30af\u30e9\u30a4\u30de\u30fc",
+            "ko": "\uc2a4\ud14c\uc5b4 \ud074\ub77c\uc774\uba38",
+            "hi": "\u0938\u094d\u091f\u0947\u092f\u0930 \u0915\u094d\u0932\u093e\u0907\u0902\u092c\u0930",
+            "ar": "\u062c\u0647\u0627\u0632 \u062f\u0631\u062c",
+            "he": "\u05de\u05d8\u05e4\u05e1 \u05de\u05d3\u05e8\u05d2\u05d5\u05ea",
+            "ru": "\u0421\u0442\u0435\u043f\u043f\u0435\u0440",
+            "nl": "Traploper",
+            "it": "Stair climber"
+          },
+          "aliases": [
+            "stair climber",
+            "stairmaster",
+            "step mill"
+          ],
+          "implies": []
+        },
+        "bicycle": {
+          "labels": {
+            "en": "Bicycle",
+            "es": "Bicicleta",
+            "de": "Fahrrad",
+            "zh-Hans": "\u81ea\u884c\u8f66",
+            "zh-Hant": "\u81ea\u884c\u8eca",
+            "pt-BR": "Bicicleta",
+            "fr": "V\u00e9lo",
+            "ja": "\u81ea\u8ee2\u8eca",
+            "ko": "\uc790\uc804\uac70",
+            "hi": "\u0938\u093e\u0907\u0915\u093f\u0932",
+            "ar": "\u062f\u0631\u0627\u062c\u0629",
+            "he": "\u05d0\u05d5\u05e4\u05e0\u05d9\u05d9\u05dd",
+            "ru": "\u0412\u0435\u043b\u043e\u0441\u0438\u043f\u0435\u0434",
+            "nl": "Fiets",
+            "it": "Bicicletta"
+          },
+          "aliases": [
+            "bicycle",
+            "bike",
+            "cycle"
+          ],
+          "implies": []
+        },
+        "vehicle": {
+          "labels": {
+            "en": "Vehicle",
+            "es": "Veh\u00edculo",
+            "de": "Fahrzeug",
+            "zh-Hans": "\u6c7d\u8f66",
+            "zh-Hant": "\u6c7d\u8eca",
+            "pt-BR": "Ve\u00edculo",
+            "fr": "V\u00e9hicule",
+            "ja": "\u8eca\u4e21",
+            "ko": "\ucc28\ub7c9",
+            "hi": "\u0935\u093e\u0939\u0928",
+            "ar": "\u0645\u0631\u0643\u0628\u0629",
+            "he": "\u05e8\u05b6\u05db\u05b6\u05d1",
+            "ru": "\u0410\u0432\u0442\u043e\u043c\u043e\u0431\u0438\u043b\u044c",
+            "nl": "Voertuig",
+            "it": "Veicolo"
+          },
+          "aliases": [
+            "vehicle",
+            "car"
+          ],
+          "implies": []
+        },
+        "sliding_surface": {
+          "labels": {
+            "en": "Sliding Surface",
+            "es": "Superficie deslizante",
+            "de": "Gleitfl\u00e4che",
+            "zh-Hans": "\u6ed1\u52a8\u9762",
+            "zh-Hant": "\u6ed1\u52d5\u9762",
+            "pt-BR": "Superf\u00edcie Deslizante",
+            "fr": "Surface coulissante",
+            "ja": "\u30b9\u30e9\u30a4\u30c9\u9762",
+            "ko": "\uc2ac\ub77c\uc774\ub529 \ud45c\uba74",
+            "hi": "\u0938\u094d\u0932\u093e\u0907\u0921\u093f\u0902\u0917 \u0938\u0930\u092b\u0947\u0938",
+            "ar": "\u0633\u0637\u062d \u0627\u0646\u0632\u0644\u0627\u0642\u064a",
+            "he": "\u05de\u05e9\u05d8\u05d7 \u05d4\u05d7\u05dc\u05e7\u05d4",
+            "ru": "\u0421\u043a\u043e\u043b\u044c\u0437\u044f\u0449\u0430\u044f \u043f\u043e\u0432\u0435\u0440\u0445\u043d\u043e\u0441\u0442\u044c",
+            "nl": "Glijoppervlak",
+            "it": "Superficie scorrevole"
+          },
+          "aliases": [
+            "sliding surface",
+            "slide board",
+            "slippery surface"
+          ],
+          "implies": []
+        },
+        "back_extension_bench": {
+          "labels": {
+            "en": "Back Extension Bench",
+            "es": "Banco de extensiones lumbares",
+            "de": "R\u00fcckenstrecker-Bank",
+            "zh-Hans": "\u5c71\u7f8a\u633a\u8eab\u51f3",
+            "zh-Hant": "\u5c71\u7f8a\u633a\u8eab\u51f3",
+            "pt-BR": "Banco de extens\u00e3o lombar",
+            "fr": "Banc \u00e0 extensions lombaires",
+            "ja": "\u30d0\u30c3\u30af\u30a8\u30af\u30b9\u30c6\u30f3\u30b7\u30e7\u30f3\u30d9\u30f3\u30c1",
+            "ko": "\ubc31 \uc775\uc2a4\ud150\uc158 \ubca4\uce58",
+            "hi": "\u092c\u0948\u0915 \u090f\u0915\u094d\u0938\u091f\u0947\u0902\u0936\u0928 \u092c\u0947\u0902\u091a",
+            "ar": "\u0645\u0642\u0639\u062f \u062a\u0645\u062f\u064a\u062f \u0627\u0644\u0638\u0647\u0631",
+            "he": "\u05e1\u05e4\u05e1\u05dc \u05d4\u05d0\u05e8\u05db\u05ea \u05d2\u05d1",
+            "ru": "\u0421\u043a\u0430\u043c\u044c\u044f \u0434\u043b\u044f \u0433\u0438\u043f\u0435\u0440\u044d\u043a\u0441\u0442\u0435\u043d\u0437\u0438\u0438",
+            "nl": "Rugstrekkingsbank",
+            "it": "Panca per iperestensioni"
+          },
+          "aliases": [
+            "back extension bench",
+            "hyperextension bench",
+            "roman chair"
+          ],
+          "implies": []
+        },
+        "glute_ham_developer": {
+          "labels": {
+            "en": "Glute-Ham Developer",
+            "es": "M\u00e1quina de gl\u00fateo-isquiosurales",
+            "de": "Glute-Ham-Developer",
+            "zh-Hans": "\u81c0\u817f\u8bad\u7ec3\u5668",
+            "zh-Hant": "\u81c0\u817f\u8a13\u7df4\u5668",
+            "pt-BR": "M\u00e1quina de gl\u00fateo e isquiotibiais",
+            "fr": "Machine glute-ham",
+            "ja": "\u30b0\u30eb\u30fc\u30c8\u30cf\u30e0\u30c7\u30a3\u30d9\u30ed\u30c3\u30d1\u30fc",
+            "ko": "\uae00\ub8e8\ud2b8\ud584 \ub514\ubca8\ub85c\ud37c",
+            "hi": "\u0917\u094d\u0932\u0942\u091f-\u0939\u0948\u092e \u0921\u0947\u0935\u0932\u092a\u0930",
+            "ar": "\u062c\u0647\u0627\u0632 \u062c\u0644\u0648\u062a-\u0647\u0627\u0645",
+            "he": "\u05de\u05db\u05e9\u05d9\u05e8 \u05d2\u05dc\u05d5\u05d8-\u05d4\u05d0\u05dd",
+            "ru": "\u0422\u0440\u0435\u043d\u0430\u0436\u0451\u0440 \u0434\u043b\u044f \u044f\u0433\u043e\u0434\u0438\u0446 \u0438 \u0431\u0438\u0446\u0435\u043f\u0441\u0430 \u0431\u0435\u0434\u0440\u0430",
+            "nl": "Glute-ham developer",
+            "it": "Macchina glute-ham"
+          },
+          "aliases": [
+            "glute ham developer",
+            "ghd",
+            "glute-ham bench"
+          ],
+          "implies": []
+        },
+        "other_equipment": {
+          "labels": {
+            "en": "Other Equipment",
+            "es": "Otro equipo",
+            "de": "Sonstiges Ger\u00e4t",
+            "zh-Hans": "\u5176\u4ed6\u5668\u68b0",
+            "zh-Hant": "\u5176\u4ed6\u5668\u68b0",
+            "pt-BR": "Outro equipamento",
+            "fr": "Autre \u00e9quipement",
+            "ja": "\u305d\u306e\u4ed6\u306e\u5668\u5177",
+            "ko": "\uae30\ud0c0 \uc7a5\ube44",
+            "hi": "\u0905\u0928\u094d\u092f \u0909\u092a\u0915\u0930\u0923",
+            "ar": "\u0645\u0639\u062f\u0627\u062a \u0623\u062e\u0631\u0649",
+            "he": "\u05e6\u05d9\u05d5\u05d3 \u05d0\u05d7\u05e8",
+            "ru": "\u0414\u0440\u0443\u0433\u043e\u0435 \u043e\u0431\u043e\u0440\u0443\u0434\u043e\u0432\u0430\u043d\u0438\u0435",
+            "nl": "Overige apparatuur",
+            "it": "Altre attrezzature"
+          },
+          "aliases": [
+            "other",
+            "miscellaneous equipment"
+          ],
+          "implies": []
+        },
+        "body_bar": {
+          "labels": {
+            "en": "Body Bar / Dowel",
+            "es": "Barra de cuerpo / list\u00f3n",
+            "de": "Body Bar / Stab",
+            "zh-Hans": "\u4f53\u64cd\u6746/\u6728\u68cd",
+            "zh-Hant": "\u9ad4\u64cd\u687f/\u6728\u68cd",
+            "pt-BR": "Barra corporal / bast\u00e3o",
+            "fr": "Barre de gymnastique / b\u00e2ton",
+            "ja": "\u30dc\u30c7\u30a3\u30d0\u30fc/\u68d2",
+            "ko": "\ubc14\ub514 \ubc14/\ub9c9\ub300",
+            "hi": "\u092c\u0949\u0921\u0940 \u092c\u093e\u0930 / \u0921\u0949\u0935\u0947\u0932",
+            "ar": "\u0628\u0627\u0631 \u062c\u0633\u0645 / \u0639\u0635\u0627",
+            "he": "\u05de\u05d5\u05d8 \u05d2\u05d5\u05e3 / \u05de\u05e7\u05dc",
+            "ru": "\u0411\u043e\u0434\u0438-\u0431\u0430\u0440 / \u0433\u0438\u043c\u043d\u0430\u0441\u0442\u0438\u0447\u0435\u0441\u043a\u0430\u044f \u043f\u0430\u043b\u043a\u0430",
+            "nl": "Body bar / stok",
+            "it": "Body bar / bacchetta"
+          },
+          "aliases": [
+            "body bar",
+            "bodybar",
+            "dowel",
+            "broomstick",
+            "pole",
+            "gymnastic bar"
+          ],
+          "implies": []
+        },
+        "cone": {
+          "labels": {
+            "en": "Cone",
+            "es": "Cono",
+            "de": "H\u00fctchen",
+            "zh-Hans": "\u6807\u5fd7\u9525",
+            "zh-Hant": "\u6a19\u8a8c\u9310",
+            "pt-BR": "Cone",
+            "fr": "Plot",
+            "ja": "\u30b3\u30fc\u30f3",
+            "ko": "\ucf58",
+            "hi": "\u0915\u094b\u0928",
+            "ar": "\u0645\u062e\u0631\u0648\u0637",
+            "he": "\u05e7\u05d5\u05e0\u05d5\u05e1",
+            "ru": "\u041a\u043e\u043d\u0443\u0441",
+            "nl": "Pion",
+            "it": "Cono"
+          },
+          "aliases": [
+            "cone",
+            "training cone",
+            "marker cone"
+          ],
+          "implies": []
+        },
+        "agility_hurdle": {
+          "labels": {
+            "en": "Agility Hurdle",
+            "es": "Valla de agilidad",
+            "de": "Agilit\u00e4tsh\u00fcrde",
+            "zh-Hans": "\u654f\u6377\u680f\u67b6",
+            "zh-Hant": "\u654f\u6377\u6b04\u67b6",
+            "pt-BR": "Barreira de agilidade",
+            "fr": "Haie d\u2019agilit\u00e9",
+            "ja": "\u30a2\u30b8\u30ea\u30c6\u30a3\u30cf\u30fc\u30c9\u30eb",
+            "ko": "\ubbfc\ucca9\uc131 \ud5c8\ub4e4",
+            "hi": "\u090f\u091c\u093f\u0932\u093f\u091f\u0940 \u0939\u0930\u094d\u0921\u0932",
+            "ar": "\u062d\u0627\u062c\u0632 \u0631\u0634\u0627\u0642\u0629",
+            "he": "\u05de\u05e9\u05d5\u05db\u05ea \u05d6\u05e8\u05d9\u05d6\u05d5\u05ea",
+            "ru": "\u0411\u0430\u0440\u044c\u0435\u0440 \u0434\u043b\u044f \u043b\u043e\u0432\u043a\u043e\u0441\u0442\u0438",
+            "nl": "Behendigheidshek",
+            "it": "Ostacolo per agilit\u00e0"
+          },
+          "aliases": [
+            "hurdle",
+            "agility hurdle",
+            "mini hurdle"
+          ],
+          "implies": []
         }
       }
     },
