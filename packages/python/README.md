@@ -57,3 +57,19 @@ PLAN/ACTUAL load and effort comparisons. Scalar views use target, then min, then
 only when a representative is required. Advanced adherence is currently a Python
 reference capability; Swift, Kotlin, and R documentation only claims the functions
 each package implements.
+
+## Evidence-annotated reference routines
+
+`RoutineLibrary.load()` returns the packaged routine catalog with validated
+PLAN documents, evidence basis, and citations:
+
+```python
+from fedbpp import RoutineLibrary
+
+library = RoutineLibrary.load()
+routine = library.routine_for_plan("preset-push")
+print(routine.name, [c.title for c in routine.evidence.citations])
+plans = library.plans_for("split-templates")
+```
+
+See [Evidence-annotated reference routines](../docs/WORKOUT-ROUTINES.md).

@@ -1,3 +1,22 @@
+## 1.21.0 - 2026-12-12
+
+- Add an evidence-annotated reference routine library under
+  `resources/workout-routines.json`, with a JSON Schema and a stable,
+  citation-backed contract for every routine.
+- Ship nine routines and 35 PLAN 0.2 session documents: 5x5, 5/3/1, split
+  templates, six-day PPL, calisthenics, Olympic lifting, DUP, linear
+  periodization, and cluster sets.
+- Record an explicit evidence basis for every routine. Only routines with a
+  direct protocol or direct comparison trial are marked `direct_*`; routines
+  built from cited principles are marked `evidence_based_principles`, and the
+  exact template caveat is stored in the routine notes.
+- Add `RoutineLibrary` APIs to the Python, Swift, Kotlin, and R packages, with
+  validated PLAN documents and stable plan IDs for consumer persistence.
+- Deliberately exclude German Volume Training (the cited trial found no
+  advantage over 5x10) and commercial programs without peer-reviewed trials.
+- Add resource-parity and contract tests to CI, and publish the schema and
+  routine data with the release.
+
 ## 1.19.0 - 2026-11-16
 
 - Add 11 distinct tibialis, hip-flexor, neck and rotator-cuff exercises; catalog grows from 927 to 938.

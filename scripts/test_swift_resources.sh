@@ -14,6 +14,8 @@ resources = Path(sys.argv[2])
 stable = [
     ("exercise-relationships.json", "exercise-relationships.json"),
     ("resources/intent-policies.json", "intent-policies.json"),
+    ("resources/workout-routines.json", "workout-routines.json"),
+    ("workout-routines.schema.json", "workout-routines.schema.json"),
     ("workout.schema.json", "workout.schema.json"),
     ("workout-plan.schema.json", "workout-plan.schema.json"),
     ("volume-target.schema.json", "volume-target.schema.json"),

@@ -44,6 +44,10 @@ python -m unittest discover -s tests/catalog -v
 python tests/test_catalog_expansion.py free-exercise-db-plusplus.json exercise-relationships.json
 endstep
 
+step "Evidence routine library"
+bash scripts/test_routine_resources.sh
+endstep
+
 step "Swift package and resource parity"
 swift test
 bash scripts/test_swift_resources.sh

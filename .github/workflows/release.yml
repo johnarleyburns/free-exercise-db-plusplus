@@ -88,6 +88,7 @@ jobs:
               'database': load('free-exercise-db-plusplus.schema.json'),
               'workout': load('workout.schema.json'),
               'plan': load('workout-plan.schema.json'),
+              'routines': load('workout-routines.schema.json'),
               'target': load('volume-target.schema.json'),
               'interop': load('interop-mapping.schema.json'),
               'exercise_interop': load('exercise-interop-mapping.schema.json'),
@@ -108,6 +109,12 @@ jobs:
               validator = Draft202012Validator(schemas[schema_name], format_checker=FormatChecker())
               errors = list(validator.iter_errors(load(filename)))
               assert not errors, f'{filename}: {[error.message for error in errors]}'
+          routines = load('resources/workout-routines.json')
+          errors = list(Draft202012Validator(schemas['routines'], format_checker=FormatChecker()).iter_errors(routines))
+          assert not errors, f'routines: {[error.message for error in errors]}'
+          for index, plan in enumerate(routines['plans']):
+              errors = list(Draft202012Validator(schemas['plan'], format_checker=FormatChecker()).iter_errors(plan))
+              assert not errors, f'routines.plans[{index}]: {[error.message for error in errors]}'
           profile_validator = Draft202012Validator(schemas['profile'], format_checker=FormatChecker())
           for filename in sorted(Path('examples/training-profiles').glob('*.json')):
               errors = list(profile_validator.iter_errors(load(str(filename))))
@@ -151,32 +158,7 @@ jobs:
             free-exercise-db-plusplus.schema.json \
             workout.schema.json \
             workout-plan.schema.json \
-            volume-target.schema.json \
-            training-profile.schema.json \
-            workout-intent.schema.json \
-            training-request.schema.json \
-            training-result.schema.json \
-            coach-decision.schema.json \
-            interop-mapping.schema.json \
-            exercise-interop-mapping.schema.json \
-            mapping-loss.schema.json \
-            exercise-relationships.json \
-            exercise-relationships.schema.json \
-            family-interop-mapping.schema.json \
-            resources/equipment.json > SHA256SUMS
-          sha256sum translations.tar.gz >> SHA256SUMS
-          (cd reports/interop && sha256sum garmin-fit-families.json) >> SHA256SUMS
-          (cd reports/relationships && sha256sum summary.json) >> SHA256SUMS
-
-      - name: Publish or update GitHub release
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          assets=(
-            free-exercise-db-plusplus.json \
-            free-exercise-db-plusplus.schema.json \
-            workout.schema.json \
-            workout-plan.schema.json \
+            workout-routines.schema.json \
             volume-target.schema.json \
             training-profile.schema.json \
             workout-intent.schema.json \
@@ -190,6 +172,35 @@ jobs:
             exercise-relationships.schema.json \
             family-interop-mapping.schema.json \
             resources/equipment.json \
+            resources/workout-routines.json > SHA256SUMS
+          sha256sum translations.tar.gz >> SHA256SUMS
+          (cd reports/interop && sha256sum garmin-fit-families.json) >> SHA256SUMS
+          (cd reports/relationships && sha256sum summary.json) >> SHA256SUMS
+
+      - name: Publish or update GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          assets=(
+            free-exercise-db-plusplus.json \
+            free-exercise-db-plusplus.schema.json \
+            workout.schema.json \
+            workout-plan.schema.json \
+            workout-routines.schema.json \
+            volume-target.schema.json \
+            training-profile.schema.json \
+            workout-intent.schema.json \
+            training-request.schema.json \
+            training-result.schema.json \
+            coach-decision.schema.json \
+            interop-mapping.schema.json \
+            exercise-interop-mapping.schema.json \
+            mapping-loss.schema.json \
+            exercise-relationships.json \
+            exercise-relationships.schema.json \
+            family-interop-mapping.schema.json \
+            resources/equipment.json \
+            resources/workout-routines.json \
             translations.tar.gz \
             reports/interop/garmin-fit-families.json \
             reports/relationships/summary.json \
@@ -208,6 +219,7 @@ jobs:
             docs/ANALYSIS-SEMANTICS.md \
             docs/WORKOUT-INTERCHANGE.md \
             docs/WORKOUT-PLAN.md \
+            docs/WORKOUT-ROUTINES.md \
             docs/PLAN-ANALYSIS.md \
             docs/PLAN-ACTUAL.md \
             docs/PLAN-COMPARISON.md \

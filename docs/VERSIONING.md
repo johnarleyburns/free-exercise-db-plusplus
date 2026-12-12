@@ -5,6 +5,8 @@ Free Exercise DB++ tracks three related but independent versions:
 - **Git release version** — the public project release, e.g. `v1.0.0`.
 - **`converterVersion`** — mapping rules, evidence, classifications, and generator implementation.
 - **`schemaVersion`** — the consumer-facing JSON contract revision.
+- **`libraryVersion`** — the evidence-annotated routine library revision in
+  `resources/workout-routines.json`; independent of the database schema.
 
 ## Project releases
 

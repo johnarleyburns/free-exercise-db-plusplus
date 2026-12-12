@@ -18,6 +18,7 @@ integration contract over all four engines.
 | Adaptive coaching | full | full native | full native | full native |
 | Application request/result facade | full | full typed | full typed | full named-list |
 | Equipment-aware search/recommendations | full | full native | full native | full native |
+| Evidence-annotated reference routines | full | full | full | full |
 | Full health-data sidecar interop (FIT/HealthKit/Health Connect) | full projections; optional Garmin FIT binary SDK | full envelope + HealthKit bridge + FIT target | full envelope/projection; Android host bridge required | full sidecar envelope helpers |
 
 The repository also now includes a small portable C ABI under `packages/c` for

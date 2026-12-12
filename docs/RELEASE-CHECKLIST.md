@@ -16,6 +16,8 @@
 - [ ] Swift, Kotlin, and R package tests pass.
 - [ ] Interop mapping registry validation passes.
 - [ ] Canonical PLAN, ACTUAL, and TARGET examples validate.
+- [ ] Routine library schema, embedded PLAN documents, exercise IDs, and
+      citation contract validate (`bash scripts/test_routine_resources.sh`).
 
 ## Release execution
 

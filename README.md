@@ -33,6 +33,25 @@ See [Required setup and restricted-gym search](docs/REQUIRED-SETUP.md) for the
 vocabulary, inference rules, localization status, and Python/Swift/Kotlin/R
 examples.
 
+## Evidence-annotated reference routines
+
+The package also ships a small routine library for apps that need a vetted
+starting point. Every routine names its evidence basis, carries at least one
+peer-reviewed citation, and uses stable DB++ exercise IDs. The exact routines
+that were not tested as single protocols are labeled `evidence_based_principles`
+rather than being presented as directly proven.
+
+```python
+from fedbpp import RoutineLibrary
+
+library = RoutineLibrary.load()
+routine = library.routine_for_plan("preset-push")
+print(routine.name, [citation.title for citation in routine.evidence.citations])
+```
+
+See [Evidence-annotated reference routines](docs/WORKOUT-ROUTINES.md) for the
+evidence policy, the included routines, and the Swift/Python/Kotlin/R APIs.
+
 ## Build an app with DB++
 
 Use the explicit application contract to resolve intent, generate or evaluate a
@@ -78,6 +97,10 @@ https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/
 
 **Workout interchange schema:**  
 https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/workout.schema.json
+
+**Routine library:** https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/resources/workout-routines.json
+
+**Routine library schema:** https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/workout-routines.schema.json
 
 **Workout PLAN schema:**
 https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/workout-plan.schema.json

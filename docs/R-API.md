@@ -90,3 +90,17 @@ the original strings remain in canonical documents. JSON null, omitted fields,
 The engine reads `metadata.setCredits` for direct, indirect, and stabilizer
 credits and honors `volumeEligible`. It does not infer substitutions from
 family membership: only explicit substitution records count.
+
+## Evidence-annotated reference routines
+
+`load_routine_library()` loads the packaged catalog. Each routine keeps its
+evidence basis and citations next to its PLAN references:
+
+```r
+routines <- load_routine_library()
+group <- routine_for_plan(routines, "preset-push")
+plans <- routine_plans(routines, "split-templates")
+```
+
+Plans are ordinary `fedbpp_workout_plan` documents. See
+[Evidence-annotated reference routines](WORKOUT-ROUTINES.md).
