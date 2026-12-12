@@ -1,0 +1,2259 @@
+{
+  "schemaVersion": "0.1.0",
+  "libraryVersion": "1.0.0",
+  "description": "Evidence-annotated reference routines for Free Exercise DB++. Every routine names its evidence basis and cites at least one peer-reviewed source; every plan uses stable DB++ exercise IDs.",
+  "routines": [
+    {
+      "routineId": "five-by-five",
+      "revisionId": "five-by-five-r1",
+      "name": "5\u00d75 Program",
+      "summary": "The 5\u00d75 protocol prescribes five sets of five repetitions on compound barbell lifts, adding weight each session. It is one of the oldest and most replicated progressive-overload models in strength training, originating from Reg Park in the 1960s and formalized by Bill Starr.\n\nA meta-analysis by Krieger (2010) found that multiple-set protocols produce approximately 40% greater hypertrophy gains than single-set protocols, supporting the 5\u00d75 volume as an effective dose for both strength and muscle growth in novice-to-intermediate trainees.",
+      "category": "beginner_strength",
+      "tags": [
+        "barbell",
+        "beginner",
+        "strength"
+      ],
+      "notes": "The exact 5\u00d75 template was not tested as a single protocol in the cited meta-analysis; the evidence supports its multiple-set volume.",
+      "evidence": {
+        "basis": "evidence_based_principles",
+        "claim": "Multiple-set training produced greater hypertrophy than single-set training; this routine applies that volume to compound lifts.",
+        "principles": [
+          "multiple_sets",
+          "progressive_overload"
+        ],
+        "citations": [
+          {
+            "citationId": "krieger2010",
+            "authors": "Krieger",
+            "year": 2010,
+            "title": "Single vs. Multiple Sets of Resistance Exercise for Muscle Hypertrophy: A Meta-Analysis",
+            "source": "Journal of Strength and Conditioning Research 24(4)",
+            "url": "https://doi.org/10.1519/JSC.0b013e3181d4d436",
+            "doi": "10.1519/JSC.0b013e3181d4d436",
+            "evidenceType": "meta_analysis"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-5x5-1a",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-5x5-1b",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-5x5-2a",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-5x5-2b",
+          "schemeSelection": "fixed"
+        }
+      ]
+    },
+    {
+      "routineId": "five-three-one",
+      "revisionId": "five-three-one-r1",
+      "name": "5/3/1",
+      "summary": "Wendler\u2019s 5/3/1 uses a four-week wave: sets of 5, then 3, then a heavy single followed by a rep-out set, with the fourth week as a deload. Each main lift progresses independently at prescribed percentages of a training max.\n\nRhea & Alderman\u2019s (2004) meta-analysis of 18 studies found that periodized programs \u2014 which systematically vary intensity and volume over time, as 5/3/1 does \u2014 produce significantly greater strength gains than non-periodized, fixed-scheme training.",
+      "category": "periodized_strength",
+      "tags": [
+        "barbell",
+        "intermediate",
+        "periodization",
+        "strength"
+      ],
+      "notes": "The exact 5/3/1 template was not tested as a single protocol; the evidence supports periodized intensity variation.",
+      "evidence": {
+        "basis": "evidence_based_principles",
+        "claim": "Periodized programs produced greater strength gains than non-periodized programs; 5/3/1 applies a four-week intensity wave with percentage-based loading.",
+        "principles": [
+          "periodization",
+          "progressive_overload"
+        ],
+        "citations": [
+          {
+            "citationId": "rheaPeriodization",
+            "authors": "Rhea & Alderman",
+            "year": 2004,
+            "title": "A Meta-Analysis of Periodized Versus Nonperiodized Strength and Power Training Programs",
+            "source": "Research Quarterly for Exercise and Sport 75(4)",
+            "url": "https://doi.org/10.1080/02701367.2004.10609174",
+            "doi": "10.1080/02701367.2004.10609174",
+            "evidenceType": "meta_analysis"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-531-squat",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-531-bench",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-531-deadlift",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-531-press",
+          "schemeSelection": "fixed"
+        }
+      ]
+    },
+    {
+      "routineId": "split-templates",
+      "revisionId": "split-templates-r1",
+      "name": "Split Templates",
+      "summary": "Body-part split templates (Push/Pull/Legs, Upper/Lower, Chest, Back & Biceps) distribute weekly training volume across focused sessions. This lets each muscle group recover while others are trained, supporting higher per-session volume.\n\nSchoenfeld, Grgic & Krieger\u2019s (2019) meta-analysis found that training each muscle group at least twice per week produces significantly greater hypertrophy than once-per-week splits, supporting multi-day split designs that hit each muscle \u22652\u00d7/week.",
+      "category": "hypertrophy_split",
+      "tags": [
+        "split",
+        "hypertrophy",
+        "intermediate"
+      ],
+      "notes": "The exact splits were not tested as single protocols; the evidence supports training each muscle at least twice per week.",
+      "evidence": {
+        "basis": "evidence_based_principles",
+        "claim": "Training each muscle group at least twice per week was associated with greater hypertrophy than once-per-week training; these templates distribute weekly volume across focused sessions.",
+        "principles": [
+          "frequency",
+          "weekly_volume"
+        ],
+        "citations": [
+          {
+            "citationId": "frequencyMeta",
+            "authors": "Schoenfeld, Grgic & Krieger",
+            "year": 2019,
+            "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis",
+            "source": "Journal of Sports Sciences 37(11)",
+            "url": "https://doi.org/10.1080/02640414.2018.1555906",
+            "doi": "10.1080/02640414.2018.1555906",
+            "evidenceType": "meta_analysis"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-push",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-pull",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-legs",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-upper",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-lower",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-chest",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-back-bi",
+          "schemeSelection": "choose_at_start"
+        }
+      ]
+    },
+    {
+      "routineId": "ppl-six-day",
+      "revisionId": "ppl-six-day-r1",
+      "name": "PPL (6-Day)",
+      "summary": "The Push/Pull/Legs 6-day split trains each movement pattern twice per week (Push A, Pull A, Legs A, Push B, Pull B, Legs B). The A/B variation provides exercise variety while maintaining the frequency stimulus.\n\nSchoenfeld, Grgic & Krieger\u2019s (2019) systematic review and meta-analysis demonstrated that training muscles at least twice per week leads to significantly greater hypertrophic outcomes compared to once per week, directly supporting the PPL frequency model.",
+      "category": "hypertrophy_split",
+      "tags": [
+        "split",
+        "hypertrophy",
+        "intermediate",
+        "six-day"
+      ],
+      "notes": "The exact PPL rotation was not tested as a single protocol; the evidence supports its twice-weekly frequency.",
+      "evidence": {
+        "basis": "evidence_based_principles",
+        "claim": "Training each muscle group at least twice per week was associated with greater hypertrophy than once-per-week training; the six-day PPL split applies that frequency.",
+        "principles": [
+          "frequency",
+          "weekly_volume"
+        ],
+        "citations": [
+          {
+            "citationId": "frequencyMeta",
+            "authors": "Schoenfeld, Grgic & Krieger",
+            "year": 2019,
+            "title": "How many times per week should a muscle be trained to maximize muscle hypertrophy? A systematic review and meta-analysis",
+            "source": "Journal of Sports Sciences 37(11)",
+            "url": "https://doi.org/10.1080/02640414.2018.1555906",
+            "doi": "10.1080/02640414.2018.1555906",
+            "evidenceType": "meta_analysis"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-ppl-push-a",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-ppl-pull-a",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-ppl-legs-a",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-ppl-push-b",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-ppl-pull-b",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-ppl-legs-b",
+          "schemeSelection": "choose_at_start"
+        }
+      ]
+    },
+    {
+      "routineId": "calisthenics",
+      "revisionId": "calisthenics-r1",
+      "name": "Calisthenics",
+      "summary": "Calisthenics programs use bodyweight exercises \u2014 push-ups, pull-ups, dips, squats \u2014 as the primary resistance. Progression comes from harder variations (decline push-ups, archer pull-ups, pistol squats) rather than external load.\n\nCalatayud et al. (2015) showed that when push-ups are performed at comparable levels of muscle activation to the bench press, both exercises produce similar strength gains. This supports bodyweight training as a viable alternative to loaded barbell work for upper-body strength development.",
+      "category": "bodyweight",
+      "tags": [
+        "bodyweight",
+        "beginner",
+        "home"
+      ],
+      "notes": "The direct evidence compares push-up and bench-press strength gains; the full-body program structure is built from general resistance-training principles.",
+      "evidence": {
+        "basis": "evidence_based_principles",
+        "claim": "Push-ups and bench press produced similar strength gains when performed at comparable muscle activity; bodyweight progressions can build upper-body strength without external load.",
+        "principles": [
+          "bodyweight_resistance",
+          "progressive_overload"
+        ],
+        "citations": [
+          {
+            "citationId": "calatayudBodyweight",
+            "authors": "Calatayud, Borreani, Colado, Martin, Tella & Andersen",
+            "year": 2015,
+            "title": "Bench Press and Push-Up at Comparable Levels of Muscle Activity Results in Similar Strength Gains",
+            "source": "Journal of Strength and Conditioning Research 29(1)",
+            "url": "https://doi.org/10.1519/JSC.0000000000000589",
+            "doi": "10.1519/JSC.0000000000000589",
+            "evidenceType": "controlled_trial"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-cali-push",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-cali-pull",
+          "schemeSelection": "choose_at_start"
+        },
+        {
+          "planId": "preset-cali-legs",
+          "schemeSelection": "choose_at_start"
+        }
+      ]
+    },
+    {
+      "routineId": "olympic-weightlifting",
+      "revisionId": "olympic-weightlifting-r1",
+      "name": "Olympic Lifting",
+      "summary": "Olympic weightlifting \u2014 the snatch and the clean & jerk \u2014 develops explosive power, coordination, and full-body strength. These movements require high rates of force development and recruit large muscle groups through a full range of motion.\n\nChannell & Barfield (2008) compared Olympic-style and traditional resistance training in high school athletes and found that the Olympic group produced significantly greater improvements in vertical jump, a validated proxy for lower-body power output.",
+      "category": "olympic_weightlifting",
+      "tags": [
+        "barbell",
+        "power",
+        "advanced",
+        "technique"
+      ],
+      "notes": "The direct evidence compares Olympic-style and traditional resistance training; the daily exercise selection is illustrative.",
+      "evidence": {
+        "basis": "direct_comparison_trial",
+        "claim": "Olympic-style training improved vertical jump more than traditional resistance training in high school boys; the program centers the snatch and clean & jerk.",
+        "principles": [
+          "power",
+          "full_body"
+        ],
+        "citations": [
+          {
+            "citationId": "channellOlympic",
+            "authors": "Channell & Barfield",
+            "year": 2008,
+            "title": "Effect of Olympic and Traditional Resistance Training on Vertical Jump Improvement in High School Boys",
+            "source": "Journal of Strength and Conditioning Research 22(5)",
+            "url": "https://doi.org/10.1519/JSC.0b013e318181a3d0",
+            "doi": "10.1519/JSC.0b013e318181a3d0",
+            "evidenceType": "controlled_trial"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-oly-snatch",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-oly-cj",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-oly-mixed",
+          "schemeSelection": "fixed"
+        }
+      ]
+    },
+    {
+      "routineId": "daily-undulating-periodization",
+      "revisionId": "daily-undulating-periodization-r1",
+      "name": "DUP",
+      "summary": "Daily Undulating Periodization rotates intensity and volume within each training week \u2014 heavy (low rep), hypertrophy (moderate rep), and power (explosive) days \u2014 rather than changing across multi-week blocks.\n\nZourdos et al. (2016) found that a modified DUP model produced greater improvements in squat and bench press 1RM than a traditional periodization configuration in trained powerlifters, likely because frequent variation in training stimulus prevents accommodation.",
+      "category": "autoregulation",
+      "tags": [
+        "barbell",
+        "intermediate",
+        "periodization",
+        "strength"
+      ],
+      "notes": "The template follows the studied heavy/hypertrophy/power rotation; exercise selection is illustrative.",
+      "evidence": {
+        "basis": "direct_protocol_trial",
+        "claim": "A modified DUP model produced greater squat and bench press 1RM gains than traditional periodization in trained powerlifters.",
+        "principles": [
+          "undulating_periodization",
+          "frequency"
+        ],
+        "citations": [
+          {
+            "citationId": "zourdosDUP",
+            "authors": "Zourdos, Jo, Khamoui, Lee, Park, Henning, Weiss & Kim",
+            "year": 2016,
+            "title": "Modified Daily Undulating Periodization Model Produces Greater Performance Than a Traditional Configuration in Powerlifters",
+            "source": "Journal of Strength and Conditioning Research 30(3)",
+            "url": "https://doi.org/10.1519/JSC.0000000000001165",
+            "doi": "10.1519/JSC.0000000000001165",
+            "evidenceType": "controlled_trial"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-dup-heavy",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-dup-hypertrophy",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-dup-power",
+          "schemeSelection": "fixed"
+        }
+      ]
+    },
+    {
+      "routineId": "linear-periodization",
+      "revisionId": "linear-periodization-r1",
+      "name": "Linear Periodization",
+      "summary": "Linear periodization progressively increases intensity while decreasing volume over a mesocycle \u2014 for example, 4\u00d712 in week one, 4\u00d710, then 4\u00d78, finishing with 5\u00d75 at peak intensity. This systematic progression is the most widely studied model in resistance training.\n\nWilliams et al.\u2019s (2017) meta-analysis concluded that periodized resistance training programs produce significantly greater maximal-strength gains than non-periodized programs of matched volume and intensity, reinforcing the value of structured progression.",
+      "category": "periodized_strength",
+      "tags": [
+        "barbell",
+        "intermediate",
+        "periodization",
+        "strength"
+      ],
+      "notes": "The exact four-week wave was not tested as a single protocol; the evidence supports periodized strength training.",
+      "evidence": {
+        "basis": "evidence_based_principles",
+        "claim": "Periodized resistance training produced greater maximal-strength gains than non-periodized training; the four-week wave reduces reps while increasing intensity.",
+        "principles": [
+          "linear_periodization",
+          "progressive_overload"
+        ],
+        "citations": [
+          {
+            "citationId": "williamsLinearPeriodization",
+            "authors": "Williams, Tolusso, Fedewa & Esco",
+            "year": 2017,
+            "title": "Comparison of Periodized and Non-Periodized Resistance Training on Maximal Strength: A Meta-Analysis",
+            "source": "Sports Medicine 47(10)",
+            "url": "https://doi.org/10.1007/s40279-017-0734-y",
+            "doi": "10.1007/s40279-017-0734-y",
+            "evidenceType": "meta_analysis"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-lp-w1",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-lp-w2",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-lp-w3",
+          "schemeSelection": "fixed"
+        },
+        {
+          "planId": "preset-lp-w4",
+          "schemeSelection": "fixed"
+        }
+      ]
+    },
+    {
+      "routineId": "cluster-sets",
+      "revisionId": "cluster-sets-r1",
+      "name": "Cluster Set Training",
+      "summary": "Cluster set training inserts short intra-set rest intervals (15\u201330 seconds) between individual repetitions or small groups of reps within a set. This maintains bar velocity and power output across the set, reducing the fatigue-driven decline in performance.\n\nTufano, Brown & Haff\u2019s (2017) systematic review found that cluster set structures allow lifters to maintain higher movement velocity and power output compared to traditional sets, making them particularly effective for strength and power development.",
+      "category": "power",
+      "tags": [
+        "barbell",
+        "advanced",
+        "power",
+        "velocity"
+      ],
+      "notes": "The review covers cluster-set structures; this session applies a 20-second intra-set rest.",
+      "evidence": {
+        "basis": "systematic_review",
+        "claim": "Cluster-set structures helped maintain velocity and power output across a set compared with traditional sets; this session applies 20-second intra-set rests.",
+        "principles": [
+          "intra_set_rest",
+          "power"
+        ],
+        "citations": [
+          {
+            "citationId": "tufanoCluster",
+            "authors": "Tufano, Brown & Haff",
+            "year": 2017,
+            "title": "Theoretical and Practical Aspects of Different Cluster Set Structures: A Systematic Review",
+            "source": "Journal of Strength and Conditioning Research 31(3)",
+            "url": "https://doi.org/10.1519/JSC.0000000000001581",
+            "doi": "10.1519/JSC.0000000000001581",
+            "evidenceType": "systematic_review"
+          }
+        ]
+      },
+      "plans": [
+        {
+          "planId": "preset-cluster",
+          "schemeSelection": "fixed"
+        }
+      ]
+    }
+  ],
+  "plans": [
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-5x5-1a",
+      "revisionId": "preset-5x5-1a-r1",
+      "name": "5\u00d75 Week 1A",
+      "description": "5\u00d75 Week 1A from the five-by-five reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-by-five"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-5x5-1a-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-1a-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-1a-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 5,
+              "reps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-5x5-1b",
+      "revisionId": "preset-5x5-1b-r1",
+      "name": "5\u00d75 Week 1B",
+      "description": "5\u00d75 Week 1B from the five-by-five reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-by-five"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-5x5-1b-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-1b-02",
+              "exerciseId": "Standing_Military_Press",
+              "order": 2,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-1b-03",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 3,
+              "sets": 1,
+              "reps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-5x5-2a",
+      "revisionId": "preset-5x5-2a-r1",
+      "name": "5\u00d75 Week 2A",
+      "description": "5\u00d75 Week 2A from the five-by-five reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-by-five"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-5x5-2a-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-2a-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-2a-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 5,
+              "reps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-5x5-2b",
+      "revisionId": "preset-5x5-2b-r1",
+      "name": "5\u00d75 Week 2B",
+      "description": "5\u00d75 Week 2B from the five-by-five reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-by-five"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-5x5-2b-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-2b-02",
+              "exerciseId": "Standing_Military_Press",
+              "order": 2,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-5x5-2b-03",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 3,
+              "sets": 1,
+              "reps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-push",
+      "revisionId": "preset-push-r1",
+      "name": "Push",
+      "description": "Push from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-push-01",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-push-02",
+              "exerciseId": "Standing_Military_Press",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-push-03",
+              "exerciseId": "Incline_Dumbbell_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-push-04",
+              "exerciseId": "Triceps_Pushdown",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-push-05",
+              "exerciseId": "Side_Lateral_Raise",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-pull",
+      "revisionId": "preset-pull-r1",
+      "name": "Pull",
+      "description": "Pull from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-pull-01",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-pull-02",
+              "exerciseId": "Pullups",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-pull-03",
+              "exerciseId": "Seated_Cable_Rows",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-pull-04",
+              "exerciseId": "Face_Pull",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-pull-05",
+              "exerciseId": "Barbell_Curl",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-legs",
+      "revisionId": "preset-legs-r1",
+      "name": "Legs",
+      "description": "Legs from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-legs-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-legs-02",
+              "exerciseId": "Romanian_Deadlift",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-legs-03",
+              "exerciseId": "Leg_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-legs-04",
+              "exerciseId": "Lying_Leg_Curls",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-legs-05",
+              "exerciseId": "Standing_Calf_Raises",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-upper",
+      "revisionId": "preset-upper-r1",
+      "name": "Upper",
+      "description": "Upper from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-upper-01",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-upper-02",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-upper-03",
+              "exerciseId": "Standing_Military_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-upper-04",
+              "exerciseId": "Wide-Grip_Lat_Pulldown",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-upper-05",
+              "exerciseId": "Barbell_Curl",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-upper-06",
+              "exerciseId": "Triceps_Pushdown",
+              "order": 6,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-lower",
+      "revisionId": "preset-lower-r1",
+      "name": "Lower",
+      "description": "Lower from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-lower-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-lower-02",
+              "exerciseId": "Romanian_Deadlift",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-lower-03",
+              "exerciseId": "Leg_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-lower-04",
+              "exerciseId": "Leg_Extensions",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-lower-05",
+              "exerciseId": "Standing_Calf_Raises",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-chest",
+      "revisionId": "preset-chest-r1",
+      "name": "Chest",
+      "description": "Chest from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-chest-01",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-chest-02",
+              "exerciseId": "Incline_Dumbbell_Press",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-chest-03",
+              "exerciseId": "Flat_Bench_Cable_Flyes",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-chest-04",
+              "exerciseId": "Dips_-_Chest_Version",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-back-bi",
+      "revisionId": "preset-back-bi-r1",
+      "name": "Back & Biceps",
+      "description": "Back & Biceps from the split-templates reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "split-templates"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-back-bi-01",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-back-bi-02",
+              "exerciseId": "Pullups",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-back-bi-03",
+              "exerciseId": "Seated_Cable_Rows",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-back-bi-04",
+              "exerciseId": "Barbell_Curl",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-back-bi-05",
+              "exerciseId": "Hammer_Curls",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-cali-push",
+      "revisionId": "preset-cali-push-r1",
+      "name": "Calisthenics Push",
+      "description": "Calisthenics Push from the calisthenics reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "calisthenics"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-cali-push-01",
+              "exerciseId": "Pushups",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-push-02",
+              "exerciseId": "Dips_-_Chest_Version",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-push-03",
+              "exerciseId": "Push-Ups_With_Feet_Elevated",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-push-04",
+              "exerciseId": "Decline_Push-Up",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-cali-pull",
+      "revisionId": "preset-cali-pull-r1",
+      "name": "Calisthenics Pull",
+      "description": "Calisthenics Pull from the calisthenics reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "calisthenics"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-cali-pull-01",
+              "exerciseId": "Pullups",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-pull-02",
+              "exerciseId": "Chin-Up",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-pull-03",
+              "exerciseId": "Inverted_Row",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-pull-04",
+              "exerciseId": "Hanging_Leg_Raise",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-cali-legs",
+      "revisionId": "preset-cali-legs-r1",
+      "name": "Calisthenics Legs & Core",
+      "description": "Calisthenics Legs & Core from the calisthenics reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "calisthenics"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-cali-legs-01",
+              "exerciseId": "Bodyweight_Squat",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-legs-02",
+              "exerciseId": "Split_Squats",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-legs-03",
+              "exerciseId": "Pelvic_Tilt_Into_Bridge",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-cali-legs-04",
+              "exerciseId": "Plank",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-oly-snatch",
+      "revisionId": "preset-oly-snatch-r1",
+      "name": "Olympic Snatch Day",
+      "description": "Olympic Snatch Day from the olympic-weightlifting reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "olympic-weightlifting"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-oly-snatch-01",
+              "exerciseId": "Snatch",
+              "order": 1,
+              "sets": 20,
+              "reps": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-oly-cj",
+      "revisionId": "preset-oly-cj-r1",
+      "name": "Olympic Clean & Jerk Day",
+      "description": "Olympic Clean & Jerk Day from the olympic-weightlifting reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "olympic-weightlifting"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-oly-cj-01",
+              "exerciseId": "Clean_and_Jerk",
+              "order": 1,
+              "sets": 20,
+              "reps": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-oly-mixed",
+      "revisionId": "preset-oly-mixed-r1",
+      "name": "Olympic Mixed Day",
+      "description": "Olympic Mixed Day from the olympic-weightlifting reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "olympic-weightlifting"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-oly-mixed-01",
+              "exerciseId": "Snatch",
+              "order": 1,
+              "sets": 5,
+              "reps": 3
+            },
+            {
+              "prescriptionId": "preset-oly-mixed-02",
+              "exerciseId": "Clean_and_Jerk",
+              "order": 2,
+              "sets": 5,
+              "reps": 2
+            },
+            {
+              "prescriptionId": "preset-oly-mixed-03",
+              "exerciseId": "Front_Squat_Clean_Grip",
+              "order": 3,
+              "sets": 4,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-oly-mixed-04",
+              "exerciseId": "Overhead_Squat",
+              "order": 4,
+              "sets": 3,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-oly-mixed-05",
+              "exerciseId": "Power_Clean",
+              "order": 5,
+              "sets": 4,
+              "reps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-531-squat",
+      "revisionId": "preset-531-squat-r1",
+      "name": "5/3/1 Squat Day",
+      "description": "5/3/1 Squat Day from the five-three-one reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-three-one"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-531-squat-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 3,
+              "reps": 5,
+              "progression": {
+                "type": "percentage_1rm",
+                "description": "Main lift at 75% of training max",
+                "parameters": {
+                  "percentage": 75
+                }
+              }
+            },
+            {
+              "prescriptionId": "preset-531-squat-02",
+              "exerciseId": "Leg_Press",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-531-squat-03",
+              "exerciseId": "Seated_Leg_Curl",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-531-squat-04",
+              "exerciseId": "Ab_Roller",
+              "order": 4,
+              "sets": 3,
+              "reps": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-531-bench",
+      "revisionId": "preset-531-bench-r1",
+      "name": "5/3/1 Bench Day",
+      "description": "5/3/1 Bench Day from the five-three-one reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-three-one"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-531-bench-01",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 1,
+              "sets": 3,
+              "reps": 5,
+              "progression": {
+                "type": "percentage_1rm",
+                "description": "Main lift at 75% of training max",
+                "parameters": {
+                  "percentage": 75
+                }
+              }
+            },
+            {
+              "prescriptionId": "preset-531-bench-02",
+              "exerciseId": "One-Arm_Dumbbell_Row",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-531-bench-03",
+              "exerciseId": "Dips_-_Chest_Version",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-531-bench-04",
+              "exerciseId": "Face_Pull",
+              "order": 4,
+              "sets": 3,
+              "reps": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-531-deadlift",
+      "revisionId": "preset-531-deadlift-r1",
+      "name": "5/3/1 Deadlift Day",
+      "description": "5/3/1 Deadlift Day from the five-three-one reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-three-one"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-531-deadlift-01",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 1,
+              "sets": 3,
+              "reps": 5,
+              "progression": {
+                "type": "percentage_1rm",
+                "description": "Main lift at 75% of training max",
+                "parameters": {
+                  "percentage": 75
+                }
+              }
+            },
+            {
+              "prescriptionId": "preset-531-deadlift-02",
+              "exerciseId": "Hanging_Leg_Raise",
+              "order": 2,
+              "sets": 3,
+              "reps": 15
+            },
+            {
+              "prescriptionId": "preset-531-deadlift-03",
+              "exerciseId": "Good_Morning",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-531-deadlift-04",
+              "exerciseId": "Dumbbell_Shrug",
+              "order": 4,
+              "sets": 3,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-531-press",
+      "revisionId": "preset-531-press-r1",
+      "name": "5/3/1 Press Day",
+      "description": "5/3/1 Press Day from the five-three-one reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "five-three-one"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-531-press-01",
+              "exerciseId": "Standing_Military_Press",
+              "order": 1,
+              "sets": 3,
+              "reps": 5,
+              "progression": {
+                "type": "percentage_1rm",
+                "description": "Main lift at 75% of training max",
+                "parameters": {
+                  "percentage": 75
+                }
+              }
+            },
+            {
+              "prescriptionId": "preset-531-press-02",
+              "exerciseId": "Chin-Up",
+              "order": 2,
+              "sets": 3,
+              "reps": 8
+            },
+            {
+              "prescriptionId": "preset-531-press-03",
+              "exerciseId": "Side_Lateral_Raise",
+              "order": 3,
+              "sets": 3,
+              "reps": 12
+            },
+            {
+              "prescriptionId": "preset-531-press-04",
+              "exerciseId": "Barbell_Curl",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-dup-heavy",
+      "revisionId": "preset-dup-heavy-r1",
+      "name": "DUP Heavy Day",
+      "description": "DUP Heavy Day from the daily-undulating-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "daily-undulating-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-dup-heavy-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 3
+            },
+            {
+              "prescriptionId": "preset-dup-heavy-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 5,
+              "reps": 3
+            },
+            {
+              "prescriptionId": "preset-dup-heavy-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 5,
+              "reps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-dup-hypertrophy",
+      "revisionId": "preset-dup-hypertrophy-r1",
+      "name": "DUP Hypertrophy Day",
+      "description": "DUP Hypertrophy Day from the daily-undulating-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "daily-undulating-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-dup-hypertrophy-01",
+              "exerciseId": "Front_Squat_Clean_Grip",
+              "order": 1,
+              "sets": 4,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-dup-hypertrophy-02",
+              "exerciseId": "Incline_Dumbbell_Press",
+              "order": 2,
+              "sets": 4,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-dup-hypertrophy-03",
+              "exerciseId": "Wide-Grip_Lat_Pulldown",
+              "order": 3,
+              "sets": 4,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-dup-hypertrophy-04",
+              "exerciseId": "Side_Lateral_Raise",
+              "order": 4,
+              "sets": 3,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-dup-power",
+      "revisionId": "preset-dup-power-r1",
+      "name": "DUP Power Day",
+      "description": "DUP Power Day from the daily-undulating-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "daily-undulating-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-dup-power-01",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 1,
+              "sets": 6,
+              "reps": 2
+            },
+            {
+              "prescriptionId": "preset-dup-power-02",
+              "exerciseId": "Standing_Military_Press",
+              "order": 2,
+              "sets": 6,
+              "reps": 2
+            },
+            {
+              "prescriptionId": "preset-dup-power-03",
+              "exerciseId": "Pullups",
+              "order": 3,
+              "sets": 6,
+              "reps": 3
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-lp-w1",
+      "revisionId": "preset-lp-w1-r1",
+      "name": "LP Week 1 (Volume)",
+      "description": "LP Week 1 (Volume) from the linear-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "linear-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-lp-w1-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 4,
+              "reps": 12
+            },
+            {
+              "prescriptionId": "preset-lp-w1-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 4,
+              "reps": 12
+            },
+            {
+              "prescriptionId": "preset-lp-w1-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 4,
+              "reps": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-lp-w2",
+      "revisionId": "preset-lp-w2-r1",
+      "name": "LP Week 2 (Moderate)",
+      "description": "LP Week 2 (Moderate) from the linear-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "linear-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-lp-w2-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 4,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-lp-w2-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 4,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-lp-w2-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 4,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-lp-w3",
+      "revisionId": "preset-lp-w3-r1",
+      "name": "LP Week 3 (Strength)",
+      "description": "LP Week 3 (Strength) from the linear-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "linear-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-lp-w3-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 4,
+              "reps": 8
+            },
+            {
+              "prescriptionId": "preset-lp-w3-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 4,
+              "reps": 8
+            },
+            {
+              "prescriptionId": "preset-lp-w3-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 4,
+              "reps": 8
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-lp-w4",
+      "revisionId": "preset-lp-w4-r1",
+      "name": "LP Week 4 (Peak)",
+      "description": "LP Week 4 (Peak) from the linear-periodization reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "linear-periodization"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-lp-w4-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-lp-w4-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 5,
+              "reps": 5
+            },
+            {
+              "prescriptionId": "preset-lp-w4-03",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 3,
+              "sets": 5,
+              "reps": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-cluster",
+      "revisionId": "preset-cluster-r1",
+      "name": "Cluster Sets",
+      "description": "Cluster Sets from the cluster-sets reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "cluster-sets"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-cluster-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 5,
+              "reps": 3,
+              "notes": "20s rest between singles within each cluster"
+            },
+            {
+              "prescriptionId": "preset-cluster-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 5,
+              "reps": 3,
+              "notes": "20s rest between singles within each cluster"
+            },
+            {
+              "prescriptionId": "preset-cluster-03",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 3,
+              "sets": 5,
+              "reps": 3,
+              "notes": "20s rest between singles within each cluster"
+            }
+          ]
+        }
+      ],
+      "notes": "Cluster protocol: perform each rep, rest 20s, repeat for target reps per set. Full rest between sets."
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-ppl-push-a",
+      "revisionId": "preset-ppl-push-a-r1",
+      "name": "PPL Push A",
+      "description": "PPL Push A from the ppl-six-day reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "ppl-six-day"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-ppl-push-a-01",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-a-02",
+              "exerciseId": "Standing_Military_Press",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-a-03",
+              "exerciseId": "Incline_Dumbbell_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-a-04",
+              "exerciseId": "Triceps_Pushdown",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-a-05",
+              "exerciseId": "Side_Lateral_Raise",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-a-06",
+              "exerciseId": "Standing_Dumbbell_Triceps_Extension",
+              "order": 6,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-ppl-pull-a",
+      "revisionId": "preset-ppl-pull-a-r1",
+      "name": "PPL Pull A",
+      "description": "PPL Pull A from the ppl-six-day reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "ppl-six-day"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-ppl-pull-a-01",
+              "exerciseId": "Barbell_Deadlift",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-a-02",
+              "exerciseId": "Pullups",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-a-03",
+              "exerciseId": "Seated_Cable_Rows",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-a-04",
+              "exerciseId": "Face_Pull",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-a-05",
+              "exerciseId": "Barbell_Curl",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-a-06",
+              "exerciseId": "Hammer_Curls",
+              "order": 6,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-ppl-legs-a",
+      "revisionId": "preset-ppl-legs-a-r1",
+      "name": "PPL Legs A",
+      "description": "PPL Legs A from the ppl-six-day reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "ppl-six-day"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-ppl-legs-a-01",
+              "exerciseId": "Barbell_Squat",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-a-02",
+              "exerciseId": "Romanian_Deadlift",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-a-03",
+              "exerciseId": "Leg_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-a-04",
+              "exerciseId": "Seated_Leg_Curl",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-a-05",
+              "exerciseId": "Standing_Calf_Raises",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-ppl-push-b",
+      "revisionId": "preset-ppl-push-b-r1",
+      "name": "PPL Push B",
+      "description": "PPL Push B from the ppl-six-day reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "ppl-six-day"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-ppl-push-b-01",
+              "exerciseId": "Standing_Military_Press",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-b-02",
+              "exerciseId": "Barbell_Bench_Press_-_Medium_Grip",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-b-03",
+              "exerciseId": "Dumbbell_Bench_Press",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-b-04",
+              "exerciseId": "Side_Lateral_Raise",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-b-05",
+              "exerciseId": "Triceps_Pushdown",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-push-b-06",
+              "exerciseId": "Flat_Bench_Cable_Flyes",
+              "order": 6,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-ppl-pull-b",
+      "revisionId": "preset-ppl-pull-b-r1",
+      "name": "PPL Pull B",
+      "description": "PPL Pull B from the ppl-six-day reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "ppl-six-day"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-ppl-pull-b-01",
+              "exerciseId": "Bent_Over_Barbell_Row",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-b-02",
+              "exerciseId": "Pullups",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-b-03",
+              "exerciseId": "Wide-Grip_Lat_Pulldown",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-b-04",
+              "exerciseId": "Face_Pull",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-b-05",
+              "exerciseId": "Barbell_Curl",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-pull-b-06",
+              "exerciseId": "Standing_Dumbbell_Reverse_Curl",
+              "order": 6,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "schemaVersion": "0.2.0",
+      "planId": "preset-ppl-legs-b",
+      "revisionId": "preset-ppl-legs-b-r1",
+      "name": "PPL Legs B",
+      "description": "PPL Legs B from the ppl-six-day reference routine.",
+      "cycle": {
+        "lengthDays": 1
+      },
+      "tags": [
+        "reference-routine",
+        "ppl-six-day"
+      ],
+      "sessions": [
+        {
+          "planSessionId": "session",
+          "dayOffset": 0,
+          "exercises": [
+            {
+              "prescriptionId": "preset-ppl-legs-b-01",
+              "exerciseId": "Front_Squat_Clean_Grip",
+              "order": 1,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-b-02",
+              "exerciseId": "Romanian_Deadlift",
+              "order": 2,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-b-03",
+              "exerciseId": "Leg_Extensions",
+              "order": 3,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-b-04",
+              "exerciseId": "Seated_Leg_Curl",
+              "order": 4,
+              "sets": 3,
+              "reps": 10
+            },
+            {
+              "prescriptionId": "preset-ppl-legs-b-05",
+              "exerciseId": "Standing_Calf_Raises",
+              "order": 5,
+              "sets": 3,
+              "reps": 10
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

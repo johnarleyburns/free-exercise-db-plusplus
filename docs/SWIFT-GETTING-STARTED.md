@@ -117,3 +117,20 @@ persist, approve, or activate a proposed revision.
 All public application models are typed, `Codable`, `Sendable`, and
 `Equatable` where meaningful. Keep canonical JSON as the persistence boundary;
 the package's `JSONValue` is only for open-ended extension fields.
+
+## Evidence-annotated reference routines
+
+`RoutineLibrary.bundled()` loads the packaged routine catalog. Each routine
+keeps its evidence basis and citations next to its PLAN references:
+
+```swift
+let routines = try RoutineLibrary.bundled()
+let group = routines.routine(for: "preset-push")
+for citation in group?.evidence.citations ?? [] {
+    print(citation.title)
+}
+let plans = routines.plans(for: "split-templates")
+```
+
+Plans are ordinary `WorkoutPlan` values and can be analyzed or evaluated with
+the same engine. See [Evidence-annotated reference routines](WORKOUT-ROUTINES.md).

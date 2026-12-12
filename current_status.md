@@ -1,4 +1,39 @@
-# Current status — v1.11 engine work
+# Current status — v1.21.0 evidence routine library
+
+## Active cycle — v1.21.0
+
+Adding the evidence-annotated reference routine library.
+
+- Canonical data: `resources/workout-routines.json`; schema:
+  `workout-routines.schema.json`.
+- Nine routines, 35 PLAN 0.2 session documents, all with stable DB++ exercise
+  IDs and explicit evidence bases.
+- `RoutineLibrary` APIs in Python, Swift, Kotlin, and R.
+- Resource copies in every package, contract tests, CI validation, release
+  assets, and documentation.
+- No database, PLAN, TARGET, or converter schema changes.
+
+# Current status — v1.20.0 required setup
+
+## Latest completed cycle — v1.20.0
+
+Released **v1.20.0** on 2026-11-30.
+
+- Added a canonical 70-item equipment catalog (`resources/equipment.json`) with
+  labels in all 15 supported locales and alias normalization.
+- Added `requiredSetup` to all 938 exercises, inferred from upstream equipment,
+  names, instructions, and explicit overrides. Empty arrays mean bodyweight /
+  floor-only work.
+- Added localized instructions for all 14 non-English locales, marked
+  provisional and machine translated.
+- Added equipment-aware search/recommendation APIs in Python, Swift, Kotlin,
+  and R, with exact and partial inventory matching.
+- Bumped DB schema to 0.4.0 and converter to 0.9.0.
+- PRs: #8 (feature) and #9 (fixture/R follow-up). Both merged.
+- Release: https://github.com/johnarleyburns/free-exercise-db-plusplus/releases/tag/v1.20.0
+- The release tag points to `4744363`; normal CI passed for that exact commit.
+- Remaining risk: instruction and equipment-label translations are machine
+  generated and provisional. Native fitness review is still desirable.
 
 ## Revised release scope
 

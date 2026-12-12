@@ -72,6 +72,37 @@ validate_workout <- function(workout){if(!is.list(workout))return("<root>: must 
 migrate_workout <- function(workout){if(workout$schemaVersion%in%c("0.2.0","0.3.0"))return(workout);if(!startsWith(workout$schemaVersion%||%"","0.1."))stop("unsupported workout schema");workout$schemaVersion<-"0.2.0";workout}
 
 read_workout_plan <- function(path,validate=TRUE){x<-.read_json(path);if(validate){e<-validate_plan(x);if(length(e))stop(paste(e,collapse="; "))};.copy_class(x,"fedbpp_workout_plan")};write_workout_plan<-function(plan,path=NULL,pretty=TRUE).write_json(.doc(plan),path,pretty)
+load_routine_library <- function(path=NULL) {
+  x <- .read_json(path %||% .resource("workout-routines.json"))
+  if (!is.list(x$routines) || !is.list(x$plans)) stop("routine library is missing routines or plans")
+  plans <- list()
+  for (p in x$plans) {
+    if (is.null(p$planId) || !nzchar(p$planId)) stop("routine plan is missing planId")
+    if (!is.null(plans[[p$planId]])) stop(paste0("duplicate planId: ", p$planId))
+    plans[[p$planId]] <- .copy_class(p, "fedbpp_workout_plan")
+  }
+  x$.plans <- plans
+  .copy_class(x, "fedbpp_routine_library")
+}
+routine_plan <- function(library, plan_id) {
+  z <- .doc(library); p <- z$.plans[[plan_id]]
+  if (is.null(p)) stop(paste0("unknown planId: ", plan_id))
+  p
+}
+routine_for_plan <- function(library, plan_id) {
+  z <- .doc(library)
+  for (r in z$routines %||% list()) {
+    refs <- r$plans %||% list()
+    if (any(vapply(refs, function(x) identical(x$planId, plan_id), logical(1)))) return(r)
+  }
+  NULL
+}
+routine_plans <- function(library, routine_id) {
+  z <- .doc(library)
+  r <- Filter(function(x) identical(x$routineId, routine_id), z$routines %||% list())
+  if (!length(r)) stop(paste0("unknown routineId: ", routine_id))
+  lapply(r[[1L]]$plans %||% list(), function(ref) routine_plan(library, ref$planId))
+}
 read_volume_target <- function(path,validate=TRUE){x<-.read_json(path);if(validate){e<-validate_target(x);if(length(e))stop(paste(e,collapse="; "))};.copy_class(x,"fedbpp_volume_target")};write_volume_target<-function(target,path=NULL,pretty=TRUE).write_json(.doc(target),path,pretty)
 read_training_profile <- function(path,validate=TRUE){x<-.read_json(path);if(validate){e<-validate_training_profile(x);if(length(e))stop(paste(e,collapse="; "))};.copy_class(x,"fedbpp_training_profile")};write_training_profile<-function(profile,path=NULL,pretty=TRUE).write_json(.doc(profile),path,pretty)
 read_workout_intent <- function(path,validate=TRUE){x<-.read_json(path);if(validate){e<-validate_workout_intent(x);if(length(e))stop(paste(e,collapse="; "))};.copy_class(x,"fedbpp_workout_intent")};write_workout_intent<-function(intent,path=NULL,pretty=TRUE).write_json(.doc(intent),path,pretty)

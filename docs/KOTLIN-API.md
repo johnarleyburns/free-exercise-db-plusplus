@@ -103,3 +103,18 @@ Identical inputs, database, policy, and timestamps produce stable semantic
 JSON. The core uses no current time, random IDs, Python, subprocesses,
 reflection-required behavior, network, LLM, or Android classes. Android-only
 adapters belong in the application layer.
+
+## Evidence-annotated reference routines
+
+`RoutineLibrary.bundled()` loads the packaged catalog. Each routine keeps its
+evidence basis and citations next to its PLAN references:
+
+```kotlin
+val routines = RoutineLibrary.bundled()
+val group = routines.routineForPlan("preset-push")
+group?.evidence?.citations?.forEach { println(it.title) }
+val plans = routines.plansFor("split-templates")
+```
+
+Plans are ordinary `WorkoutPlan` documents. See
+[Evidence-annotated reference routines](WORKOUT-ROUTINES.md).
