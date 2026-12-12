@@ -1,8 +1,8 @@
 # Current status — v1.21.0 evidence routine library
 
-## Active cycle — v1.21.0
+## Latest completed cycle — v1.21.0
 
-Adding the evidence-annotated reference routine library.
+Released **v1.21.0** on 2026-12-12.
 
 - Canonical data: `resources/workout-routines.json`; schema:
   `workout-routines.schema.json`.
@@ -12,6 +12,7 @@ Adding the evidence-annotated reference routine library.
 - Resource copies in every package, contract tests, CI validation, release
   assets, and documentation.
 - No database, PLAN, TARGET, or converter schema changes.
+- Release: https://github.com/johnarleyburns/free-exercise-db-plusplus/releases/tag/v1.21.0
 
 # Current status — v1.20.0 required setup
 
