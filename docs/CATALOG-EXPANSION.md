@@ -5,7 +5,9 @@ original, vendor-neutral records in `src/catalog_additions.json`. The manifest
 contains canonical IDs, movement patterns, muscle-role annotations, search
 aliases, and the vendor catalogs that demonstrated the exercise. It does not
 copy vendor descriptions, photographs, trademarks, or product-specific
-instructions.
+instructions. The shipped catalog additions carry `images` and
+`imageProvenance` for two reviewed, open-licensed images per exercise; see
+[docs/IMAGE-CREDITS.md](IMAGE-CREDITS.md).
 
 The first expansion was reviewed on 2026-09-05. It adds 54 canonical cable,
 functional-trainer, selectorized, and plate-loaded exercises. In particular,

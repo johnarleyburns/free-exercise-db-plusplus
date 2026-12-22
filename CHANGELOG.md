@@ -1,3 +1,16 @@
+## Unreleased - 2026-12-22
+
+- Add two reviewed open-licensed images for each of the 65 DB++ catalog
+  additions, bringing all 938 exercises to two image paths
+  (`<exerciseId>/0.jpg` and `<exerciseId>/1.jpg`). Source files live under
+  `exercises/`; 62 rows are CC0 1.0 and 3 rows are CC BY-SA 4.0.
+- Record per-exercise image provenance, attribution, license, original asset
+  URLs, modifications, and match-confidence notes in
+  `src/catalog_additions.json` and `docs/IMAGE-CREDITS.md`; no vendor imagery
+  is used.
+- Bump `converterVersion` to 0.9.1. The database schema remains 0.4.0 and
+  existing upstream records, exercise IDs, and annotations are unchanged.
+
 ## 1.21.0 - 2026-12-12
 
 - Add an evidence-annotated reference routine library under

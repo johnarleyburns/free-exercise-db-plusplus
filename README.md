@@ -158,6 +158,21 @@ reviewed catalog of additional cable, functional-trainer, selectorized, and
 plate-loaded exercises, including `Cable_Push_Pull`, plus the annual procedure
 for reviewing current manufacturer catalogs.
 
+## Exercise images
+
+Every one of the 938 exercises now has two image paths in `source.images`
+(`<exerciseId>/0.jpg` and `<exerciseId>/1.jpg`). The 873 upstream records keep
+their upstream paths, resolved under
+`https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/exercises/`.
+The 65 DB++ catalog-addition records commit their two reviewed images under
+`exercises/` in this repository, resolved under
+`https://raw.githubusercontent.com/johnarleyburns/free-exercise-db-plusplus/main/exercises/`.
+
+DB++-owned images are CC0 1.0 Universal or CC BY-SA 4.0. Per-exercise credits,
+license links, original asset URLs, modifications, and match-confidence notes
+are in [docs/IMAGE-CREDITS.md](docs/IMAGE-CREDITS.md). The upstream
+free-exercise-db licensing caveat still applies to the 873 upstream image sets.
+
 DB++ uses one effective-set convention:
 
 | Muscle role | Set credit |

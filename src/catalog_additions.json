@@ -1,6 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "reviewedOn": "2026-11-16",
+  "imageReviewedOn": "2026-12-21",
   "vendorSources": {
     "keiser": "https://resources.keiser.com/functional-trainer-exercises",
     "hammer_strength": "https://configurator.cybexintl.com/?brand=3&entity=HS-MTS-iso-lateral-high-row",
@@ -9,70 +10,2932 @@
     "matrix": "https://www.matrixfitness.com/us/eng/strength"
   },
   "entries": [
-    {"id":"Cable_Push_Pull","name":"Cable Push-Pull","equipment":"cable","force":null,"patterns":["horizontal_press","horizontal_pull"],"direct":["chest","middle_back"],"indirect":["triceps","shoulders","lats","biceps"],"stabilizers":["abdominals","forearms","glutes","hamstrings"],"family":"cable_push_pull","aliases":["Cable Push Pull","Cable Cross Push-Pull","Split-Stance Cable Push-Pull"],"vendors":["keiser"]},
-    {"id":"Standing_Cable_Rotation","name":"Standing Cable Rotation","equipment":"cable","force":null,"patterns":["trunk_rotation"],"direct":["abdominals"],"indirect":[],"stabilizers":["glutes","shoulders"],"family":"trunk_rotation","vendors":["keiser"]},
-    {"id":"Half-Kneeling_Cable_Lift","name":"Half-Kneeling Cable Lift","equipment":"cable","force":"pull","patterns":["trunk_rotation"],"direct":["abdominals"],"indirect":["shoulders"],"stabilizers":["glutes"],"family":"trunk_rotation","vendors":["keiser"]},
-    {"id":"Kneeling_Cable_Chop","name":"Kneeling Cable Chop","equipment":"cable","force":"pull","patterns":["trunk_rotation"],"direct":["abdominals"],"indirect":["shoulders"],"stabilizers":["glutes"],"family":"trunk_rotation","vendors":["keiser"]},
-    {"id":"Cable_High_Pull","name":"Cable High Pull","equipment":"cable","force":"pull","patterns":["upright_row"],"direct":["shoulders","traps"],"indirect":["biceps"],"stabilizers":["forearms"],"family":"high_pull","vendors":["keiser"]},
-    {"id":"Standing_One-Arm_Cable_Row","name":"Standing One-Arm Cable Row","equipment":"cable","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms","abdominals"],"family":"row","aliases":["Standing Single-Arm Cable Row"],"vendors":["keiser"]},
-    {"id":"One-Arm_Bent-Over_Cable_Row","name":"One-Arm Bent-Over Cable Row","equipment":"cable","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms","lower_back","hamstrings"],"family":"row","aliases":["Single-Arm Bent-Over Cable Row"],"vendors":["keiser"]},
-    {"id":"Alternating_Cable_Lat_Pulldown","name":"Alternating Cable Lat Pulldown","equipment":"cable","force":"pull","patterns":["vertical_pull"],"direct":["lats"],"indirect":["biceps","middle_back"],"stabilizers":["forearms","abdominals"],"family":"vertical_pull","vendors":["keiser"]},
-    {"id":"Alternating_Seated_High-to-Low_Cable_Row","name":"Alternating Seated High-to-Low Cable Row","equipment":"cable","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms","abdominals"],"family":"row","vendors":["keiser"]},
-    {"id":"Alternating_Flat-Bench_Cable_Chest_Press","name":"Alternating Flat-Bench Cable Chest Press","equipment":"cable","force":"push","patterns":["horizontal_press"],"direct":["chest"],"indirect":["triceps","shoulders"],"stabilizers":["abdominals"],"family":"horizontal_press","vendors":["keiser"]},
-    {"id":"Alternating_Incline_Cable_Chest_Press","name":"Alternating Incline Cable Chest Press","equipment":"cable","force":"push","patterns":["incline_press"],"direct":["chest","shoulders"],"indirect":["triceps"],"stabilizers":["abdominals"],"family":"horizontal_press","vendors":["keiser"]},
-    {"id":"Standing_Diagonal_Cable_Chest_Press","name":"Standing Diagonal Cable Chest Press","equipment":"cable","force":"push","patterns":["horizontal_press"],"direct":["chest"],"indirect":["triceps","shoulders"],"stabilizers":["abdominals","glutes"],"family":"horizontal_press","vendors":["keiser"]},
-    {"id":"Kneeling_Cable_Shoulder_Press","name":"Kneeling Cable Shoulder Press","equipment":"cable","force":"push","patterns":["vertical_press"],"direct":["shoulders"],"indirect":["triceps"],"stabilizers":["abdominals","glutes"],"family":"shoulder_press","vendors":["keiser"]},
-    {"id":"Cable_Curl-to-Press","name":"Cable Curl-to-Press","equipment":"cable","force":null,"patterns":["elbow_flexion","vertical_press"],"direct":["biceps","shoulders"],"indirect":["triceps"],"stabilizers":["abdominals","forearms"],"family":"shoulder_press","vendors":["keiser"]},
-    {"id":"Cable_Hip_Flexion","name":"Cable Hip Flexion","equipment":"cable","force":"pull","patterns":["hip_flexion"],"direct":["hip_flexors"],"indirect":["abdominals"],"stabilizers":["glutes"],"family":"hip_flexion","vendors":["keiser"]},
-    {"id":"Cable_Hip_Abduction","name":"Cable Hip Abduction","equipment":"cable","force":"pull","patterns":["hip_abduction"],"direct":["abductors"],"indirect":["glutes"],"stabilizers":["abdominals"],"family":"hip_abduction","vendors":["keiser"]},
-    {"id":"Cable_Standing_Leg_Curl","name":"Cable Standing Leg Curl","equipment":"cable","force":"pull","patterns":["knee_flexion"],"direct":["hamstrings"],"indirect":["calves"],"stabilizers":["glutes"],"family":"knee_flexion","vendors":["keiser"]},
-    {"id":"Cable_Hip_Extension","name":"Cable Hip Extension","equipment":"cable","force":"pull","patterns":["hip_extension"],"direct":["glutes"],"indirect":["hamstrings"],"stabilizers":["lower_back"],"family":"hip_extension","vendors":["keiser"]},
-    {"id":"Cable_Squat","name":"Cable Squat","equipment":"cable","force":null,"patterns":["squat"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","lower_back","calves"],"family":"squat","vendors":["keiser"]},
-    {"id":"Cable_Front_Squat","name":"Cable Front Squat","equipment":"cable","force":null,"patterns":["squat"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","lower_back","calves"],"family":"squat","vendors":["keiser"]},
-    {"id":"Cable_Squat-to-Press","name":"Cable Squat-to-Press","equipment":"cable","force":null,"patterns":["push_press"],"direct":["quadriceps","glutes","shoulders","triceps"],"indirect":["hamstrings","calves"],"stabilizers":["abdominals","traps"],"family":"squat","confidence":"medium","vendors":["keiser"]},
-    {"id":"Cable_Forward_Lunge","name":"Cable Forward Lunge","equipment":"cable","force":null,"patterns":["lunge"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","calves"],"family":"lunge","vendors":["keiser"]},
-    {"id":"Cable_Lateral_Lunge","name":"Cable Lateral Lunge","equipment":"cable","force":null,"patterns":["lunge"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","calves"],"family":"lunge","vendors":["keiser"]},
-    {"id":"Cable_Step-Up","name":"Cable Step-Up","equipment":"cable","force":null,"patterns":["step_up"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["calves","hamstrings"],"family":"step_up","vendors":["keiser"]},
-    {"id":"Cable_Crossover_Step-Up","name":"Cable Crossover Step-Up","equipment":"cable","force":null,"patterns":["step_up"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["calves","hamstrings"],"family":"step_up","vendors":["keiser"]},
-    {"id":"Single-Leg_Single-Arm_Cable_Romanian_Deadlift","name":"Single-Leg Single-Arm Cable Romanian Deadlift","equipment":"cable","force":"pull","patterns":["hip_hinge"],"direct":["hamstrings","glutes"],"indirect":[],"stabilizers":["lower_back","forearms","abdominals","calves"],"family":"romanian_deadlift","vendors":["keiser"]},
-    {"id":"Cable_Jump_Slam","name":"Cable Jump Slam","equipment":"cable","force":null,"patterns":["medicine_ball_slam"],"direct":["abdominals","lats"],"indirect":["shoulders"],"stabilizers":["glutes","quadriceps"],"family":"core_stability","volumeEligible":false,"confidence":"medium","vendors":["keiser"]},
-    {"id":"Side_Plank_with_Cable_Row","name":"Side Plank with Cable Row","equipment":"cable","force":"pull","patterns":["anti_extension","horizontal_pull"],"direct":["abdominals","middle_back","lats"],"indirect":["biceps"],"stabilizers":["shoulders","forearms","glutes"],"family":"core_stability","volumeEligible":false,"confidence":"high","vendors":["keiser"]},
-    {"id":"Cable_Alternating_Jackknife","name":"Cable Alternating Jackknife","equipment":"cable","force":null,"patterns":["trunk_flexion"],"direct":["abdominals"],"indirect":["hip_flexors"],"stabilizers":["shoulders"],"family":"core_stability","volumeEligible":false,"confidence":"high","vendors":["keiser"]},
-    {"id":"Cable_Calf-Box_Raise","name":"Cable Calf-Box Raise","equipment":"cable","force":"push","patterns":["plantar_flexion_straight_knee"],"direct":["calves"],"indirect":[],"stabilizers":[],"family":"calf_raise","vendors":["keiser"]},
-    {"id":"Machine_Lat_Pulldown","name":"Machine Lat Pulldown","equipment":"machine","force":"pull","patterns":["vertical_pull"],"direct":["lats"],"indirect":["biceps","middle_back"],"stabilizers":["forearms"],"family":"vertical_pull","vendors":["hammer_strength","precor","life_fitness"]},
-    {"id":"Machine_Seated_Row","name":"Machine Seated Row","equipment":"machine","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms"],"family":"row","aliases":["Selectorized Seated Row"],"vendors":["hammer_strength","precor","life_fitness"]},
-    {"id":"Machine_Low_Row","name":"Machine Low Row","equipment":"machine","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms"],"family":"row","vendors":["hammer_strength","precor","life_fitness"]},
-    {"id":"Machine_High_Row","name":"Machine High Row","equipment":"machine","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms"],"family":"row","aliases":["Iso-Lateral High Row"],"vendors":["hammer_strength","matrix"]},
-    {"id":"Machine_Chest-Supported_Row","name":"Machine Chest-Supported Row","equipment":"machine","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms"],"family":"row","vendors":["hammer_strength"]},
-    {"id":"Machine_Diverging_Row","name":"Machine Diverging Row","equipment":"machine","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms"],"family":"row","aliases":["Independent-Arm Row","DY Row"],"vendors":["hammer_strength","precor"]},
-    {"id":"Machine_Pullover","name":"Machine Pullover","equipment":"machine","force":"pull","patterns":["pullover"],"direct":["lats"],"indirect":["chest"],"stabilizers":["triceps"],"family":"pullover","vendors":["hammer_strength","life_fitness"]},
-    {"id":"Machine_Back_Extension","name":"Machine Back Extension","equipment":"machine","force":"pull","patterns":["trunk_extension"],"direct":["lower_back"],"indirect":["glutes","hamstrings"],"stabilizers":[],"family":"back_extension","vendors":["hammer_strength","precor","cybex"]},
-    {"id":"Machine_Rotary_Torso","name":"Machine Rotary Torso","equipment":"machine","force":null,"patterns":["trunk_rotation"],"direct":["abdominals"],"indirect":[],"stabilizers":[],"family":"torso_rotation","aliases":["Rotary Torso Machine","Torso Rotation Machine"],"vendors":["hammer_strength","precor","life_fitness","matrix"]},
-    {"id":"Machine_Oblique_Crunch","name":"Machine Oblique Crunch","equipment":"machine","force":"pull","patterns":["trunk_flexion","lateral_flexion"],"direct":["abdominals"],"indirect":[],"stabilizers":[],"family":"trunk_flexion","vendors":["hammer_strength"]},
-    {"id":"Machine_Glute_Extension","name":"Machine Glute Extension","equipment":"machine","force":"pull","patterns":["hip_extension"],"direct":["glutes"],"indirect":["hamstrings"],"stabilizers":["lower_back"],"family":"hip_extension","aliases":["Glute Machine"],"vendors":["hammer_strength","precor","cybex"]},
-    {"id":"Machine_Hip_Thrust","name":"Machine Hip Thrust","equipment":"machine","force":"push","patterns":["hip_extension"],"direct":["glutes"],"indirect":["hamstrings"],"stabilizers":["lower_back"],"family":"hip_thrust","aliases":["Glute Drive"],"vendors":["hammer_strength","matrix"]},
-    {"id":"Belt_Squat","name":"Belt Squat","equipment":"machine","force":null,"patterns":["squat"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","calves"],"family":"belt_squat","vendors":["hammer_strength","matrix"]},
-    {"id":"V-Squat","name":"V-Squat","equipment":"machine","force":null,"patterns":["squat"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","lower_back","calves"],"family":"squat","vendors":["hammer_strength"]},
-    {"id":"Pendulum_Squat","name":"Pendulum Squat","equipment":"machine","force":null,"patterns":["squat_quad_bias"],"direct":["quadriceps"],"indirect":["glutes","adductors"],"stabilizers":[],"family":"squat","vendors":["matrix"]},
-    {"id":"Squat_Press_Machine","name":"Machine Squat Press","equipment":"machine","force":"push","patterns":["leg_press"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":[],"family":"leg_press","vendors":["hammer_strength","cybex"]},
-    {"id":"Squat-Lunge_Machine","name":"Machine Squat-Lunge","equipment":"machine","force":null,"patterns":["squat","lunge"],"direct":["quadriceps","glutes"],"indirect":["adductors"],"stabilizers":["hamstrings","calves"],"family":"squat","vendors":["hammer_strength"]},
-    {"id":"Machine_T-Bar_Row","name":"Machine T-Bar Row","equipment":"machine","force":"pull","patterns":["horizontal_pull"],"direct":["middle_back","lats"],"indirect":["biceps","shoulders"],"stabilizers":["forearms","lower_back"],"family":"row","vendors":["hammer_strength"]},
-    {"id":"Machine_Standing_Lateral_Raise","name":"Machine Standing Lateral Raise","equipment":"machine","force":"push","patterns":["shoulder_abduction"],"direct":["shoulders"],"indirect":["traps"],"stabilizers":[],"family":"shoulder_abduction","vendors":["hammer_strength","precor"]},
-    {"id":"Assisted_Dip","name":"Assisted Dip","equipment":"machine","force":"push","patterns":["dip_triceps_bias"],"direct":["triceps","chest"],"indirect":["shoulders"],"stabilizers":[],"family":"dip_triceps_bias","vendors":["hammer_strength","precor","cybex"]},
-    {"id":"Assisted_Chin-Up","name":"Assisted Chin-Up","equipment":"machine","force":"pull","patterns":["vertical_pull"],"direct":["lats"],"indirect":["biceps","middle_back"],"stabilizers":["forearms"],"family":"chin_up","vendors":["hammer_strength","cybex"]},
-    {"id":"Four-Way_Neck_Machine","name":"Four-Way Neck Machine","equipment":"machine","force":null,"patterns":["neck_flexion","neck_extension","neck_lateral_flexion"],"direct":["neck"],"indirect":[],"stabilizers":[],"family":"neck_conditioning","vendors":["hammer_strength"]},
-    {"id":"Machine_Tibialis_Dorsiflexion","name":"Machine Tibialis Dorsiflexion","equipment":"machine","force":"pull","patterns":["dorsiflexion"],"direct":["tibialis"],"indirect":[],"stabilizers":[],"family":"tibialis_raise","vendors":["hammer_strength"]},
-    {"id":"Machine_Horizontal_Calf_Raise","name":"Machine Horizontal Calf Raise","equipment":"machine","force":"push","patterns":["plantar_flexion_straight_knee"],"direct":["calves"],"indirect":[],"stabilizers":[],"family":"calf_raise","vendors":["hammer_strength"]},
-    {"id":"Standing_Toe_Raise","name":"Standing Toe Raise","equipment":"body only","force":"pull","mechanic":"isolation","level":"beginner","patterns":["dorsiflexion"],"direct":["tibialis"],"indirect":[],"stabilizers":[],"family":"tibialis_raise","aliases":["Bodyweight Tibialis Raise","Toe Raise"],"vendors":[],"sourceRefs":["nhs_toe_raise","nhs_strength_balance_toe_raise"],"instructions":["Stand beside a stable support with your heels on the ground.","Lift the forefeet toward the shins without lifting the heels or curling the toes.","Lower the forefeet slowly; keep your body controlled."]},
-    {"id":"Band_Ankle_Dorsiflexion","name":"Band-Resisted Ankle Dorsiflexion","equipment":"bands","force":"pull","mechanic":"isolation","level":"beginner","patterns":["dorsiflexion"],"direct":["tibialis"],"indirect":[],"stabilizers":[],"family":"tibialis_raise","aliases":["Banded Tibialis Raise","Resisted Dorsiflexion"],"vendors":[],"sourceRefs":["aaos_ankle_conditioning"],"instructions":["Sit with your heel supported and anchor a band in front of the foot.","Secure the band across the forefoot so it resists lifting the foot toward the shin.","Pull the forefoot back without moving the knee, then return slowly."]},
-    {"id":"Seated_Tib_Bar_Raise","name":"Seated Tib-Bar Raise","equipment":"other","force":"pull","mechanic":"isolation","level":"beginner","patterns":["dorsiflexion"],"direct":["tibialis"],"indirect":[],"stabilizers":[],"family":"tibialis_raise","aliases":["Tib Bar Raise","Bilateral Tibialis Raise"],"vendors":[],"sourceRefs":["tib_bar_manufacturer"],"instructions":["Sit on a stable bench with your lower legs supported and feet beyond its edge.","Secure both feet in a tib bar loaded within the equipment rating.","Lift the forefeet toward the shins and lower the load under control."]},
-    {"id":"Single-Leg_Tib_Bar_Raise","name":"Single-Leg Tib-Bar Raise","equipment":"other","force":"pull","mechanic":"isolation","level":"beginner","patterns":["dorsiflexion"],"direct":["tibialis"],"indirect":[],"stabilizers":[],"family":"tibialis_raise","aliases":["Unilateral Tibialis Raise","Solo Tib-Bar Raise"],"vendors":[],"sourceRefs":["tib_bar_manufacturer"],"instructions":["Sit with one lower leg supported and its foot beyond the bench edge.","Secure that foot in a unilateral tib bar and choose a controllable load.","Raise the forefoot toward the shin, lower slowly, and repeat on the other side."]},
-    {"id":"Seated_Hip_Flexion","name":"Seated Hip Flexion","equipment":"body only","force":"pull","mechanic":"isolation","level":"beginner","patterns":["hip_flexion"],"direct":["hip_flexors"],"indirect":[],"stabilizers":[],"family":"hip_flexion","aliases":["Seated March"],"vendors":[],"sourceRefs":["osu_iliopsoas_progression","uw_seated_hip_flexion"],"instructions":["Sit upright on a firm seat with both knees bent and feet supported.","Lift one bent knee without leaning the trunk backward or rotating the pelvis.","Lower slowly and alternate sides."]},
-    {"id":"Supine_Short-Lever_Hip_Flexion","name":"Supine Short-Lever Hip Flexion","equipment":"body only","force":"pull","mechanic":"isolation","level":"beginner","patterns":["hip_flexion"],"direct":["hip_flexors"],"indirect":[],"stabilizers":[],"family":"hip_flexion","aliases":["Supine Bent-Knee March"],"vendors":[],"sourceRefs":["osu_iliopsoas_progression"],"instructions":["Lie on your back with knees bent and feet supported.","Keep one knee bent while bringing it toward the torso without rocking the pelvis.","Lower that foot slowly before changing sides."]},
-    {"id":"Standing_Hip_Flexion_Hold","name":"Standing Hip-Flexion Hold","equipment":"body only","force":"pull","mechanic":"isolation","level":"beginner","patterns":["hip_flexion"],"direct":["hip_flexors"],"indirect":[],"stabilizers":[],"family":"hip_flexion","aliases":["Standing Knee-Raise Hold"],"vendors":[],"sourceRefs":["cuh_hip_flexion"],"instructions":["Stand upright beside a stable support.","Raise one bent knee to a comfortable height while keeping the pelvis level.","Hold against gravity without leaning, then lower slowly and change sides."]},
-    {"id":"Resisted_Neck_Rotation_Isometric","name":"Resisted Neck Rotation Isometric","equipment":"body only","force":"pull","mechanic":"isolation","level":"beginner","patterns":["neck_rotation"],"direct":["neck"],"indirect":[],"stabilizers":[],"family":"neck_conditioning","aliases":["Isometric Cervical Rotation","Hand-Resisted Neck Rotation"],"vendors":[],"sourceRefs":["nhs_resisted_neck_rotation"],"instructions":["Sit upright with your head facing forward and place a hand against the side of your face.","Attempt to turn the head gently into the hand while the hand prevents movement.","Release gradually and repeat on the opposite side without forcing the neck."]},
-    {"id":"Band_External_Rotation_90_Abduction","name":"Band External Rotation at 90 Degrees Abduction","equipment":"bands","force":"pull","mechanic":"isolation","level":"beginner","patterns":["shoulder_external_rotation"],"direct":["rotator_cuff"],"indirect":[],"stabilizers":[],"family":"shoulder_rotation","aliases":["90/90 Band External Rotation"],"vendors":[],"sourceRefs":["aaos_rotator_cuff_conditioning"],"instructions":["Anchor a light band in front of you and hold the upper arm at shoulder height with the elbow bent.","Keep the upper arm and elbow level while rotating the forearm upward against resistance.","Return slowly without arching the back or moving the elbow."]},
-    {"id":"Side-Lying_Dumbbell_Internal_Rotation","name":"Side-Lying Dumbbell Internal Rotation","equipment":"dumbbell","force":"pull","mechanic":"isolation","level":"beginner","patterns":["shoulder_internal_rotation"],"direct":["rotator_cuff"],"indirect":[],"stabilizers":[],"family":"shoulder_rotation","aliases":["Lying Dumbbell Internal Rotation"],"vendors":[],"sourceRefs":["aaos_rotator_cuff_conditioning"],"instructions":["Lie on the exercising side with the upper arm beside the torso and elbow bent.","Hold a light dumbbell in the lower hand and rotate the forearm toward the torso while keeping the elbow stationary.","Lower the forearm slowly without rolling the trunk."]},
-    {"id":"Supine_Dumbbell_Shoulder_Rotation","name":"Supine Dumbbell Shoulder Rotation","equipment":"dumbbell","force":"pull","mechanic":"isolation","level":"beginner","patterns":["shoulder_internal_rotation","shoulder_external_rotation"],"direct":["rotator_cuff"],"indirect":[],"stabilizers":[],"family":"shoulder_rotation","aliases":["Supine Internal and External Rotation"],"vendors":[],"sourceRefs":["aaos_rotator_cuff_conditioning"],"instructions":["Lie on your back with the upper arm supported out to the side and elbow bent.","With a light dumbbell, rotate the forearm through a comfortable internal and external rotation arc.","Keep the elbow supported and control both directions without forcing the shoulder."]}
+    {
+      "id": "Cable_Push_Pull",
+      "name": "Cable Push-Pull",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "horizontal_press",
+        "horizontal_pull"
+      ],
+      "direct": [
+        "chest",
+        "middle_back"
+      ],
+      "indirect": [
+        "triceps",
+        "shoulders",
+        "lats",
+        "biceps"
+      ],
+      "stabilizers": [
+        "abdominals",
+        "forearms",
+        "glutes",
+        "hamstrings"
+      ],
+      "family": "cable_push_pull",
+      "aliases": [
+        "Cable Push Pull",
+        "Cable Cross Push-Pull",
+        "Split-Stance Cable Push-Pull"
+      ],
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Push_Pull/0.jpg",
+        "Cable_Push_Pull/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-cable-chest-press/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-cable-chest-press/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Standing cable chest press only; the simultaneous opposite-arm pull of Cable Push-Pull is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Standing_Cable_Rotation",
+      "name": "Standing Cable Rotation",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "trunk_rotation"
+      ],
+      "direct": [
+        "abdominals"
+      ],
+      "indirect": [],
+      "stabilizers": [
+        "glutes",
+        "shoulders"
+      ],
+      "family": "trunk_rotation",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Standing_Cable_Rotation/0.jpg",
+        "Standing_Cable_Rotation/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/horizontal-cable-twist/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/horizontal-cable-twist/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Standing horizontal cable twist/rotation matches the trunk-rotation pattern.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Half-Kneeling_Cable_Lift",
+      "name": "Half-Kneeling Cable Lift",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "trunk_rotation"
+      ],
+      "direct": [
+        "abdominals"
+      ],
+      "indirect": [
+        "shoulders"
+      ],
+      "stabilizers": [
+        "glutes"
+      ],
+      "family": "trunk_rotation",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Half-Kneeling_Cable_Lift/0.jpg",
+        "Half-Kneeling_Cable_Lift/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Free Videos",
+        "sourceType": "CC0 video; two frames extracted",
+        "sourceUrl": "https://github.com/namnq/workout-free-videos",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "namnq/workout-free-videos (CC0 1.0)",
+        "modifications": "Extracted two JPEG frames from the CC0 MP4 with ffmpeg at 0.0s and 6.0s; no crop.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/tall-kneeling-cable-lift.mp4",
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/tall-kneeling-cable-lift.mp4"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Tall-kneeling cable lift; half-kneeling stance is not shown.",
+        "sourceCommit": "91f9739b517f998fb60049ec6e50180154bcb377"
+      }
+    },
+    {
+      "id": "Kneeling_Cable_Chop",
+      "name": "Kneeling Cable Chop",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "trunk_rotation"
+      ],
+      "direct": [
+        "abdominals"
+      ],
+      "indirect": [
+        "shoulders"
+      ],
+      "stabilizers": [
+        "glutes"
+      ],
+      "family": "trunk_rotation",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Kneeling_Cable_Chop/0.jpg",
+        "Kneeling_Cable_Chop/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Free Videos",
+        "sourceType": "CC0 video; two frames extracted",
+        "sourceUrl": "https://github.com/namnq/workout-free-videos",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "namnq/workout-free-videos (CC0 1.0)",
+        "modifications": "Extracted two JPEG frames from the CC0 MP4 with ffmpeg at 0.0s and 4.0s; no crop.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/tall-kneeling-cable-chop.mp4",
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/tall-kneeling-cable-chop.mp4"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Tall-kneeling cable chop; kneeling chop pattern is shown, exact kneeling height may differ.",
+        "sourceCommit": "91f9739b517f998fb60049ec6e50180154bcb377"
+      }
+    },
+    {
+      "id": "Cable_High_Pull",
+      "name": "Cable High Pull",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "upright_row"
+      ],
+      "direct": [
+        "shoulders",
+        "traps"
+      ],
+      "indirect": [
+        "biceps"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "high_pull",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_High_Pull/0.jpg",
+        "Cable_High_Pull/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-upright-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-upright-row/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Cable upright-row illustration; the higher, explosive high-pull finish is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Standing_One-Arm_Cable_Row",
+      "name": "Standing One-Arm Cable Row",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms",
+        "abdominals"
+      ],
+      "family": "row",
+      "aliases": [
+        "Standing Single-Arm Cable Row"
+      ],
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Standing_One-Arm_Cable_Row/0.jpg",
+        "Standing_One-Arm_Cable_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/single-arm-cable-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/single-arm-cable-row/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Standing single-arm cable row.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "One-Arm_Bent-Over_Cable_Row",
+      "name": "One-Arm Bent-Over Cable Row",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms",
+        "lower_back",
+        "hamstrings"
+      ],
+      "family": "row",
+      "aliases": [
+        "Single-Arm Bent-Over Cable Row"
+      ],
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "One-Arm_Bent-Over_Cable_Row/0.jpg",
+        "One-Arm_Bent-Over_Cable_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-row/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "One-arm bent-over row with a dumbbell; body position and rowing pattern match, but cable is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Alternating_Cable_Lat_Pulldown",
+      "name": "Alternating Cable Lat Pulldown",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "vertical_pull"
+      ],
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "middle_back"
+      ],
+      "stabilizers": [
+        "forearms",
+        "abdominals"
+      ],
+      "family": "vertical_pull",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Alternating_Cable_Lat_Pulldown/0.jpg",
+        "Alternating_Cable_Lat_Pulldown/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/close-grip-lat-pulldown/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/close-grip-lat-pulldown/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Cable lat pulldown; alternating arms are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Alternating_Seated_High-to-Low_Cable_Row",
+      "name": "Alternating Seated High-to-Low Cable Row",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms",
+        "abdominals"
+      ],
+      "family": "row",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Alternating_Seated_High-to-Low_Cable_Row/0.jpg",
+        "Alternating_Seated_High-to-Low_Cable_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Free Videos",
+        "sourceType": "CC0 video; two frames extracted",
+        "sourceUrl": "https://github.com/namnq/workout-free-videos",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "namnq/workout-free-videos (CC0 1.0)",
+        "modifications": "Extracted two JPEG frames from the CC0 MP4 with ffmpeg at 0.0s and 3.5s; no crop.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/seated-high-cable-row.mp4",
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/seated-high-cable-row.mp4"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Seated high cable row; alternating arms are not shown.",
+        "sourceCommit": "91f9739b517f998fb60049ec6e50180154bcb377"
+      }
+    },
+    {
+      "id": "Alternating_Flat-Bench_Cable_Chest_Press",
+      "name": "Alternating Flat-Bench Cable Chest Press",
+      "equipment": "cable",
+      "force": "push",
+      "patterns": [
+        "horizontal_press"
+      ],
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "triceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "abdominals"
+      ],
+      "family": "horizontal_press",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Alternating_Flat-Bench_Cable_Chest_Press/0.jpg",
+        "Alternating_Flat-Bench_Cable_Chest_Press/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-chest-press/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-chest-press/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Flat-bench press posture with dumbbells; cable resistance and alternating arms are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Alternating_Incline_Cable_Chest_Press",
+      "name": "Alternating Incline Cable Chest Press",
+      "equipment": "cable",
+      "force": "push",
+      "patterns": [
+        "incline_press"
+      ],
+      "direct": [
+        "chest",
+        "shoulders"
+      ],
+      "indirect": [
+        "triceps"
+      ],
+      "stabilizers": [
+        "abdominals"
+      ],
+      "family": "horizontal_press",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Alternating_Incline_Cable_Chest_Press/0.jpg",
+        "Alternating_Incline_Cable_Chest_Press/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/incline-dumbbell-press/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/incline-dumbbell-press/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Incline press posture with dumbbells; cable resistance and alternating arms are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Standing_Diagonal_Cable_Chest_Press",
+      "name": "Standing Diagonal Cable Chest Press",
+      "equipment": "cable",
+      "force": "push",
+      "patterns": [
+        "horizontal_press"
+      ],
+      "direct": [
+        "chest"
+      ],
+      "indirect": [
+        "triceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "abdominals",
+        "glutes"
+      ],
+      "family": "horizontal_press",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Standing_Diagonal_Cable_Chest_Press/0.jpg",
+        "Standing_Diagonal_Cable_Chest_Press/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-cable-chest-press/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-cable-chest-press/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Standing cable chest press; the diagonal press path is not explicitly marked.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Kneeling_Cable_Shoulder_Press",
+      "name": "Kneeling Cable Shoulder Press",
+      "equipment": "cable",
+      "force": "push",
+      "patterns": [
+        "vertical_press"
+      ],
+      "direct": [
+        "shoulders"
+      ],
+      "indirect": [
+        "triceps"
+      ],
+      "stabilizers": [
+        "abdominals",
+        "glutes"
+      ],
+      "family": "shoulder_press",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Kneeling_Cable_Shoulder_Press/0.jpg",
+        "Kneeling_Cable_Shoulder_Press/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-shoulder-press/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-shoulder-press/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Seated dumbbell overhead press; cable resistance and kneeling position are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Curl-to-Press",
+      "name": "Cable Curl-to-Press",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "elbow_flexion",
+        "vertical_press"
+      ],
+      "direct": [
+        "biceps",
+        "shoulders"
+      ],
+      "indirect": [
+        "triceps"
+      ],
+      "stabilizers": [
+        "abdominals",
+        "forearms"
+      ],
+      "family": "shoulder_press",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Curl-to-Press/0.jpg",
+        "Cable_Curl-to-Press/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-curl/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-curl/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Cable curl phase only; the overhead press phase is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Hip_Flexion",
+      "name": "Cable Hip Flexion",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "hip_flexion"
+      ],
+      "direct": [
+        "hip_flexors"
+      ],
+      "indirect": [
+        "abdominals"
+      ],
+      "stabilizers": [
+        "glutes"
+      ],
+      "family": "hip_flexion",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Hip_Flexion/0.jpg",
+        "Cable_Hip_Flexion/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/marching-in-place/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/marching-in-place/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Standing bodyweight hip flexion/march; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Hip_Abduction",
+      "name": "Cable Hip Abduction",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "hip_abduction"
+      ],
+      "direct": [
+        "abductors"
+      ],
+      "indirect": [
+        "glutes"
+      ],
+      "stabilizers": [
+        "abdominals"
+      ],
+      "family": "hip_abduction",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Hip_Abduction/0.jpg",
+        "Cable_Hip_Abduction/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-cable-hip-abduction/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-cable-hip-abduction/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Standing cable hip abduction.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Standing_Leg_Curl",
+      "name": "Cable Standing Leg Curl",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "knee_flexion"
+      ],
+      "direct": [
+        "hamstrings"
+      ],
+      "indirect": [
+        "calves"
+      ],
+      "stabilizers": [
+        "glutes"
+      ],
+      "family": "knee_flexion",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Standing_Leg_Curl/0.jpg",
+        "Cable_Standing_Leg_Curl/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-leg-curl-machine/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-leg-curl-machine/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Standing leg-curl machine; cable cuff variant is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Hip_Extension",
+      "name": "Cable Hip Extension",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "hip_extension"
+      ],
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "stabilizers": [
+        "lower_back"
+      ],
+      "family": "hip_extension",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Hip_Extension/0.jpg",
+        "Cable_Hip_Extension/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-kickback/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-kickback/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Cable glute kickback / hip extension pattern.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Squat",
+      "name": "Cable Squat",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "squat"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "lower_back",
+        "calves"
+      ],
+      "family": "squat",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Squat/0.jpg",
+        "Cable_Squat/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-squat/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-squat/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Band-resisted squat; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Front_Squat",
+      "name": "Cable Front Squat",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "squat"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "lower_back",
+        "calves"
+      ],
+      "family": "squat",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Front_Squat/0.jpg",
+        "Cable_Front_Squat/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/front-squat/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/front-squat/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Barbell front-squat posture; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Squat-to-Press",
+      "name": "Cable Squat-to-Press",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "push_press"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes",
+        "shoulders",
+        "triceps"
+      ],
+      "indirect": [
+        "hamstrings",
+        "calves"
+      ],
+      "stabilizers": [
+        "abdominals",
+        "traps"
+      ],
+      "family": "squat",
+      "confidence": "medium",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Squat-to-Press/0.jpg",
+        "Cable_Squat-to-Press/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-thruster/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-thruster/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Dumbbell squat-to-press (thruster); cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Forward_Lunge",
+      "name": "Cable Forward Lunge",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "lunge"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "calves"
+      ],
+      "family": "lunge",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Forward_Lunge/0.jpg",
+        "Cable_Forward_Lunge/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-lunge/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-lunge/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Loaded forward lunge with dumbbells; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Lateral_Lunge",
+      "name": "Cable Lateral Lunge",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "lunge"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "calves"
+      ],
+      "family": "lunge",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Lateral_Lunge/0.jpg",
+        "Cable_Lateral_Lunge/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/lateral-lunge/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/lateral-lunge/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Bodyweight lateral lunge; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Step-Up",
+      "name": "Cable Step-Up",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "step_up"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "calves",
+        "hamstrings"
+      ],
+      "family": "step_up",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Step-Up/0.jpg",
+        "Cable_Step-Up/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-step-up/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-step-up/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Loaded step-up with dumbbells; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Crossover_Step-Up",
+      "name": "Cable Crossover Step-Up",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "step_up"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "calves",
+        "hamstrings"
+      ],
+      "family": "step_up",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Crossover_Step-Up/0.jpg",
+        "Cable_Crossover_Step-Up/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/lateral-step-up/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/lateral-step-up/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Lateral step-up; diagonal crossover path and cable resistance are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Single-Leg_Single-Arm_Cable_Romanian_Deadlift",
+      "name": "Single-Leg Single-Arm Cable Romanian Deadlift",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "hip_hinge"
+      ],
+      "direct": [
+        "hamstrings",
+        "glutes"
+      ],
+      "indirect": [],
+      "stabilizers": [
+        "lower_back",
+        "forearms",
+        "abdominals",
+        "calves"
+      ],
+      "family": "romanian_deadlift",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Single-Leg_Single-Arm_Cable_Romanian_Deadlift/0.jpg",
+        "Single-Leg_Single-Arm_Cable_Romanian_Deadlift/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/single-leg-romanian-deadlift/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/single-leg-romanian-deadlift/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Single-leg Romanian deadlift with dumbbell; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Jump_Slam",
+      "name": "Cable Jump Slam",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "medicine_ball_slam"
+      ],
+      "direct": [
+        "abdominals",
+        "lats"
+      ],
+      "indirect": [
+        "shoulders"
+      ],
+      "stabilizers": [
+        "glutes",
+        "quadriceps"
+      ],
+      "family": "core_stability",
+      "volumeEligible": false,
+      "confidence": "medium",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Jump_Slam/0.jpg",
+        "Cable_Jump_Slam/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/medicine-ball-slam/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/medicine-ball-slam/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Medicine-ball slam; cable resistance is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Side_Plank_with_Cable_Row",
+      "name": "Side Plank with Cable Row",
+      "equipment": "cable",
+      "force": "pull",
+      "patterns": [
+        "anti_extension",
+        "horizontal_pull"
+      ],
+      "direct": [
+        "abdominals",
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps"
+      ],
+      "stabilizers": [
+        "shoulders",
+        "forearms",
+        "glutes"
+      ],
+      "family": "core_stability",
+      "volumeEligible": false,
+      "confidence": "high",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Side_Plank_with_Cable_Row/0.jpg",
+        "Side_Plank_with_Cable_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/renegade-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/renegade-row/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "High-plank dumbbell row (renegade row); side-plank position and cable resistance are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Alternating_Jackknife",
+      "name": "Cable Alternating Jackknife",
+      "equipment": "cable",
+      "force": null,
+      "patterns": [
+        "trunk_flexion"
+      ],
+      "direct": [
+        "abdominals"
+      ],
+      "indirect": [
+        "hip_flexors"
+      ],
+      "stabilizers": [
+        "shoulders"
+      ],
+      "family": "core_stability",
+      "volumeEligible": false,
+      "confidence": "high",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Alternating_Jackknife/0.jpg",
+        "Cable_Alternating_Jackknife/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-crunch/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-crunch/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Kneeling cable crunch; alternating jackknife pattern is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Cable_Calf-Box_Raise",
+      "name": "Cable Calf-Box Raise",
+      "equipment": "cable",
+      "force": "push",
+      "patterns": [
+        "plantar_flexion_straight_knee"
+      ],
+      "direct": [
+        "calves"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "calf_raise",
+      "vendors": [
+        "keiser"
+      ],
+      "images": [
+        "Cable_Calf-Box_Raise/0.jpg",
+        "Cable_Calf-Box_Raise/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-calf-raise/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dumbbell-calf-raise/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Loaded calf raise on a step with dumbbells; cable/box setup is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Lat_Pulldown",
+      "name": "Machine Lat Pulldown",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "vertical_pull"
+      ],
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "middle_back"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "vertical_pull",
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "life_fitness"
+      ],
+      "images": [
+        "Machine_Lat_Pulldown/0.jpg",
+        "Machine_Lat_Pulldown/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/lat-pulldown/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/lat-pulldown/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Lat-pulldown cable machine; selectorized machine geometry may differ.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Seated_Row",
+      "name": "Machine Seated Row",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "row",
+      "aliases": [
+        "Selectorized Seated Row"
+      ],
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "life_fitness"
+      ],
+      "images": [
+        "Machine_Seated_Row/0.jpg",
+        "Machine_Seated_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-row/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Seated machine row.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Low_Row",
+      "name": "Machine Low Row",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "row",
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "life_fitness"
+      ],
+      "images": [
+        "Machine_Low_Row/0.jpg",
+        "Machine_Low_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/seated-cable-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/seated-cable-row/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Seated low cable row; selectorized vs cable-stack equipment may differ.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_High_Row",
+      "name": "Machine High Row",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "row",
+      "aliases": [
+        "Iso-Lateral High Row"
+      ],
+      "vendors": [
+        "hammer_strength",
+        "matrix"
+      ],
+      "images": [
+        "Machine_High_Row/0.jpg",
+        "Machine_High_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-high-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-high-row/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Machine high row.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Chest-Supported_Row",
+      "name": "Machine Chest-Supported Row",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "row",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Machine_Chest-Supported_Row/0.jpg",
+        "Machine_Chest-Supported_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Guide — Exercise Illustrations",
+        "sourceType": "CC BY-SA 4.0 start/end line illustration",
+        "sourceUrl": "https://github.com/bryllim/workout-guide",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Bryl Lim (https://bryllim.com), Workout Guide visual assets, CC BY-SA 4.0.",
+        "modifications": "Selected frames 1 and 3; flattened white line art from transparent PNG onto dark #202020 background; converted to JPEG.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/chest-supported-row/frame-1.png",
+          "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/chest-supported-row/frame-3.png"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Chest-supported machine row line illustration.",
+        "sourceCommit": "aac599224bb9780305239607ef98540b7e0ce389"
+      }
+    },
+    {
+      "id": "Machine_Diverging_Row",
+      "name": "Machine Diverging Row",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "row",
+      "aliases": [
+        "Independent-Arm Row",
+        "DY Row"
+      ],
+      "vendors": [
+        "hammer_strength",
+        "precor"
+      ],
+      "images": [
+        "Machine_Diverging_Row/0.jpg",
+        "Machine_Diverging_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Free Videos",
+        "sourceType": "CC0 video; two frames extracted",
+        "sourceUrl": "https://github.com/namnq/workout-free-videos",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "namnq/workout-free-videos (CC0 1.0)",
+        "modifications": "Extracted two JPEG frames from the CC0 MP4 with ffmpeg at 0.0s and 2.3s; no crop.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/machine-row.mp4",
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/machine-row.mp4"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Seated machine row; independent/diverging arm path is not shown.",
+        "sourceCommit": "91f9739b517f998fb60049ec6e50180154bcb377"
+      }
+    },
+    {
+      "id": "Machine_Pullover",
+      "name": "Machine Pullover",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "pullover"
+      ],
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "chest"
+      ],
+      "stabilizers": [
+        "triceps"
+      ],
+      "family": "pullover",
+      "vendors": [
+        "hammer_strength",
+        "life_fitness"
+      ],
+      "images": [
+        "Machine_Pullover/0.jpg",
+        "Machine_Pullover/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-pullover/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-pullover/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Machine pullover.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Back_Extension",
+      "name": "Machine Back Extension",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "trunk_extension"
+      ],
+      "direct": [
+        "lower_back"
+      ],
+      "indirect": [
+        "glutes",
+        "hamstrings"
+      ],
+      "stabilizers": [],
+      "family": "back_extension",
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "cybex"
+      ],
+      "images": [
+        "Machine_Back_Extension/0.jpg",
+        "Machine_Back_Extension/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Free Videos",
+        "sourceType": "CC0 video; two frames extracted",
+        "sourceUrl": "https://github.com/namnq/workout-free-videos",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "namnq/workout-free-videos (CC0 1.0)",
+        "modifications": "Extracted two JPEG frames from the CC0 MP4 with ffmpeg at 0.0s and 3.5s; no crop.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/hyperextension.mp4",
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/hyperextension.mp4"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Machine back-extension / hyperextension bench; exact machine type may differ.",
+        "sourceCommit": "91f9739b517f998fb60049ec6e50180154bcb377"
+      }
+    },
+    {
+      "id": "Machine_Rotary_Torso",
+      "name": "Machine Rotary Torso",
+      "equipment": "machine",
+      "force": null,
+      "patterns": [
+        "trunk_rotation"
+      ],
+      "direct": [
+        "abdominals"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "torso_rotation",
+      "aliases": [
+        "Rotary Torso Machine",
+        "Torso Rotation Machine"
+      ],
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "life_fitness",
+        "matrix"
+      ],
+      "images": [
+        "Machine_Rotary_Torso/0.jpg",
+        "Machine_Rotary_Torso/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-twister/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-twister/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Standing rotary twister machine; seated rotary-torso variant is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Oblique_Crunch",
+      "name": "Machine Oblique Crunch",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "trunk_flexion",
+        "lateral_flexion"
+      ],
+      "direct": [
+        "abdominals"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "trunk_flexion",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Machine_Oblique_Crunch/0.jpg",
+        "Machine_Oblique_Crunch/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-abdominal-crunch/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-abdominal-crunch/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Machine abdominal crunch; oblique-specific path is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Glute_Extension",
+      "name": "Machine Glute Extension",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "hip_extension"
+      ],
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "stabilizers": [
+        "lower_back"
+      ],
+      "family": "hip_extension",
+      "aliases": [
+        "Glute Machine"
+      ],
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "cybex"
+      ],
+      "images": [
+        "Machine_Glute_Extension/0.jpg",
+        "Machine_Glute_Extension/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-glute-kickback/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-glute-kickback/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Machine glute kickback / glute extension.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Hip_Thrust",
+      "name": "Machine Hip Thrust",
+      "equipment": "machine",
+      "force": "push",
+      "patterns": [
+        "hip_extension"
+      ],
+      "direct": [
+        "glutes"
+      ],
+      "indirect": [
+        "hamstrings"
+      ],
+      "stabilizers": [
+        "lower_back"
+      ],
+      "family": "hip_thrust",
+      "aliases": [
+        "Glute Drive"
+      ],
+      "vendors": [
+        "hammer_strength",
+        "matrix"
+      ],
+      "images": [
+        "Machine_Hip_Thrust/0.jpg",
+        "Machine_Hip_Thrust/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/hip-thrust-machine/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/hip-thrust-machine/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Machine hip thrust.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Belt_Squat",
+      "name": "Belt Squat",
+      "equipment": "machine",
+      "force": null,
+      "patterns": [
+        "squat"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "calves"
+      ],
+      "family": "belt_squat",
+      "vendors": [
+        "hammer_strength",
+        "matrix"
+      ],
+      "images": [
+        "Belt_Squat/0.jpg",
+        "Belt_Squat/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/belt-squat/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/belt-squat/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Belt squat machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "V-Squat",
+      "name": "V-Squat",
+      "equipment": "machine",
+      "force": null,
+      "patterns": [
+        "squat"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "lower_back",
+        "calves"
+      ],
+      "family": "squat",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "V-Squat/0.jpg",
+        "V-Squat/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/v-squat/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/v-squat/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "V-squat machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Pendulum_Squat",
+      "name": "Pendulum Squat",
+      "equipment": "machine",
+      "force": null,
+      "patterns": [
+        "squat_quad_bias"
+      ],
+      "direct": [
+        "quadriceps"
+      ],
+      "indirect": [
+        "glutes",
+        "adductors"
+      ],
+      "stabilizers": [],
+      "family": "squat",
+      "vendors": [
+        "matrix"
+      ],
+      "images": [
+        "Pendulum_Squat/0.jpg",
+        "Pendulum_Squat/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/pendulum-squat/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/pendulum-squat/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Pendulum squat machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Squat_Press_Machine",
+      "name": "Machine Squat Press",
+      "equipment": "machine",
+      "force": "push",
+      "patterns": [
+        "leg_press"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [],
+      "family": "leg_press",
+      "vendors": [
+        "hammer_strength",
+        "cybex"
+      ],
+      "images": [
+        "Squat_Press_Machine/0.jpg",
+        "Squat_Press_Machine/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/leg-press/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/leg-press/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Leg-press / squat-press machine; exact sled geometry may differ.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Squat-Lunge_Machine",
+      "name": "Machine Squat-Lunge",
+      "equipment": "machine",
+      "force": null,
+      "patterns": [
+        "squat",
+        "lunge"
+      ],
+      "direct": [
+        "quadriceps",
+        "glutes"
+      ],
+      "indirect": [
+        "adductors"
+      ],
+      "stabilizers": [
+        "hamstrings",
+        "calves"
+      ],
+      "family": "squat",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Squat-Lunge_Machine/0.jpg",
+        "Squat-Lunge_Machine/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/smith-machine-lunge/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/smith-machine-lunge/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Smith-machine lunge; selectorized squat-lunge machine is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_T-Bar_Row",
+      "name": "Machine T-Bar Row",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "horizontal_pull"
+      ],
+      "direct": [
+        "middle_back",
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "shoulders"
+      ],
+      "stabilizers": [
+        "forearms",
+        "lower_back"
+      ],
+      "family": "row",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Machine_T-Bar_Row/0.jpg",
+        "Machine_T-Bar_Row/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/chest-supported-t-bar-row/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/chest-supported-t-bar-row/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Chest-supported T-bar row machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Standing_Lateral_Raise",
+      "name": "Machine Standing Lateral Raise",
+      "equipment": "machine",
+      "force": "push",
+      "patterns": [
+        "shoulder_abduction"
+      ],
+      "direct": [
+        "shoulders"
+      ],
+      "indirect": [
+        "traps"
+      ],
+      "stabilizers": [],
+      "family": "shoulder_abduction",
+      "vendors": [
+        "hammer_strength",
+        "precor"
+      ],
+      "images": [
+        "Machine_Standing_Lateral_Raise/0.jpg",
+        "Machine_Standing_Lateral_Raise/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-lateral-raise/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/machine-lateral-raise/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Machine lateral raise; seated vs standing machine is not distinguished.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Assisted_Dip",
+      "name": "Assisted Dip",
+      "equipment": "machine",
+      "force": "push",
+      "patterns": [
+        "dip_triceps_bias"
+      ],
+      "direct": [
+        "triceps",
+        "chest"
+      ],
+      "indirect": [
+        "shoulders"
+      ],
+      "stabilizers": [],
+      "family": "dip_triceps_bias",
+      "vendors": [
+        "hammer_strength",
+        "precor",
+        "cybex"
+      ],
+      "images": [
+        "Assisted_Dip/0.jpg",
+        "Assisted_Dip/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/assisted-dip-machine/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/assisted-dip-machine/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Assisted dip machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Assisted_Chin-Up",
+      "name": "Assisted Chin-Up",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "vertical_pull"
+      ],
+      "direct": [
+        "lats"
+      ],
+      "indirect": [
+        "biceps",
+        "middle_back"
+      ],
+      "stabilizers": [
+        "forearms"
+      ],
+      "family": "chin_up",
+      "vendors": [
+        "hammer_strength",
+        "cybex"
+      ],
+      "images": [
+        "Assisted_Chin-Up/0.jpg",
+        "Assisted_Chin-Up/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Guide — Exercise Illustrations",
+        "sourceType": "CC BY-SA 4.0 start/end line illustration",
+        "sourceUrl": "https://github.com/bryllim/workout-guide",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "Bryl Lim (https://bryllim.com), Workout Guide visual assets, CC BY-SA 4.0.",
+        "modifications": "Selected frames 1 and 3; flattened white line art from transparent PNG onto dark #202020 background; converted to JPEG.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/assisted-chin-up/frame-1.png",
+          "https://raw.githubusercontent.com/bryllim/workout-guide/aac599224bb9780305239607ef98540b7e0ce389/packages/workout-guide/assets/assisted-chin-up/frame-3.png"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Assisted chin-up line illustration.",
+        "sourceCommit": "aac599224bb9780305239607ef98540b7e0ce389"
+      }
+    },
+    {
+      "id": "Four-Way_Neck_Machine",
+      "name": "Four-Way Neck Machine",
+      "equipment": "machine",
+      "force": null,
+      "patterns": [
+        "neck_flexion",
+        "neck_extension",
+        "neck_lateral_flexion"
+      ],
+      "direct": [
+        "neck"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "neck_conditioning",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Four-Way_Neck_Machine/0.jpg",
+        "Four-Way_Neck_Machine/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/neck-flexion/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/neck-flexion/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Bodyweight neck flexion only; four-way neck machine and other directions are not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Tibialis_Dorsiflexion",
+      "name": "Machine Tibialis Dorsiflexion",
+      "equipment": "machine",
+      "force": "pull",
+      "patterns": [
+        "dorsiflexion"
+      ],
+      "direct": [
+        "tibialis"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "tibialis_raise",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Machine_Tibialis_Dorsiflexion/0.jpg",
+        "Machine_Tibialis_Dorsiflexion/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/tibialis-raise-machine/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/tibialis-raise-machine/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Seated tibialis-raise machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Machine_Horizontal_Calf_Raise",
+      "name": "Machine Horizontal Calf Raise",
+      "equipment": "machine",
+      "force": "push",
+      "patterns": [
+        "plantar_flexion_straight_knee"
+      ],
+      "direct": [
+        "calves"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "calf_raise",
+      "vendors": [
+        "hammer_strength"
+      ],
+      "images": [
+        "Machine_Horizontal_Calf_Raise/0.jpg",
+        "Machine_Horizontal_Calf_Raise/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/seated-calf-raise-machine/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/seated-calf-raise-machine/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Seated horizontal calf-raise machine.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Standing_Toe_Raise",
+      "name": "Standing Toe Raise",
+      "equipment": "body only",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "dorsiflexion"
+      ],
+      "direct": [
+        "tibialis"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "tibialis_raise",
+      "aliases": [
+        "Bodyweight Tibialis Raise",
+        "Toe Raise"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "nhs_toe_raise",
+        "nhs_strength_balance_toe_raise"
+      ],
+      "instructions": [
+        "Stand beside a stable support with your heels on the ground.",
+        "Lift the forefeet toward the shins without lifting the heels or curling the toes.",
+        "Lower the forefeet slowly; keep your body controlled."
+      ],
+      "images": [
+        "Standing_Toe_Raise/0.jpg",
+        "Standing_Toe_Raise/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/wall-tibialis-raise/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/wall-tibialis-raise/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Wall-supported standing tibialis/toe raise (bodyweight).",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Band_Ankle_Dorsiflexion",
+      "name": "Band-Resisted Ankle Dorsiflexion",
+      "equipment": "bands",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "dorsiflexion"
+      ],
+      "direct": [
+        "tibialis"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "tibialis_raise",
+      "aliases": [
+        "Banded Tibialis Raise",
+        "Resisted Dorsiflexion"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "aaos_ankle_conditioning"
+      ],
+      "instructions": [
+        "Sit with your heel supported and anchor a band in front of the foot.",
+        "Secure the band across the forefoot so it resists lifting the foot toward the shin.",
+        "Pull the forefoot back without moving the knee, then return slowly."
+      ],
+      "images": [
+        "Band_Ankle_Dorsiflexion/0.jpg",
+        "Band_Ankle_Dorsiflexion/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-ankle-dorsiflexion/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-ankle-dorsiflexion/end.webp"
+        ],
+        "matchLevel": "exact",
+        "matchNote": "Band-resisted ankle dorsiflexion.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Seated_Tib_Bar_Raise",
+      "name": "Seated Tib-Bar Raise",
+      "equipment": "other",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "dorsiflexion"
+      ],
+      "direct": [
+        "tibialis"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "tibialis_raise",
+      "aliases": [
+        "Tib Bar Raise",
+        "Bilateral Tibialis Raise"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "tib_bar_manufacturer"
+      ],
+      "instructions": [
+        "Sit on a stable bench with your lower legs supported and feet beyond its edge.",
+        "Secure both feet in a tib bar loaded within the equipment rating.",
+        "Lift the forefeet toward the shins and lower the load under control."
+      ],
+      "images": [
+        "Seated_Tib_Bar_Raise/0.jpg",
+        "Seated_Tib_Bar_Raise/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Workout Free Videos",
+        "sourceType": "CC0 video; two frames extracted",
+        "sourceUrl": "https://github.com/namnq/workout-free-videos",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "namnq/workout-free-videos (CC0 1.0)",
+        "modifications": "Extracted two JPEG frames from the CC0 MP4 with ffmpeg at 0.0s and 1.9s; no crop.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/45-degree-toe-raise.mp4",
+          "https://raw.githubusercontent.com/namnq/workout-free-videos/91f9739b517f998fb60049ec6e50180154bcb377/media/video/45-degree-toe-raise.mp4"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Seated 45-degree toe-raise machine; a stand-alone tib bar is not shown.",
+        "sourceCommit": "91f9739b517f998fb60049ec6e50180154bcb377"
+      }
+    },
+    {
+      "id": "Single-Leg_Tib_Bar_Raise",
+      "name": "Single-Leg Tib-Bar Raise",
+      "equipment": "other",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "dorsiflexion"
+      ],
+      "direct": [
+        "tibialis"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "tibialis_raise",
+      "aliases": [
+        "Unilateral Tibialis Raise",
+        "Solo Tib-Bar Raise"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "tib_bar_manufacturer"
+      ],
+      "instructions": [
+        "Sit with one lower leg supported and its foot beyond the bench edge.",
+        "Secure that foot in a unilateral tib bar and choose a controllable load.",
+        "Raise the forefoot toward the shin, lower slowly, and repeat on the other side."
+      ],
+      "images": [
+        "Single-Leg_Tib_Bar_Raise/0.jpg",
+        "Single-Leg_Tib_Bar_Raise/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-ankle-dorsiflexion/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-ankle-dorsiflexion/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Band-resisted dorsiflexion; single-leg tib bar is not shown (same joint action).",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Seated_Hip_Flexion",
+      "name": "Seated Hip Flexion",
+      "equipment": "body only",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "hip_flexion"
+      ],
+      "direct": [
+        "hip_flexors"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "hip_flexion",
+      "aliases": [
+        "Seated March"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "osu_iliopsoas_progression",
+        "uw_seated_hip_flexion"
+      ],
+      "instructions": [
+        "Sit upright on a firm seat with both knees bent and feet supported.",
+        "Lift one bent knee without leaning the trunk backward or rotating the pelvis.",
+        "Lower slowly and alternate sides."
+      ],
+      "images": [
+        "Seated_Hip_Flexion/0.jpg",
+        "Seated_Hip_Flexion/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/seated-knee-tuck/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/seated-knee-tuck/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Seated bodyweight knee tuck; upright seated march is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Supine_Short-Lever_Hip_Flexion",
+      "name": "Supine Short-Lever Hip Flexion",
+      "equipment": "body only",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "hip_flexion"
+      ],
+      "direct": [
+        "hip_flexors"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "hip_flexion",
+      "aliases": [
+        "Supine Bent-Knee March"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "osu_iliopsoas_progression"
+      ],
+      "instructions": [
+        "Lie on your back with knees bent and feet supported.",
+        "Keep one knee bent while bringing it toward the torso without rocking the pelvis.",
+        "Lower that foot slowly before changing sides."
+      ],
+      "images": [
+        "Supine_Short-Lever_Hip_Flexion/0.jpg",
+        "Supine_Short-Lever_Hip_Flexion/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dead-bug/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/dead-bug/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Supine dead-bug; short-lever march is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Standing_Hip_Flexion_Hold",
+      "name": "Standing Hip-Flexion Hold",
+      "equipment": "body only",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "hip_flexion"
+      ],
+      "direct": [
+        "hip_flexors"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "hip_flexion",
+      "aliases": [
+        "Standing Knee-Raise Hold"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "cuh_hip_flexion"
+      ],
+      "instructions": [
+        "Stand upright beside a stable support.",
+        "Raise one bent knee to a comfortable height while keeping the pelvis level.",
+        "Hold against gravity without leaning, then lower slowly and change sides."
+      ],
+      "images": [
+        "Standing_Hip_Flexion_Hold/0.jpg",
+        "Standing_Hip_Flexion_Hold/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-knee-drive/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/standing-knee-drive/end.webp"
+        ],
+        "matchLevel": "close",
+        "matchNote": "Standing knee drive; the isometric hold is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Resisted_Neck_Rotation_Isometric",
+      "name": "Resisted Neck Rotation Isometric",
+      "equipment": "body only",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "neck_rotation"
+      ],
+      "direct": [
+        "neck"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "neck_conditioning",
+      "aliases": [
+        "Isometric Cervical Rotation",
+        "Hand-Resisted Neck Rotation"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "nhs_resisted_neck_rotation"
+      ],
+      "instructions": [
+        "Sit upright with your head facing forward and place a hand against the side of your face.",
+        "Attempt to turn the head gently into the hand while the hand prevents movement.",
+        "Release gradually and repeat on the opposite side without forcing the neck."
+      ],
+      "images": [
+        "Resisted_Neck_Rotation_Isometric/0.jpg",
+        "Resisted_Neck_Rotation_Isometric/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "wger.de — Head turns (exercise 1007)",
+        "sourceType": "CC BY-SA 4.0 two-panel line drawing (split into two frames)",
+        "sourceUrl": "https://wger.de/en/exercise/1007/view/",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "credit": "wger.de exercise 1007 \"Head turns\"; author not listed in wger API metadata.",
+        "modifications": "Split the original two-panel drawing into left and right panels; converted to JPEG; preserved white background.",
+        "originalAssetUrls": [
+          "https://wger.de/media/exercise-images/1007/757846d3-78e4-4068-bbca-62e567372c94.png",
+          "https://wger.de/media/exercise-images/1007/757846d3-78e4-4068-bbca-62e567372c94.png"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Head-turn range-of-motion drawing, not hand-resisted isometric; split from a two-panel image."
+      }
+    },
+    {
+      "id": "Band_External_Rotation_90_Abduction",
+      "name": "Band External Rotation at 90 Degrees Abduction",
+      "equipment": "bands",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "shoulder_external_rotation"
+      ],
+      "direct": [
+        "rotator_cuff"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "shoulder_rotation",
+      "aliases": [
+        "90/90 Band External Rotation"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "aaos_rotator_cuff_conditioning"
+      ],
+      "instructions": [
+        "Anchor a light band in front of you and hold the upper arm at shoulder height with the elbow bent.",
+        "Keep the upper arm and elbow level while rotating the forearm upward against resistance.",
+        "Return slowly without arching the back or moving the elbow."
+      ],
+      "images": [
+        "Band_External_Rotation_90_Abduction/0.jpg",
+        "Band_External_Rotation_90_Abduction/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-external-rotation/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-external-rotation/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Band external rotation with elbow bent; arm is at the side rather than 90-degree abduction.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Side-Lying_Dumbbell_Internal_Rotation",
+      "name": "Side-Lying Dumbbell Internal Rotation",
+      "equipment": "dumbbell",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "shoulder_internal_rotation"
+      ],
+      "direct": [
+        "rotator_cuff"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "shoulder_rotation",
+      "aliases": [
+        "Lying Dumbbell Internal Rotation"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "aaos_rotator_cuff_conditioning"
+      ],
+      "instructions": [
+        "Lie on the exercising side with the upper arm beside the torso and elbow bent.",
+        "Hold a light dumbbell in the lower hand and rotate the forearm toward the torso while keeping the elbow stationary.",
+        "Lower the forearm slowly without rolling the trunk."
+      ],
+      "images": [
+        "Side-Lying_Dumbbell_Internal_Rotation/0.jpg",
+        "Side-Lying_Dumbbell_Internal_Rotation/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-internal-rotation/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/band-internal-rotation/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Standing band internal rotation; side-lying dumbbell version is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    },
+    {
+      "id": "Supine_Dumbbell_Shoulder_Rotation",
+      "name": "Supine Dumbbell Shoulder Rotation",
+      "equipment": "dumbbell",
+      "force": "pull",
+      "mechanic": "isolation",
+      "level": "beginner",
+      "patterns": [
+        "shoulder_internal_rotation",
+        "shoulder_external_rotation"
+      ],
+      "direct": [
+        "rotator_cuff"
+      ],
+      "indirect": [],
+      "stabilizers": [],
+      "family": "shoulder_rotation",
+      "aliases": [
+        "Supine Internal and External Rotation"
+      ],
+      "vendors": [],
+      "sourceRefs": [
+        "aaos_rotator_cuff_conditioning"
+      ],
+      "instructions": [
+        "Lie on your back with the upper arm supported out to the side and elbow bent.",
+        "With a light dumbbell, rotate the forearm through a comfortable internal and external rotation arc.",
+        "Keep the elbow supported and control both directions without forcing the shoulder."
+      ],
+      "images": [
+        "Supine_Dumbbell_Shoulder_Rotation/0.jpg",
+        "Supine_Dumbbell_Shoulder_Rotation/1.jpg"
+      ],
+      "imageProvenance": {
+        "source": "Open Exercise Illustrations",
+        "sourceType": "CC0 AI-generated start/end illustration",
+        "sourceUrl": "https://github.com/hitmanrepo/open-exercise-illustrations",
+        "license": "CC0 1.0 Universal",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "credit": "hitmanrepo/open-exercise-illustrations (CC0 1.0). AI-generated illustrations; upstream states images were checked by eye but not reviewed by a qualified coach.",
+        "modifications": "Converted WebP to JPEG and resized to max 1024 px.",
+        "originalAssetUrls": [
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-internal-rotation/start.webp",
+          "https://raw.githubusercontent.com/hitmanrepo/open-exercise-illustrations/2786aefa4b36a08faeca8114e0d1eb0af3ef6732/images/cable-internal-rotation/end.webp"
+        ],
+        "matchLevel": "approximate",
+        "matchNote": "Standing cable internal rotation; supine dumbbell version is not shown.",
+        "sourceCommit": "2786aefa4b36a08faeca8114e0d1eb0af3ef6732"
+      }
+    }
   ]
 }

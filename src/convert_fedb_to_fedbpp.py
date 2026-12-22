@@ -30,7 +30,7 @@ except ImportError:  # package execution: ``src.convert_fedb_to_fedbpp``
     from .equipment_setup import EquipmentCatalog, infer_required_setup
 
 SCHEMA_VERSION = "0.4.0"
-CONVERTER_VERSION = "0.9.0"
+CONVERTER_VERSION = "0.9.1"
 UPSTREAM_URL = "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json"
 CURATED_MANIFEST_PATH = Path(__file__).with_name("catalog_additions.json")
 LOCALIZATION_ROOT = Path(__file__).resolve().parents[1] / "translations"
@@ -1329,8 +1329,8 @@ def _curated_source(entry: dict[str, Any]) -> dict[str, Any]:
     """Build an original DB++ source-shaped record from the catalog manifest.
 
     These records are intentionally separate from the pinned upstream snapshot.
-    They contain no vendor text or imagery; the manifest stores only our
-    canonical name, roles, and review provenance.
+    They contain no vendor text or imagery; the manifest stores our canonical
+    name, roles, review provenance, and reviewed open-licensed image paths.
     """
     name = entry["name"]
     equipment = entry["equipment"]
@@ -1350,7 +1350,7 @@ def _curated_source(entry: dict[str, Any]) -> dict[str, Any]:
         "secondaryMuscles": entry["indirect"],
         "instructions": instructions,
         "category": entry.get("category", "strength"),
-        "images": [],
+        "images": list(entry.get("images", [])),
     }
     if entry.get("aliases"):
         record["aliases"] = list(entry["aliases"])
@@ -1396,6 +1396,20 @@ def load_curated_manifest(path: Path = CURATED_MANIFEST_PATH) -> list[dict[str, 
             for p in entry["patterns"]
         ):
             raise ValueError(f"High-confidence catalog addition uses complex/indirect evidence: {entry['id']}")
+        expected_images = [f"{entry['id']}/0.jpg", f"{entry['id']}/1.jpg"]
+        if entry.get("images") != expected_images:
+            raise ValueError(f"Catalog addition must carry the two canonical image paths: {entry['id']}")
+        provenance = entry.get("imageProvenance")
+        if not isinstance(provenance, dict):
+            raise ValueError(f"Catalog addition needs image provenance: {entry['id']}")
+        required_provenance = (
+            "source", "sourceType", "sourceUrl", "license", "licenseUrl", "credit",
+            "modifications", "originalAssetUrls", "matchLevel", "matchNote",
+        )
+        if any(not provenance.get(key) for key in required_provenance):
+            raise ValueError(f"Incomplete image provenance for catalog addition: {entry['id']}")
+        if provenance["matchLevel"] not in {"exact", "close", "approximate"}:
+            raise ValueError(f"Invalid image match level for catalog addition: {entry['id']}")
     return entries
 
 
