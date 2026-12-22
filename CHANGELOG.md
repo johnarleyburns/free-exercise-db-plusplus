@@ -1,4 +1,4 @@
-## Unreleased - 2026-12-22
+## 1.22.0 - 2026-12-22
 
 - Add two reviewed open-licensed images for each of the 65 DB++ catalog
   additions, bringing all 938 exercises to two image paths
