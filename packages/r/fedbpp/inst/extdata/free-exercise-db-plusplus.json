@@ -1,8 +1,8 @@
 {
   "metadata": {
     "schemaVersion": "0.4.0",
-    "converterVersion": "0.9.0",
-    "generatedAt": "2026-12-21T19:15:23.133483+00:00",
+    "converterVersion": "0.9.1",
+    "generatedAt": "2026-12-22T15:46:42.441882+00:00",
     "upstream": {
       "project": "yuhonas/free-exercise-db",
       "sourceUrl": "https://raw.githubusercontent.com/yuhonas/free-exercise-db/main/dist/exercises.json",
@@ -321267,7 +321267,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Cable_Push_Pull/0.jpg",
+          "Cable_Push_Pull/1.jpg"
+        ],
         "aliases": [
           "Cable Push Pull",
           "Cable Cross Push-Pull",
@@ -321612,7 +321615,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Standing_Cable_Rotation/0.jpg",
+          "Standing_Cable_Rotation/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -321955,7 +321961,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Half-Kneeling_Cable_Lift/0.jpg",
+          "Half-Kneeling_Cable_Lift/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -322298,7 +322307,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Kneeling_Cable_Chop/0.jpg",
+          "Kneeling_Cable_Chop/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -322643,7 +322655,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_High_Pull/0.jpg",
+          "Cable_High_Pull/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -322991,7 +323006,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Standing_One-Arm_Cable_Row/0.jpg",
+          "Standing_One-Arm_Cable_Row/1.jpg"
+        ],
         "aliases": [
           "Standing Single-Arm Cable Row"
         ]
@@ -323343,7 +323361,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "One-Arm_Bent-Over_Cable_Row/0.jpg",
+          "One-Arm_Bent-Over_Cable_Row/1.jpg"
+        ],
         "aliases": [
           "Single-Arm Bent-Over Cable Row"
         ]
@@ -323692,7 +323713,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Alternating_Cable_Lat_Pulldown/0.jpg",
+          "Alternating_Cable_Lat_Pulldown/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -324040,7 +324064,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Alternating_Seated_High-to-Low_Cable_Row/0.jpg",
+          "Alternating_Seated_High-to-Low_Cable_Row/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -324385,7 +324412,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Alternating_Flat-Bench_Cable_Chest_Press/0.jpg",
+          "Alternating_Flat-Bench_Cable_Chest_Press/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -324731,7 +324761,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Alternating_Incline_Cable_Chest_Press/0.jpg",
+          "Alternating_Incline_Cable_Chest_Press/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -325078,7 +325111,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Standing_Diagonal_Cable_Chest_Press/0.jpg",
+          "Standing_Diagonal_Cable_Chest_Press/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -325422,7 +325458,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Kneeling_Cable_Shoulder_Press/0.jpg",
+          "Kneeling_Cable_Shoulder_Press/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -325770,7 +325809,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Curl-to-Press/0.jpg",
+          "Cable_Curl-to-Press/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -326113,7 +326155,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Hip_Flexion/0.jpg",
+          "Cable_Hip_Flexion/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -326456,7 +326501,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Hip_Abduction/0.jpg",
+          "Cable_Hip_Abduction/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -326799,7 +326847,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Standing_Leg_Curl/0.jpg",
+          "Cable_Standing_Leg_Curl/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -327142,7 +327193,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Hip_Extension/0.jpg",
+          "Cable_Hip_Extension/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -327489,7 +327543,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Squat/0.jpg",
+          "Cable_Squat/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -327836,7 +327893,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Front_Squat/0.jpg",
+          "Cable_Front_Squat/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -328190,7 +328250,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Squat-to-Press/0.jpg",
+          "Cable_Squat-to-Press/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -328536,7 +328599,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Forward_Lunge/0.jpg",
+          "Cable_Forward_Lunge/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -328882,7 +328948,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Lateral_Lunge/0.jpg",
+          "Cable_Lateral_Lunge/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -329228,7 +329297,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Step-Up/0.jpg",
+          "Cable_Step-Up/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -329575,7 +329647,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Crossover_Step-Up/0.jpg",
+          "Cable_Crossover_Step-Up/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -329920,7 +329995,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Single-Leg_Single-Arm_Cable_Romanian_Deadlift/0.jpg",
+          "Single-Leg_Single-Arm_Cable_Romanian_Deadlift/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -330268,7 +330346,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Jump_Slam/0.jpg",
+          "Cable_Jump_Slam/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -330619,7 +330700,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Side_Plank_with_Cable_Row/0.jpg",
+          "Side_Plank_with_Cable_Row/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -330962,7 +331046,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Alternating_Jackknife/0.jpg",
+          "Cable_Alternating_Jackknife/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -331299,7 +331386,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Cable_Calf-Box_Raise/0.jpg",
+          "Cable_Calf-Box_Raise/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -331644,7 +331734,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Lat_Pulldown/0.jpg",
+          "Machine_Lat_Pulldown/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -331991,7 +332084,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Machine_Seated_Row/0.jpg",
+          "Machine_Seated_Row/1.jpg"
+        ],
         "aliases": [
           "Selectorized Seated Row"
         ]
@@ -332341,7 +332437,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Low_Row/0.jpg",
+          "Machine_Low_Row/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -332688,7 +332787,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Machine_High_Row/0.jpg",
+          "Machine_High_Row/1.jpg"
+        ],
         "aliases": [
           "Iso-Lateral High Row"
         ]
@@ -333038,7 +333140,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Chest-Supported_Row/0.jpg",
+          "Machine_Chest-Supported_Row/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -333385,7 +333490,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Machine_Diverging_Row/0.jpg",
+          "Machine_Diverging_Row/1.jpg"
+        ],
         "aliases": [
           "Independent-Arm Row",
           "DY Row"
@@ -333732,7 +333840,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Pullover/0.jpg",
+          "Machine_Pullover/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -334075,7 +334186,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Back_Extension/0.jpg",
+          "Machine_Back_Extension/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -334412,7 +334526,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Machine_Rotary_Torso/0.jpg",
+          "Machine_Rotary_Torso/1.jpg"
+        ],
         "aliases": [
           "Rotary Torso Machine",
           "Torso Rotation Machine"
@@ -334755,7 +334872,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Oblique_Crunch/0.jpg",
+          "Machine_Oblique_Crunch/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -335098,7 +335218,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Machine_Glute_Extension/0.jpg",
+          "Machine_Glute_Extension/1.jpg"
+        ],
         "aliases": [
           "Glute Machine"
         ]
@@ -335444,7 +335567,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Machine_Hip_Thrust/0.jpg",
+          "Machine_Hip_Thrust/1.jpg"
+        ],
         "aliases": [
           "Glute Drive"
         ]
@@ -335793,7 +335919,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Belt_Squat/0.jpg",
+          "Belt_Squat/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -336140,7 +336269,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "V-Squat/0.jpg",
+          "V-Squat/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -336483,7 +336615,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Pendulum_Squat/0.jpg",
+          "Pendulum_Squat/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -336826,7 +336961,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Squat_Press_Machine/0.jpg",
+          "Squat_Press_Machine/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -337174,7 +337312,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Squat-Lunge_Machine/0.jpg",
+          "Squat-Lunge_Machine/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -337522,7 +337663,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_T-Bar_Row/0.jpg",
+          "Machine_T-Bar_Row/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -337864,7 +338008,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Standing_Lateral_Raise/0.jpg",
+          "Machine_Standing_Lateral_Raise/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -338207,7 +338354,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Assisted_Dip/0.jpg",
+          "Assisted_Dip/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -338552,7 +338702,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Assisted_Chin-Up/0.jpg",
+          "Assisted_Chin-Up/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -338893,7 +339046,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Four-Way_Neck_Machine/0.jpg",
+          "Four-Way_Neck_Machine/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -339230,7 +339386,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Tibialis_Dorsiflexion/0.jpg",
+          "Machine_Tibialis_Dorsiflexion/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -339567,7 +339726,10 @@
           "Return to the starting position under control and follow the equipment safety instructions."
         ],
         "category": "strength",
-        "images": []
+        "images": [
+          "Machine_Horizontal_Calf_Raise/0.jpg",
+          "Machine_Horizontal_Calf_Raise/1.jpg"
+        ]
       },
       "localizedNames": {
         "es": {
@@ -339904,7 +340066,10 @@
           "Lower the forefeet slowly; keep your body controlled."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Standing_Toe_Raise/0.jpg",
+          "Standing_Toe_Raise/1.jpg"
+        ],
         "aliases": [
           "Bodyweight Tibialis Raise",
           "Toe Raise"
@@ -340324,7 +340489,10 @@
           "Pull the forefoot back without moving the knee, then return slowly."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Band_Ankle_Dorsiflexion/0.jpg",
+          "Band_Ankle_Dorsiflexion/1.jpg"
+        ],
         "aliases": [
           "Banded Tibialis Raise",
           "Resisted Dorsiflexion"
@@ -340746,7 +340914,10 @@
           "Lift the forefeet toward the shins and lower the load under control."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Seated_Tib_Bar_Raise/0.jpg",
+          "Seated_Tib_Bar_Raise/1.jpg"
+        ],
         "aliases": [
           "Tib Bar Raise",
           "Bilateral Tibialis Raise"
@@ -341169,7 +341340,10 @@
           "Raise the forefoot toward the shin, lower slowly, and repeat on the other side."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Single-Leg_Tib_Bar_Raise/0.jpg",
+          "Single-Leg_Tib_Bar_Raise/1.jpg"
+        ],
         "aliases": [
           "Unilateral Tibialis Raise",
           "Solo Tib-Bar Raise"
@@ -341592,7 +341766,10 @@
           "Lower slowly and alternate sides."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Seated_Hip_Flexion/0.jpg",
+          "Seated_Hip_Flexion/1.jpg"
+        ],
         "aliases": [
           "Seated March"
         ]
@@ -341998,7 +342175,10 @@
           "Lower that foot slowly before changing sides."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Supine_Short-Lever_Hip_Flexion/0.jpg",
+          "Supine_Short-Lever_Hip_Flexion/1.jpg"
+        ],
         "aliases": [
           "Supine Bent-Knee March"
         ]
@@ -342402,7 +342582,10 @@
           "Hold against gravity without leaning, then lower slowly and change sides."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Standing_Hip_Flexion_Hold/0.jpg",
+          "Standing_Hip_Flexion_Hold/1.jpg"
+        ],
         "aliases": [
           "Standing Knee-Raise Hold"
         ]
@@ -342806,7 +342989,10 @@
           "Release gradually and repeat on the opposite side without forcing the neck."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Resisted_Neck_Rotation_Isometric/0.jpg",
+          "Resisted_Neck_Rotation_Isometric/1.jpg"
+        ],
         "aliases": [
           "Isometric Cervical Rotation",
           "Hand-Resisted Neck Rotation"
@@ -343226,7 +343412,10 @@
           "Return slowly without arching the back or moving the elbow."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Band_External_Rotation_90_Abduction/0.jpg",
+          "Band_External_Rotation_90_Abduction/1.jpg"
+        ],
         "aliases": [
           "90/90 Band External Rotation"
         ]
@@ -343632,7 +343821,10 @@
           "Lower the forearm slowly without rolling the trunk."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Side-Lying_Dumbbell_Internal_Rotation/0.jpg",
+          "Side-Lying_Dumbbell_Internal_Rotation/1.jpg"
+        ],
         "aliases": [
           "Lying Dumbbell Internal Rotation"
         ]
@@ -344040,7 +344232,10 @@
           "Keep the elbow supported and control both directions without forcing the shoulder."
         ],
         "category": "strength",
-        "images": [],
+        "images": [
+          "Supine_Dumbbell_Shoulder_Rotation/0.jpg",
+          "Supine_Dumbbell_Shoulder_Rotation/1.jpg"
+        ],
         "aliases": [
           "Supine Internal and External Rotation"
         ]

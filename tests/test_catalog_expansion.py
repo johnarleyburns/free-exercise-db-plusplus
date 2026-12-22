@@ -20,10 +20,26 @@ for entry in entries:
     assert entry["vendors"] or entry.get("sourceRefs")
     assert set(entry["patterns"]) <= set(db["metadata"]["evidence"]["patterns"])
     record = db["exercises"][entry["id"]]
-    assert record["source"]["images"] == []
+    expected_images = [f"{entry['id']}/0.jpg", f"{entry['id']}/1.jpg"]
+    assert entry["images"] == expected_images
+    assert record["source"]["images"] == expected_images
+    provenance = entry["imageProvenance"]
+    assert provenance["matchLevel"] in {"exact", "close", "approximate"}
+    assert provenance["license"] in {"CC0 1.0 Universal", "CC BY-SA 4.0"}
+    assert provenance["licenseUrl"].startswith("https://creativecommons.org/")
+    assert provenance["credit"].strip() and provenance["sourceUrl"].startswith("https://")
+    assert len(provenance["originalAssetUrls"]) == 2
+    for relative in expected_images:
+        image = root / "exercises" / relative
+        assert image.is_file(), image
+        assert image.stat().st_size > 1000, image
+        assert image.read_bytes()[:3] == b"\xff\xd8\xff", image
     assert record["source"].get("aliases", []) == entry.get("aliases", [])
     assert record["annotation"]["patterns"] == entry["patterns"]
     assert record["annotation"]["direct"] == entry["direct"]
+
+for exercise_id, record in db["exercises"].items():
+    assert record["source"].get("images") == [f"{exercise_id}/0.jpg", f"{exercise_id}/1.jpg"], exercise_id
 
 assert db["metadata"]["curatedExerciseCount"] == 65
 assert db["metadata"]["upstreamExerciseCount"] == 873
