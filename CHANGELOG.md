@@ -1,3 +1,11 @@
+## 1.23.0 - 2026-12-29
+
+- Add the optional `FreeExerciseDBPlusPlusImages` Swift product: start and end
+  photographs for all 938 exercises (HEIC, about 36 MB) with per-exercise
+  credits through the `ExerciseImages` API. The existing products do not link it.
+- Database schema (0.4.0), `converterVersion` (0.9.1), exercise IDs, and
+  annotations are unchanged.
+
 ## 1.22.0 - 2026-12-22
 
 - Add two reviewed open-licensed images for each of the 65 DB++ catalog
