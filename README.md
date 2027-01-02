@@ -9,6 +9,12 @@ provenance for training apps, coaches, researchers, and fitness software.
 
 Current release: **v1.23.0**
 
+## See it in an app
+
+[Cladiron: Workout Coach](https://apps.apple.com/app/id6776911562) uses this database for its exercise library, muscle
+counts and equipment filters. It is free and [open source](https://github.com/johnarleyburns/parso-workout-ios-app),
+for iPhone, iPad and Apple Watch.
+
 ## Restricted gyms and required setup
 
 Every exercise now carries a `requiredSetup` array drawn from a multilingual
